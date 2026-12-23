@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Progressive Browser Concurrency Benchmark (v7: ALL Matrix, N = 1 &rarr; 100)</title>
+  <link rel="stylesheet" href="style.css?v=7" />
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.17.1/dist/ort.min.js"></script>
+  <style>
+    .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(68px, 1fr)); gap: 6px; margin-top: 10px; max-height: 210px; overflow-y: auto; padding: 8px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; }
+    .gallery canvas { width: 66px; height: 66px; border-radius: 4px; border: 1px solid #94a3b8; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 10px; margin-top: 12px; }
+    .kpi-card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px 12px; text-align: center; }
+    .kpi-val { font-size: 16px; font-weight: 700; color: #1e3a8a; }
+    .kpi-lbl { font-size: 11.5px; color: #475569; }
+    .badge-info { display: inline-block; padding: 4px 9px; border-radius: 6px; font-size: 12px; font-weight: 600; background: #e0f2fe; color: #0369a1; }
+    .note-box { margin-top: 10px; padding: 8px 12px; background: #eff6ff; border-left: 4px solid #2563eb; border-radius: 4px; font-size: 12px; color: #1e3a8a; }
+    .btn-danger { background: #dc2626 !important; color: #fff !important; }
+    .btn-danger:disabled { opacity: 0.45; }
+    .tag-hr { background: #0f172a; color: #fff; padding: 1px 6px; border-radius: 4px; font-size: 11px; }
+    .tag-sr { background: #dbeafe; color: #1e3a8a; padding: 1px 6px; border-radius: 4px; font-size: 11px; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h2 style="margin:0;">Progressive Web Concurrency Benchmark (v7: ALL Matrix Support)</h2>
+    <p style="margin:6px 0 0; opacity:0.9;">ALL Formats &bull; ALL Qualities &bull; ALL Scales &bull; ALL 4 Methods &bull; ALL Networks &bull; SharedBandwidthLimiter (RTT)</p>
+  </div>
+
+  <div class="panel">
+    <div class="row" style="flex-wrap:wrap; gap:8px;">
+      <label><strong>Schedule:</strong></label>
+      <select id="runMode" onchange="updateMatrixSummary()">
+        <option value="all_matrix_checkpoints">ALL Matrix (Checkpoints: 19 batches &times; selected fields)</option>
+        <option value="all4_checkpoints" selected>Compare ALL 4 Methods (Checkpoints, using selected Fmt/Q/Scale/Net)</option>
+        <option value="checkpoints">Single Method Checkpoints (1..10, 15, 20, 25, 30, 40, 50, 60, 75, 100)</option>
+        <option value="dense_20">Quick Dense (1 &rarr; 20, step = 1)</option>
+        <option value="dense_50">Medium Dense (1 &rarr; 50, step = 1)</option>
+        <option value="dense_100">Full Dense (1 &rarr; 100, step = 1: 5,050 imgs/combo)</option>
+      </select>
+
+      <label><strong>Format:</strong></label>
+      <select id="imgFormat" onchange="updateMatrixSummary()">
+        <option value="ALL">ALL Formats (AVIF, WebP, JPEG)</option>
+        <option value="AVIF" selected>AVIF</option>
+        <option value="WebP">WebP</option>
+        <option value="JPEG">JPEG</option>
+      </select>
+
+      <label><strong>Quality:</strong></label>
+      <select id="imgQuality" onchange="updateMatrixSummary()">
+        <option value="ALL">ALL Qualities (Q=50, Q=80)</option>
+        <option value="50" selected>Q=50</option>
+        <option value="80">Q=80</option>
+      </select>
+
+      <label><strong>Scale (LR):</strong></label>
+      <select id="lrScale" onchange="updateMatrixSummary()">
+        <option value="ALL">ALL Scales (x2, x4)</option>
+        <option value="2" selected>x2 (256&rarr;512)</option>
+        <option value="4">x4 (128&rarr;512)</option>
+      </select>
+
+      <label><strong>Method:</strong></label>
+      <select id="srMethod" onchange="updateMatrixSummary()">
+        <option value="ALL" selected>ALL 4 Methods (Direct_HR, Bicubic, ESPCN, FSRCNN)</option>
+        <option value="Direct_HR">Direct_HR (x1 Baseline)</option>
+        <option value="Bicubic">Bicubic (Canvas Native)</option>
+        <option value="ESPCN">ESPCN (ONNX WASM)</option>
+        <option value="FSRCNN">FSRCNN (ONNX WASM)</option>
+      </select>
+
+      <label><strong>Network:</strong></label>
+      <select id="netProfile" onchange="updateMatrixSummary()">
+        <option value="ALL">ALL Networks (4G, Wi-Fi, 3G)</option>
+        <option value="4g" selected>Mobile 4G (4 Mbps, 25ms RTT)</option>
+        <option value="wifi">Wi-Fi (25 Mbps, 5ms RTT)</option>
+        <option value="3g">Slow 3G (500 kbps, 100ms RTT)</option>
+      </select>
+    </div>
+
+    <div class="row" style="margin-top:10px; gap:8px; flex-wrap:wrap; align-items:center;">
+      <button id="runBtn" onclick="startConcurrencyBenchmark()">Start Benchmark</button>
+      <button id="stopBtn" class="btn-danger" onclick="requestStop()" disabled>Stop &amp; Save</button>
+      <button class="secondary" onclick="downloadConcurrencyCSV()">Download Current CSV</button>
+      <span class="badge-info" id="engineBadge">Engine: Detecting...</span>
+      <span class="badge-info" id="matrixBadge">Matrix: Calculating...</span>
+    </div>
+
+    <div class="note-box">
+      <strong>ALL-Matrix Tip:</strong> Choosing <code>ALL</code> in every field runs <code>3 Formats &times; 2 Qualities &times; 2 Scales &times; 4 Methods &times; 3 Networks = 144 combos</code> (deduplicated across <code>Direct_HR x1</code>). For a fast full-paper sweep, start with <code>ALL Formats + ALL Methods</code> on <code>4G, Q=50, x2</code> (12 combos), then add <code>Wi-Fi</code> and <code>3G</code>. All runs merge automatically into <code>browser_concurrency_all_runs.csv</code>.
+    </div>
+
+    <div class="progress-bar" style="margin-top:10px;"><div class="progress-fill" id="progressFill"></div></div>
+    <p id="statusText" style="margin:8px 0 0; font-weight:600; color:#1e3a8a;">Status: Ready (Press Ctrl+F5 to ensure v7 loads).</p>
+
+    <div class="kpi-grid">
+      <div class="kpi-card"><div class="kpi-val" id="kpiCombo">0 / 0</div><div class="kpi-lbl">Combo Progress</div></div>
+      <div class="kpi-card"><div class="kpi-val" id="kpiMethod">--</div><div class="kpi-lbl">Active Method</div></div>
+      <div class="kpi-card"><div class="kpi-val" id="kpiN">0</div><div class="kpi-lbl">Batch Size (N)</div></div>
+      <div class="kpi-card"><div class="kpi-val" id="kpiE2E">0 ms</div><div class="kpi-lbl">Sum E2E / Wall</div></div>
+      <div class="kpi-card"><div class="kpi-val" id="kpiHeap">0 MB</div><div class="kpi-lbl">JS Heap (Delta MB)</div></div>
+      <div class="kpi-card"><div class="kpi-val" id="kpiEta">--</div><div class="kpi-lbl">Estimated Remaining</div></div>
+    </div>
+
+    <div style="font-size:12px; margin-top:10px;"><strong>Live Concurrent Render Preview (up to 24 tiles from active batch):</strong></div>
+    <div class="gallery" id="liveGallery"></div>
+  </div>
+
+  <div class="table-wrap" style="max-height:360px; overflow-y:auto;">
+    <table id="resTable">
+      <thead>
+        <tr>
+          <th>N</th><th>Method</th><th>Scale</th><th>Fmt/Q</th><th>Net</th>
+          <th>Total KB</th><th>Net (ms)</th><th>Decode (ms)</th><th>Infer (ms)</th>
+          <th>Max Freeze</th><th>LT &gt;50ms</th><th>Total E2E</th><th>Wall (ms)</th>
+          <th>img/s</th><th>Heap (Delta MB)</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="ycbcr_onnx.js?v=7"></script>
+  <script src="concurrency.js?v=7"></script>
+</body>
+</html>

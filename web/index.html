@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Web Image Compression &amp; Dynamic ONNX SR Benchmark (v7.1 — All Defaults)</title>
+  <link rel="stylesheet" href="style.css?v=7.1" />
+  <script>
+    // Bootstrap WebAssembly.Memory tracker BEFORE onnxruntime-web loads so init allocations are captured.
+    (function (scope) {
+      if (scope.__wasmMemoryTracker || typeof WebAssembly === "undefined" || typeof WebAssembly.Memory !== "function") return;
+      const OrigMemory = WebAssembly.Memory;
+      const hasWeakRef = typeof WeakRef === "function";
+      const tracker = {
+        _refs: [], liveBytes: 0, peakBytes: 0, baselineBytes: 0, growCount: 0, totalGrowBytes: 0, createCount: 0,
+        _seen: new WeakSet(),
+        _register(mem) {
+          if (!mem || typeof mem !== "object" || this._seen.has(mem)) return;
+          this._seen.add(mem); this._refs.push(hasWeakRef ? new WeakRef(mem) : mem);
+        },
+        _byteLen(mem) {
+          try { return mem && mem.buffer ? mem.buffer.byteLength : 0; } catch (_) { return 0; }
+        },
+        sample() {
+          let sum = 0; let count = 0; const alive = [];
+          for (const ref of this._refs) {
+            const mem = hasWeakRef ? ref.deref() : ref;
+            if (!mem) continue;
+            sum += this._byteLen(mem); count++; alive.push(ref);
+          }
+          this._refs = alive; this.liveBytes = sum;
+          if (sum > this.peakBytes) this.peakBytes = sum;
+          return {
+            wasm_mem_mb: +(sum / (1024 * 1024)).toFixed(2),
+            wasm_peak_mb: +(this.peakBytes / (1024 * 1024)).toFixed(2),
+            wasm_mem_delta_mb: +((sum - this.baselineBytes) / (1024 * 1024)).toFixed(2),
+            wasm_grow_count: this.growCount,
+            wasm_grow_mb: +(this.totalGrowBytes / (1024 * 1024)).toFixed(2),
+            wasm_instances: count
+          };
+        },
+        setBaseline() { this.sample(); this.baselineBytes = this.liveBytes; this.peakBytes = this.liveBytes; },
+        resetPeak() { this.sample(); this.peakBytes = this.liveBytes; }
+      };
+      function TrackedMemory(descriptor) {
+        const mem = new OrigMemory(descriptor);
+        tracker.createCount++; tracker._register(mem); tracker.sample(); return mem;
+      }
+      TrackedMemory.prototype = OrigMemory.prototype;
+      try { Object.setPrototypeOf(TrackedMemory, OrigMemory); } catch (_) {}
+      try { Object.defineProperty(TrackedMemory, "name", { value: "Memory" }); } catch (_) {}
+      const origGrow = OrigMemory.prototype.grow;
+      OrigMemory.prototype.grow = function (delta) {
+        const prev = tracker._byteLen(this);
+        const res = origGrow.call(this, delta);
+        const next = tracker._byteLen(this);
+        tracker.growCount++; tracker.totalGrowBytes += Math.max(0, next - prev);
+        tracker._register(this); tracker.sample(); return res;
+      };
+      WebAssembly.Memory = TrackedMemory;
+      function scanExports(inst) {
+        if (!inst || !inst.exports) return;
+        for (const k of Object.keys(inst.exports)) {
+          if (inst.exports[k] instanceof OrigMemory) tracker._register(inst.exports[k]);
+        }
+        tracker.sample();
+      }
+      if (typeof WebAssembly.instantiate === "function") {
+        const origInst = WebAssembly.instantiate;
+        WebAssembly.instantiate = function () {
+          return origInst.apply(WebAssembly, arguments).then((res) => { if (res) scanExports(res.instance || res); return res; });
+        };
+      }
+      if (typeof WebAssembly.instantiateStreaming === "function") {
+        const origStream = WebAssembly.instantiateStreaming;
+        WebAssembly.instantiateStreaming = function () {
+          return origStream.apply(WebAssembly, arguments).then((res) => { if (res) scanExports(res.instance || res); return res; });
+        };
+      }
+      scope.__wasmMemoryTracker = tracker;
+    })(globalThis);
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.17.1/dist/ort.min.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="header">
+    <h2 style="margin:0;">End-to-End Web Image Compression &amp; Dynamic ONNX SR Benchmark (v7.1 Final — All)</h2>
+    <p style="margin:6px 0 0; opacity:0.9;">Repeats (Median &amp; Std) &bull; WebAssembly.Memory Tracking &bull; Main Thread vs. Web Worker &bull; Lossless Output Capture &bull; Device ID</p>
+  </div>
+
+  <div class="panel">
+    <div class="row">
+      <div class="field">
+        <label for="deviceLabel"><strong>Device Label:</strong></label>
+        <input type="text" id="deviceLabel" placeholder="e.g. Lab-PC-i7-16GB" />
+      </div>
+      <div class="field">
+        <label for="execMode"><strong>Execution Mode:</strong></label>
+        <select id="execMode">
+          <option value="all" selected>All (Main Thread + Web Worker)</option>
+          <option value="main_thread">Main Thread (Legacy / NB07 Baseline)</option>
+          <option value="web_worker">Web Worker (Off-Main-Thread WASM)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="repeatCount"><strong>Repeats (R):</strong></label>
+        <select id="repeatCount">
+          <option value="all" selected>All (R=5, Full Statistical)</option>
+          <option value="1">1 (Fast Single)</option>
+          <option value="3">3 (Median + Std)</option>
+          <option value="5">5 (Full Statistical)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="repeatScope"><strong>Repeat Scope:</strong></label>
+        <select id="repeatScope">
+          <option value="all" selected>All Stages (Full E2E: Fetch + Decode + Infer)</option>
+          <option value="infer">Inference/Render Only (Fast)</option>
+          <option value="e2e">Full E2E (Re-fetch + Decode + Infer)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="field">
+        <label for="netProfile"><strong>Network:</strong></label>
+        <select id="netProfile">
+          <option value="all" selected>All (Wi-Fi, 4G, 3G)</option>
+          <option value="wifi">Wi-Fi (25 Mbps, 5ms RTT)</option>
+          <option value="4g">4G (4 Mbps, 25ms RTT)</option>
+          <option value="3g">3G (500 kbps, 100ms RTT)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="scaleFilter"><strong>Scale:</strong></label>
+        <select id="scaleFilter">
+          <option value="all" selected>All (x2 &amp; x4)</option>
+          <option value="2">x2 Only (256&rarr;512)</option>
+          <option value="4">x4 Only (128&rarr;512)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="sampleLimit"><strong>Subset (Balanced):</strong></label>
+        <select id="sampleLimit">
+          <option value="all" selected>All (Full Dataset: 24 imgs / 288 LR files)</option>
+          <option value="6">Quick (6 imgs: 2/cat = 72 LR files)</option>
+          <option value="12">Half (12 imgs: 4/cat = 144 LR files)</option>
+          <option value="24">Full (24 imgs: 8/cat = 288 LR files)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="captureScope"><strong>Capture PNGs:</strong></label>
+        <select id="captureScope">
+          <option value="all" selected>All (All Selected Images, 1st Net Profile)</option>
+          <option value="none">None (Disabled)</option>
+          <option value="q50_one_per_cat">Sample: 1/Category at Q=50 (~63 PNGs)</option>
+          <option value="first_image_all">Sample: 1st Image All Variants (~42 PNGs)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="row">
+      <label class="chk">
+        <input type="checkbox" id="includeDirectHR" checked />
+        <strong>Include Direct_HR (scale=1) Baseline</strong>
+      </label>
+      <label class="chk-blue">
+        <input type="checkbox" id="mergeExisting" checked />
+        <strong>Merge with Existing Devices/Modes</strong> (upsert by device + mode)
+      </label>
+    </div>
+
+    <div class="row">
+      <button id="smokeBtn" class="warn" onclick="runOrtSmokeTest()">Test Single Image (ORT-Web)</button>
+      <button id="runBtn" onclick="startAutomatedBenchmark()">Run Balanced Benchmark</button>
+      <button id="stopBtn" class="danger" onclick="requestStop()" disabled>Stop &amp; Save</button>
+      <button id="dlBtn" class="secondary" onclick="downloadCSV()">Download LR CSV</button>
+      <button id="dlRepBtn" class="secondary" onclick="downloadRepeatsCSV()">Download Repeats CSV</button>
+      <button id="dlHrBtn" class="secondary" onclick="downloadDirectHrCSV()">Download Direct_HR CSV</button>
+    </div>
+
+    <div class="row">
+      <span class="badge-info" id="engineBadge">Device/Browser: Detecting...</span>
+      <span class="badge-warn" id="memBadge">WASM Mem: 0.00 MB</span>
+    </div>
+
+    <div class="note-box">
+      <strong>Measurement Notes:</strong> Primary latency columns (<code>browser_infer_ms</code>, <code>net_ms</code>, <code>decode_ms</code>, <code>ui_freeze_ms</code>, <code>max_frame_gap_ms</code>) store the <strong>median</strong> across <code>R</code> repeats alongside explicit <code>_mean_ms</code> and <code>_std_ms</code> columns. Raw repeats are saved to <code>browser_metrics_repeats.csv</code>. In <strong>Web Worker</strong> mode, <code>max_frame_gap_ms</code> tracks true Main-Thread UI stalls via continuous <code>requestAnimationFrame</code>, while <code>worker_infer_ms</code> measures pure off-thread compute.
+    </div>
+
+    <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+    <p id="statusText" style="margin:8px 0 0; font-weight:600; color:#1e3a8a;">Status: Ready (v7.1 Final — all dropdowns default to All; press Ctrl+F5 to load fresh assets).</p>
+    <div id="smokeResults" class="smoke-box"></div>
+
+    <div class="preview-grid">
+      <div>
+        <div style="font-size:12px; margin-bottom:4px;"><strong>Reconstructed Output:</strong></div>
+        <canvas id="outCanvas" width="512" height="512" style="width:170px; height:170px;"></canvas>
+      </div>
+      <div style="font-size:13px; line-height:1.75;">
+        <strong>Live Telemetry (Latest 150 rows shown; all rows saved to CSV):</strong><br/>
+        Mode / Model: <span id="statModel">-</span> | Size: <span id="statSize">-</span><br/>
+        Net + Decode (med): <span id="statNet">-</span> | Infer (med &plusmn; std): <span id="statInfer">-</span><br/>
+        Frame Gap (Main Stall): <span id="statFreeze">-</span> | Long Task (&gt;50ms): <span id="statLong">-</span><br/>
+        JS Heap / WASM (Peak): <span id="statMem">-</span> | Captured PNGs: <span id="statCaptures">0</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="table-wrap">
+    <table id="resTable">
+      <thead>
+        <tr>
+          <th>Device</th><th>Mode</th><th>Image</th><th>Cat</th><th>x</th><th>Fmt/Q</th><th>Net</th><th>Method</th><th>R</th>
+          <th>KB</th><th>Net(ms)</th><th>Dec(ms)</th><th>Infer Med&plusmn;Std</th><th>Worker(ms)</th>
+          <th>E2E(ms)</th><th>MaxGap(ms)</th><th>LT%</th><th>JS Heap</th><th>WASM(Peak)</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="ycbcr_onnx.js?v=7.1"></script>
+  <script src="benchmark.js?v=7.1"></script>
+</body>
+</html>

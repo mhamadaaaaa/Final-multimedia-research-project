@@ -1,0 +1,5 @@
+model,scale,params,onnx_file,onnx_size_kb,max_abs_diff_pt_ort,dynamic_axes,source
+espcn_p,2,21284,espcn_p_x2.onnx,84.47,2.384185791015625e-07,True,"official pretrained weights (TF-ESPCN / Saafke-FSRCNN), no training here"
+espcn_p,4,24752,espcn_p_x4.onnx,98.02,2.384185791015625e-07,True,"official pretrained weights (TF-ESPCN / Saafke-FSRCNN), no training here"
+fsrcnn_p,2,8497,fsrcnn_p_x2.onnx,36.49,7.748603820800781e-07,True,"official pretrained weights (TF-ESPCN / Saafke-FSRCNN), no training here"
+fsrcnn_p,4,9169,fsrcnn_p_x4.onnx,39.12,1.0728836059570312e-06,True,"official pretrained weights (TF-ESPCN / Saafke-FSRCNN), no training here"

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Multi-Image &amp; Multi-Page Web SR Benchmark (v8 Final)</title>
+  <link rel="stylesheet" href="style.css?v=8" />
+  <script>
+    // Bootstrap WebAssembly.Memory tracker BEFORE onnxruntime-web loads so init allocations are captured.
+    (function (scope) {
+      if (scope.__wasmMemoryTracker || typeof WebAssembly === "undefined" || typeof WebAssembly.Memory !== "function") return;
+      const OrigMemory = WebAssembly.Memory;
+      const hasWeakRef = typeof WeakRef === "function";
+      const tracker = {
+        _refs: [], liveBytes: 0, peakBytes: 0, baselineBytes: 0, growCount: 0, totalGrowBytes: 0, createCount: 0,
+        _seen: new WeakSet(),
+        _register(mem) {
+          if (!mem || typeof mem !== "object" || this._seen.has(mem)) return;
+          this._seen.add(mem); this._refs.push(hasWeakRef ? new WeakRef(mem) : mem);
+        },
+        _byteLen(mem) {
+          try { return mem && mem.buffer ? mem.buffer.byteLength : 0; } catch (_) { return 0; }
+        },
+        sample() {
+          let sum = 0; let count = 0; const alive = [];
+          for (const ref of this._refs) {
+            const mem = hasWeakRef ? ref.deref() : ref;
+            if (!mem) continue;
+            sum += this._byteLen(mem); count++; alive.push(ref);
+          }
+          this._refs = alive; this.liveBytes = sum;
+          if (sum > this.peakBytes) this.peakBytes = sum;
+          return {
+            wasm_mem_mb: +(sum / (1024 * 1024)).toFixed(2),
+            wasm_peak_mb: +(this.peakBytes / (1024 * 1024)).toFixed(2),
+            wasm_mem_delta_mb: +((sum - this.baselineBytes) / (1024 * 1024)).toFixed(2),
+            wasm_grow_count: this.growCount,
+            wasm_grow_mb: +(this.totalGrowBytes / (1024 * 1024)).toFixed(2),
+            wasm_instances: count
+          };
+        },
+        setBaseline() { this.sample(); this.baselineBytes = this.liveBytes; this.peakBytes = this.liveBytes; },
+        resetPeak() { this.sample(); this.peakBytes = this.liveBytes; }
+      };
+      function TrackedMemory(descriptor) {
+        const mem = new OrigMemory(descriptor);
+        tracker.createCount++; tracker._register(mem); tracker.sample(); return mem;
+      }
+      TrackedMemory.prototype = OrigMemory.prototype;
+      try { Object.setPrototypeOf(TrackedMemory, OrigMemory); } catch (_) {}
+      try { Object.defineProperty(TrackedMemory, "name", { value: "Memory" }); } catch (_) {}
+      const origGrow = OrigMemory.prototype.grow;
+      OrigMemory.prototype.grow = function (delta) {
+        const prev = tracker._byteLen(this);
+        const res = origGrow.call(this, delta);
+        const next = tracker._byteLen(this);
+        tracker.growCount++; tracker.totalGrowBytes += Math.max(0, next - prev);
+        tracker._register(this); tracker.sample(); return res;
+      };
+      WebAssembly.Memory = TrackedMemory;
+      function scanExports(inst) {
+        if (!inst || !inst.exports) return;
+        for (const k of Object.keys(inst.exports)) {
+          if (inst.exports[k] instanceof OrigMemory) tracker._register(inst.exports[k]);
+        }
+        tracker.sample();
+      }
+      if (typeof WebAssembly.instantiate === "function") {
+        const origInst = WebAssembly.instantiate;
+        WebAssembly.instantiate = function () {
+          return origInst.apply(WebAssembly, arguments).then((res) => { if (res) scanExports(res.instance || res); return res; });
+        };
+      }
+      if (typeof WebAssembly.instantiateStreaming === "function") {
+        const origStream = WebAssembly.instantiateStreaming;
+        WebAssembly.instantiateStreaming = function () {
+          return origStream.apply(WebAssembly, arguments).then((res) => { if (res) scanExports(res.instance || res); return res; });
+        };
+      }
+      scope.__wasmMemoryTracker = tracker;
+    })(globalThis);
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.17.1/dist/ort.min.js" crossorigin="anonymous"></script>
+  <style>
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 14px; }
+    .box { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 12px; }
+    .field { display: inline-flex; align-items: center; gap: 5px; font-size: 12.8px; }
+    .field input[type="text"] { padding: 6px 9px; border-radius: 6px; border: 1px solid #cbd5e1; width: 165px; font-size: 12.8px; }
+    .badge { display: inline-block; padding: 4px 9px; border-radius: 6px; font-size: 12px; font-weight: 700; background: #dbeafe; color: #1e3a8a; }
+    .badge-info { display: inline-block; padding: 4px 9px; border-radius: 6px; font-size: 11.8px; font-weight: 600; background: #e0f2fe; color: #0369a1; }
+    .badge-warn { display: inline-block; padding: 4px 9px; border-radius: 6px; font-size: 11.8px; font-weight: 600; background: #fef3c7; color: #92400e; }
+    .note-box { margin-top: 10px; padding: 8px 12px; background: #eff6ff; border-left: 4px solid #2563eb; border-radius: 4px; font-size: 12px; color: #1e3a8a; }
+    .btn-danger { background: #dc2626 !important; color: #fff !important; }
+    .btn-danger:disabled { opacity: 0.45; }
+    .tag-hr { background: #0f172a; color: #fff; padding: 1px 6px; border-radius: 4px; font-size: 10.5px; }
+    .tag-sr { background: #dbeafe; color: #1e3a8a; padding: 1px 6px; border-radius: 4px; font-size: 10.5px; }
+    .tag-ww { background: #0f766e; color: #fff; padding: 1px 5px; border-radius: 4px; font-size: 10px; }
+    .tag-mt { background: #1e3a8a; color: #fff; padding: 1px 5px; border-radius: 4px; font-size: 10px; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 10px; margin-top: 12px; }
+    .kpi-card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 9px 11px; text-align: center; }
+    .kpi-val { font-size: 14.5px; font-weight: 700; color: #1e3a8a; }
+    .kpi-lbl { font-size: 11px; color: #475569; }
+    .table-wrap { max-height: 340px; overflow: auto; border: 1px solid #e2e8f0; border-radius: 6px; }
+    @media (max-width: 1050px) { .grid-2 { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h2 style="margin:0;">Multi-Image Density &amp; Multi-Page Session Benchmark (v8 Final)</h2>
+    <p style="margin:6px 0 0; opacity:0.9;">Repeats (Median &amp; Std) &bull; WebAssembly.Memory &bull; Main Thread vs. Web Worker &bull; PNG Capture &bull; Device ID &bull; Direct_HR</p>
+  </div>
+
+  <div class="panel">
+    <div class="row" style="flex-wrap:wrap; gap:9px; align-items:center;">
+      <div class="field">
+        <label for="deviceLabel"><strong>Device Label:</strong></label>
+        <input type="text" id="deviceLabel" placeholder="e.g. Lab-PC-i7-16GB" />
+      </div>
+      <div class="field">
+        <label for="execMode"><strong>Execution Mode:</strong></label>
+        <select id="execMode" onchange="onModeOrFilterChange()">
+          <option value="main_thread" selected>Main Thread (Legacy / NB07 Baseline)</option>
+          <option value="web_worker">Web Worker (Off-Main-Thread WASM)</option>
+          <option value="both">Compare Both (Main Thread + Web Worker)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="repeatCount"><strong>Repeats (R):</strong></label>
+        <select id="repeatCount" onchange="onModeOrFilterChange()">
+          <option value="1">1 (Fast Single)</option>
+          <option value="3" selected>3 (Median + Std)</option>
+          <option value="5">5 (Full Statistical)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="captureScope"><strong>Capture PNGs:</strong></label>
+        <select id="captureScope">
+          <option value="none">None (Disabled)</option>
+          <option value="sample_p1_n1" selected>Sample: N=1 / P1 on 1st Net (~12-24/mode)</option>
+          <option value="sample_all_batches">All Batches Last Image (1st Net)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="row" style="flex-wrap:wrap; gap:8px; align-items:center; margin-top:8px;">
+      <label><strong>Suite Mode:</strong></label>
+      <select id="suiteMode" onchange="onModeOrFilterChange()">
+        <option value="full_4m" selected>Paper Full Suite (N=1,5,15,50,100 + 5-Page | Uses filters below)</option>
+        <option value="quick">Quick Suite (N=1,15,100 + 5-Page | Uses filters below)</option>
+        <option value="part_a_only">Part A Only (Multi-Image Density N=1,5,15,50,100)</option>
+        <option value="part_b_only">Part B Only (5-Page Session: P1..P5 = 100 imgs)</option>
+      </select>
+
+      <label><strong>Format:</strong></label>
+      <select id="imgFormat" onchange="onModeOrFilterChange()">
+        <option value="ALL" selected>ALL Formats (AVIF, WebP, JPEG)</option>
+        <option value="AVIF">AVIF</option>
+        <option value="WebP">WebP</option>
+        <option value="JPEG">JPEG</option>
+      </select>
+
+      <label><strong>Quality:</strong></label>
+      <select id="imgQuality" onchange="onModeOrFilterChange()">
+        <option value="ALL">ALL Qualities (Q=50, Q=80)</option>
+        <option value="50" selected>Q=50</option>
+        <option value="80">Q=80</option>
+      </select>
+
+      <label><strong>Scale (LR):</strong></label>
+      <select id="lrScale" onchange="onModeOrFilterChange()">
+        <option value="ALL">ALL Scales (x2, x4)</option>
+        <option value="2" selected>x2 (256&rarr;512)</option>
+        <option value="4">x4 (128&rarr;512)</option>
+      </select>
+
+      <label><strong>Method:</strong></label>
+      <select id="srMethod" onchange="onModeOrFilterChange()">
+        <option value="ALL" selected>ALL 4 Methods (Direct_HR, Bicubic, ESPCN, FSRCNN)</option>
+        <option value="SR3">3 Methods Only (Bicubic, ESPCN, FSRCNN)</option>
+        <option value="Direct_HR">Direct_HR (x1 Baseline)</option>
+        <option value="Bicubic">Bicubic (Canvas Native)</option>
+        <option value="ESPCN">ESPCN (ONNX WASM)</option>
+        <option value="FSRCNN">FSRCNN (ONNX WASM)</option>
+      </select>
+
+      <label><strong>Network:</strong></label>
+      <select id="netProfile" onchange="onModeOrFilterChange()">
+        <option value="4G_3G" selected>4G &amp; 3G (Paper Default)</option>
+        <option value="ALL">ALL Networks (4G, 3G, Wi-Fi)</option>
+        <option value="4g">Mobile 4G (4 Mbps, 25ms RTT)</option>
+        <option value="3g">Slow 3G (500 kbps, 100ms RTT)</option>
+        <option value="wifi">Wi-Fi (25 Mbps, 5ms RTT)</option>
+      </select>
+    </div>
+
+    <div class="row" style="margin-top:9px; gap:12px; flex-wrap:wrap; align-items:center;">
+      <label style="font-size:12.5px; cursor:pointer;">
+        <input type="checkbox" id="chkColdReload" checked />
+        Measure Fresh Cold-Start on P1 (every session &amp; repeat)
+      </label>
+      <label style="font-size:12.5px; cursor:pointer;">
+        <input type="checkbox" id="chkReplaceFiles" />
+        Overwrite existing CSVs (otherwise upsert/merge by device + mode)
+      </label>
+    </div>
+
+    <div class="row" style="margin-top:10px; gap:8px; flex-wrap:wrap; align-items:center;">
+      <button id="runAllBtn" onclick="runFullMultiSuite()">Start Multi-Image &amp; Multi-Page Suite</button>
+      <button id="stopBtn" class="btn-danger" onclick="requestStop()" disabled>Stop &amp; Save</button>
+      <button class="secondary" onclick="downloadCSV(lastMultiImageRecords, 'multipage_concurrency_metrics.csv')">Part A CSV</button>
+      <button class="secondary" onclick="downloadCSV(lastMultiImageRepeats, 'multipage_concurrency_repeats.csv')">Part A Repeats</button>
+      <button class="secondary" onclick="downloadCSV(lastMultiPageRecords, 'multipage_session_metrics.csv')">Part B CSV</button>
+      <button class="secondary" onclick="downloadCSV(lastMultiPageRepeats, 'multipage_session_repeats.csv')">Part B Repeats</button>
+    </div>
+
+    <div class="row" style="margin-top:8px; gap:8px; flex-wrap:wrap; align-items:center;">
+      <span class="badge" id="phaseBadge">Idle</span>
+      <span class="badge-info" id="engineBadge">Device/Browser: Detecting...</span>
+      <span class="badge-warn" id="memBadge">WASM Mem: 0.00 MB</span>
+      <span class="badge-info" id="matrixBadge">Matrix: Calculating...</span>
+    </div>
+
+    <div class="note-box">
+      <strong>v8 Notes:</strong> Primary latency columns store the <strong>median</strong> across <code>R</code> repeats alongside explicit <code>_mean_ms</code> &amp; <code>_std_ms</code> columns. Part B repeats entire coherent <code>P1&rarr;P5</code> sessions. In <strong>Web Worker</strong> mode (<code>multipage_worker.js</code>), <code>max_frame_gap_ms</code> and <code>long_tasks_gt50ms</code> track true Main-Thread UI stalls via continuous <code>requestAnimationFrame</code> + <code>PerformanceObserver</code>, separated from <code>worker_infer_ms</code> and <code>slow_images_gt50ms</code>. PNG outputs are captured <em>after</em> timing finishes.
+    </div>
+
+    <div class="progress-bar" style="margin-top:10px;"><div class="progress-fill" id="progressFill"></div></div>
+    <p id="statusText" style="margin:8px 0 0; font-weight:600; color:#1e3a8a;">Status: Ready (v8 Final — press Ctrl+F5 to ensure latest assets load).</p>
+
+    <div class="kpi-grid">
+      <div class="kpi-card"><div class="kpi-val" id="kpiPhase">--</div><div class="kpi-lbl">Phase / Mode</div></div>
+      <div class="kpi-card"><div class="kpi-val" id="kpiCombo">--</div><div class="kpi-lbl">Active Config</div></div>
+      <div class="kpi-card"><div class="kpi-val" id="kpiE2E">0 ms</div><div class="kpi-lbl">E2E Med &plusmn; Std</div></div>
+      <div class="kpi-card"><div class="kpi-val" id="kpiGap">0 ms / 0</div><div class="kpi-lbl">MaxGap / Main LT&gt;50</div></div>
+      <div class="kpi-card"><div class="kpi-val" id="kpiMem">0 / 0 MB</div><div class="kpi-lbl">JS Heap / WASM (Peak)</div></div>
+      <div class="kpi-card"><div class="kpi-val" id="kpiCaps">0 | --</div><div class="kpi-lbl">PNGs | ETA</div></div>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="box">
+      <h4 style="margin:0 0 8px;">Part A: Multi-Image Density Results (Median &plusmn; Std)</h4>
+      <div class="table-wrap">
+        <table id="multiImgTable">
+          <thead>
+            <tr>
+              <th>Mode</th><th>N</th><th>Fmt/Q</th><th>Method/x</th><th>Net</th><th>R</th>
+              <th>KB</th><th>Infer Med&plusmn;Std</th><th>Worker</th><th>E2E Med</th><th>MaxGap / LT</th><th>JS / WASM</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="box">
+      <h4 style="margin:0 0 8px;">Part B: 5-Page User Navigation Session Results (Median &plusmn; Std)</h4>
+      <div class="table-wrap">
+        <table id="multiPageTable">
+          <thead>
+            <tr>
+              <th>Mode</th><th>Page</th><th>Imgs</th><th>Fmt/Q</th><th>Method/x</th><th>Net</th><th>R</th>
+              <th>Model KB/Init</th><th>Page E2E</th><th>Cum. E2E&plusmn;Std</th><th>MaxGap</th><th>JS / WASM</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="ycbcr_onnx.js?v=8"></script>
+  <script src="multipage.js?v=8"></script>
+</body>
+</html>

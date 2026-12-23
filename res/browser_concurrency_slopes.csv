@@ -1,0 +1,5 @@
+method,scale,batches,N_min,N_max,E2E_at_Nmax_ms,E2E_slope_ms_per_img,E2E_intercept_ms,Infer_slope_ms_per_img,Heap_slope_MB_per_img,Peak_throughput_img_s
+Bicubic,2,57,1,100,322.3,3.69,13.4,0.01,0.0,329.82
+Direct_HR,1,38,1,100,904.0,8.93,27.5,0.08,-0.774,110.62
+ESPCN,2,57,1,100,5825.2,84.75,93.9,81.16,0.3,17.83
+FSRCNN,2,57,1,100,6756.1,92.94,-63.2,89.17,0.106,19.67

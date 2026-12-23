@@ -1,0 +1,207 @@
+% Auto-generated IEEE Results Tables (Requires \usepackage{booktabs, multirow})
+% Note: Heap_MB reports cumulative observed JS heap size (subject to GC), not pure model RAM.
+% Note: E2E_WiFi, E2E_4G, E2E_3G are computed strictly per network profile (old E2E_4G_ms bug fixed).
+
+\begin{table}[htbp]
+\caption{End-to-End Performance, Byte-Weighted Savings, and Objective Quality Across Formats, Scales, and Methods (incl. Direct\_HR).}
+\label{tab:master_results}
+\begin{tabular}{lllrrrrrrrrrrrrrrr}
+\toprule
+ &  &  & Size\_KB & Save\_HR\_Wt\% & Save\_J80\_Wt\% & PSNR\_RGB & PSNR\_Y & SSIM & Edge & Infer\_ms & Freeze\_ms & LT50\% & E2E\_WiFi & E2E\_4G & E2E\_3G & Med\_3G & Heap\_MB \\
+scale & format & method &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  \\
+\midrule
+\multirow[t]{3}{*}{1} & AVIF & Direct\_HR & 19.70 & 0.00 & 44.10 & 40.03 & 42.75 & 0.98 & 0.99 & 0.06 & 1.97 & 0.00 & 32.41 & 80.60 & 438.54 & 356.40 & 66.46 \\
+\cline{2-18}
+ & JPEG & Direct\_HR & 29.00 & 0.00 & 17.70 & 36.97 & 39.32 & 0.97 & 0.99 & 0.08 & 2.06 & 0.00 & 29.32 & 95.14 & 586.34 & 533.55 & 64.44 \\
+\cline{2-18}
+ & WebP & Direct\_HR & 18.64 & 0.00 & 47.09 & 37.81 & 40.21 & 0.97 & 0.99 & 0.06 & 2.46 & 0.00 & 29.27 & 76.11 & 418.35 & 375.00 & 64.13 \\
+\cline{1-18} \cline{2-18}
+\multirow[t]{9}{*}{2} & \multirow[t]{3}{*}{AVIF} & Bicubic & 7.36 & 62.64 & 79.12 & 29.14 & 29.98 & 0.92 & 0.91 & 0.08 & 1.70 & 0.00 & 21.12 & 52.00 & 232.02 & 207.65 & 86.37 \\
+ &  & ESPCN & 7.36 & 62.64 & 79.12 & 29.84 & 30.86 & 0.92 & 0.93 & 115.02 & 106.76 & 100.00 & 138.86 & 166.14 & 343.14 & 324.70 & 88.59 \\
+ &  & FSRCNN & 7.36 & 62.64 & 79.12 & 29.19 & 30.13 & 0.92 & 0.91 & 110.49 & 102.23 & 100.00 & 131.53 & 162.94 & 339.83 & 319.85 & 90.51 \\
+\cline{2-18}
+ & \multirow[t]{3}{*}{JPEG} & Bicubic & 9.94 & 65.70 & 71.78 & 28.44 & 29.57 & 0.90 & 0.89 & 0.08 & 2.08 & 0.00 & 20.03 & 55.70 & 272.75 & 260.05 & 83.05 \\
+ &  & ESPCN & 9.94 & 65.70 & 71.78 & 28.95 & 30.15 & 0.90 & 0.92 & 109.12 & 100.67 & 100.00 & 129.89 & 166.20 & 378.62 & 361.95 & 85.59 \\
+ &  & FSRCNN & 9.94 & 65.70 & 71.78 & 28.50 & 29.66 & 0.90 & 0.90 & 108.56 & 100.45 & 100.00 & 130.20 & 164.11 & 377.65 & 362.80 & 86.85 \\
+\cline{2-18}
+ & \multirow[t]{3}{*}{WebP} & Bicubic & 6.99 & 62.49 & 80.15 & 28.85 & 29.78 & 0.91 & 0.91 & 0.08 & 1.98 & 0.00 & 18.94 & 49.74 & 224.79 & 212.55 & 84.21 \\
+ &  & ESPCN & 6.99 & 62.49 & 80.15 & 29.53 & 30.61 & 0.92 & 0.93 & 103.89 & 95.95 & 100.00 & 123.52 & 155.01 & 325.20 & 309.40 & 87.71 \\
+ &  & FSRCNN & 6.99 & 62.49 & 80.15 & 28.95 & 29.96 & 0.91 & 0.92 & 102.00 & 93.82 & 100.00 & 120.81 & 152.99 & 324.30 & 316.05 & 87.61 \\
+\cline{1-18} \cline{2-18}
+\multirow[t]{9}{*}{4} & \multirow[t]{3}{*}{AVIF} & Bicubic & 2.60 & 86.78 & 92.61 & 24.19 & 24.71 & 0.80 & 0.69 & 0.06 & 3.34 & 0.00 & 18.66 & 41.78 & 153.16 & 145.10 & 93.97 \\
+ &  & ESPCN & 2.60 & 86.78 & 92.61 & 24.65 & 25.32 & 0.82 & 0.74 & 60.11 & 52.35 & 70.83 & 78.65 & 101.83 & 210.87 & 203.50 & 96.05 \\
+ &  & FSRCNN & 2.60 & 86.78 & 92.61 & 24.27 & 24.85 & 0.80 & 0.70 & 56.53 & 47.78 & 34.03 & 74.78 & 98.31 & 207.52 & 199.65 & 97.35 \\
+\cline{2-18}
+ & \multirow[t]{3}{*}{JPEG} & Bicubic & 3.51 & 87.89 & 90.03 & 23.73 & 24.44 & 0.77 & 0.68 & 0.07 & 3.11 & 0.00 & 17.14 & 42.28 & 167.03 & 163.45 & 90.15 \\
+ &  & ESPCN & 3.51 & 87.89 & 90.03 & 24.08 & 24.91 & 0.79 & 0.72 & 60.75 & 52.63 & 76.39 & 78.68 & 103.24 & 225.15 & 222.60 & 94.43 \\
+ &  & FSRCNN & 3.51 & 87.89 & 90.03 & 23.81 & 24.55 & 0.78 & 0.69 & 56.96 & 48.65 & 38.89 & 74.72 & 99.32 & 221.31 & 215.85 & 92.98 \\
+\cline{2-18}
+ & \multirow[t]{3}{*}{WebP} & Bicubic & 2.41 & 87.06 & 93.15 & 24.18 & 24.78 & 0.80 & 0.70 & 0.07 & 3.68 & 0.00 & 17.47 & 40.86 & 149.20 & 147.20 & 91.96 \\
+ &  & ESPCN & 2.41 & 87.06 & 93.15 & 24.61 & 25.37 & 0.82 & 0.75 & 60.63 & 52.96 & 73.61 & 78.38 & 101.39 & 206.88 & 204.60 & 95.64 \\
+ &  & FSRCNN & 2.41 & 87.06 & 93.15 & 24.27 & 24.93 & 0.80 & 0.71 & 57.05 & 48.91 & 46.53 & 74.85 & 97.34 & 203.52 & 199.85 & 93.33 \\
+\cline{1-18} \cline{2-18}
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\begin{table}[htbp]
+\caption{Network Delivery Crossover: Direct\_HR vs. Downscaled LR + Client-Side SR (Mean and Median E2E Latency in ms).}
+\label{tab:network_crossover}
+\begin{tabular}{lllrrrrrrll}
+\toprule
+ &  &  & direct\_hr\_mean\_ms & lr\_mean\_ms & saving\_mean\_ms & direct\_hr\_median\_ms & lr\_median\_ms & saving\_median\_ms & winner\_mean & winner\_median \\
+network\_profile & scale & method &  &  &  &  &  &  &  &  \\
+\midrule
+Wi-Fi & 2 & Bicubic & 30.33 & 20.03 & 10.30 & 28.75 & 19.25 & 9.50 & LR & LR \\
+\cline{1-11} \cline{2-11}
+4G & 2 & Bicubic & 83.95 & 52.48 & 31.47 & 74.60 & 51.00 & 23.60 & LR & LR \\
+\cline{1-11} \cline{2-11}
+3G & 2 & Bicubic & 481.08 & 243.19 & 237.89 & 423.60 & 229.50 & 194.10 & LR & LR \\
+\cline{1-11} \cline{2-11}
+Wi-Fi & 2 & ESPCN & 30.33 & 130.75 & -100.42 & 28.75 & 125.35 & -96.60 & Direct\_HR & Direct\_HR \\
+\cline{1-11} \cline{2-11}
+4G & 2 & ESPCN & 83.95 & 162.45 & -78.50 & 74.60 & 159.25 & -84.65 & Direct\_HR & Direct\_HR \\
+\cline{1-11} \cline{2-11}
+3G & 2 & ESPCN & 481.08 & 348.99 & 132.09 & 423.60 & 339.85 & 83.75 & LR & LR \\
+\cline{1-11} \cline{2-11}
+Wi-Fi & 2 & FSRCNN & 30.33 & 127.51 & -97.18 & 28.75 & 122.80 & -94.05 & Direct\_HR & Direct\_HR \\
+\cline{1-11} \cline{2-11}
+4G & 2 & FSRCNN & 83.95 & 160.01 & -76.06 & 74.60 & 156.60 & -82.00 & Direct\_HR & Direct\_HR \\
+\cline{1-11} \cline{2-11}
+3G & 2 & FSRCNN & 481.08 & 347.26 & 133.82 & 423.60 & 333.90 & 89.70 & LR & LR \\
+\cline{1-11} \cline{2-11}
+Wi-Fi & 4 & Bicubic & 30.33 & 17.76 & 12.58 & 28.75 & 16.40 & 12.35 & LR & LR \\
+\cline{1-11} \cline{2-11}
+4G & 4 & Bicubic & 83.95 & 41.64 & 42.31 & 74.60 & 41.30 & 33.30 & LR & LR \\
+\cline{1-11} \cline{2-11}
+3G & 4 & Bicubic & 481.08 & 156.46 & 324.62 & 423.60 & 152.55 & 271.05 & LR & LR \\
+\cline{1-11} \cline{2-11}
+Wi-Fi & 4 & ESPCN & 30.33 & 78.57 & -48.23 & 28.75 & 78.30 & -49.55 & Direct\_HR & Direct\_HR \\
+\cline{1-11} \cline{2-11}
+4G & 4 & ESPCN & 83.95 & 102.15 & -18.20 & 74.60 & 101.25 & -26.65 & Direct\_HR & Direct\_HR \\
+\cline{1-11} \cline{2-11}
+3G & 4 & ESPCN & 481.08 & 214.30 & 266.78 & 423.60 & 210.40 & 213.20 & LR & LR \\
+\cline{1-11} \cline{2-11}
+Wi-Fi & 4 & FSRCNN & 30.33 & 74.78 & -44.45 & 28.75 & 74.30 & -45.55 & Direct\_HR & Direct\_HR \\
+\cline{1-11} \cline{2-11}
+4G & 4 & FSRCNN & 83.95 & 98.32 & -14.37 & 74.60 & 98.00 & -23.40 & Direct\_HR & Direct\_HR \\
+\cline{1-11} \cline{2-11}
+3G & 4 & FSRCNN & 481.08 & 210.79 & 270.29 & 423.60 & 207.10 & 216.50 & LR & LR \\
+\cline{1-11} \cline{2-11}
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\begin{table}[htbp]
+\caption{Super-Resolution Quality Gains Over Bicubic (RGB) and Bicubic\_YCbCr Baselines with Win Rates.}
+\label{tab:sr_gains}
+\begin{tabular}{lllrrrrr}
+\toprule
+ &  &  & dPSNR\_RGB\_vs\_Bic & dSSIM\_vs\_Bic & Win\_vs\_Bic\% & dPSNR\_RGB\_vs\_YCbCr & dPSNR\_Y\_vs\_YCbCr \\
+scale & format & method &  &  &  &  &  \\
+\midrule
+\multirow[t]{6}{*}{2} & \multirow[t]{2}{*}{AVIF} & ESPCN & 0.693 & 0.008 & 81.250 & 0.849 & 0.972 \\
+ &  & FSRCNN & 0.048 & 0.001 & 66.667 & 0.204 & 0.245 \\
+\cline{2-8}
+ & \multirow[t]{2}{*}{JPEG} & ESPCN & 0.510 & 0.004 & 72.917 & 0.618 & 0.687 \\
+ &  & FSRCNN & 0.061 & 0.000 & 60.417 & 0.169 & 0.191 \\
+\cline{2-8}
+ & \multirow[t]{2}{*}{WebP} & ESPCN & 0.679 & 0.007 & 77.083 & 0.782 & 0.892 \\
+ &  & FSRCNN & 0.099 & 0.001 & 68.750 & 0.202 & 0.240 \\
+\cline{1-8} \cline{2-8}
+\multirow[t]{6}{*}{4} & \multirow[t]{2}{*}{AVIF} & ESPCN & 0.460 & 0.017 & 93.750 & 0.503 & 0.627 \\
+ &  & FSRCNN & 0.086 & 0.002 & 72.917 & 0.128 & 0.164 \\
+\cline{2-8}
+ & \multirow[t]{2}{*}{JPEG} & ESPCN & 0.354 & 0.015 & 85.417 & 0.390 & 0.500 \\
+ &  & FSRCNN & 0.080 & 0.003 & 72.917 & 0.116 & 0.146 \\
+\cline{2-8}
+ & \multirow[t]{2}{*}{WebP} & ESPCN & 0.434 & 0.017 & 91.667 & 0.471 & 0.603 \\
+ &  & FSRCNN & 0.094 & 0.003 & 75.000 & 0.131 & 0.168 \\
+\cline{1-8} \cline{2-8}
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\begin{table}[htbp]
+\caption{Objective Quality and Edge Preservation Breakdown by Image Content Category.}
+\label{tab:category_summary}
+\begin{tabular}{lllrrrrr}
+\toprule
+ &  &  & Avg\_KB & PSNR\_RGB & SSIM & Edge & PSNR\_Y \\
+category & scale & method &  &  &  &  &  \\
+\midrule
+\multirow[t]{13}{*}{Document/Text} & 1 & Direct\_HR & 27.714 & 37.310 & 0.976 & 0.994 & 38.580 \\
+\cline{2-8}
+ & \multirow[t]{6}{*}{2} & Bicubic & 9.382 & 26.637 & 0.897 & 0.882 & 26.776 \\
+ &  & Bicubic\_YCbCr & 9.382 & 26.612 & 0.896 & 0.882 & 26.767 \\
+ &  & ESPCN & 9.382 & 27.770 & 0.913 & 0.920 & 28.022 \\
+ &  & ESPCN\_P & 9.382 & 26.901 & 0.906 & 0.903 & 27.084 \\
+ &  & FSRCNN & 9.382 & 26.908 & 0.900 & 0.891 & 27.080 \\
+ &  & FSRCNN\_P & 9.382 & 27.244 & 0.900 & 0.909 & 27.445 \\
+\cline{2-8}
+ & \multirow[t]{6}{*}{4} & Bicubic & 2.833 & 22.284 & 0.746 & 0.622 & 22.351 \\
+ &  & Bicubic\_YCbCr & 2.833 & 22.272 & 0.745 & 0.621 & 22.346 \\
+ &  & ESPCN & 2.833 & 22.512 & 0.779 & 0.701 & 22.593 \\
+ &  & ESPCN\_P & 2.833 & 22.073 & 0.745 & 0.626 & 22.148 \\
+ &  & FSRCNN & 2.833 & 22.334 & 0.751 & 0.634 & 22.412 \\
+ &  & FSRCNN\_P & 2.833 & 22.061 & 0.729 & 0.578 & 22.138 \\
+\cline{1-8} \cline{2-8}
+\multirow[t]{13}{*}{Logo/Graphics} & 1 & Direct\_HR & 11.593 & 39.021 & 0.980 & 0.998 & 43.044 \\
+\cline{2-8}
+ & \multirow[t]{6}{*}{2} & Bicubic & 4.825 & 27.443 & 0.946 & 0.917 & 28.438 \\
+ &  & Bicubic\_YCbCr & 4.825 & 27.387 & 0.945 & 0.917 & 28.391 \\
+ &  & ESPCN & 4.825 & 28.750 & 0.950 & 0.947 & 30.116 \\
+ &  & ESPCN\_P & 4.825 & 28.783 & 0.954 & 0.961 & 30.098 \\
+ &  & FSRCNN & 4.825 & 27.698 & 0.947 & 0.925 & 28.780 \\
+ &  & FSRCNN\_P & 4.825 & 29.116 & 0.942 & 0.963 & 30.541 \\
+\cline{2-8}
+ & \multirow[t]{6}{*}{4} & Bicubic & 2.187 & 23.216 & 0.897 & 0.728 & 23.938 \\
+ &  & Bicubic\_YCbCr & 2.187 & 23.175 & 0.895 & 0.728 & 23.908 \\
+ &  & ESPCN & 2.187 & 23.909 & 0.909 & 0.778 & 24.835 \\
+ &  & ESPCN\_P & 2.187 & 23.779 & 0.907 & 0.800 & 24.674 \\
+ &  & FSRCNN & 2.187 & 23.442 & 0.900 & 0.741 & 24.223 \\
+ &  & FSRCNN\_P & 2.187 & 23.911 & 0.888 & 0.805 & 24.834 \\
+\cline{1-8} \cline{2-8}
+\multirow[t]{13}{*}{Natural Photo} & 1 & Direct\_HR & 28.026 & 38.477 & 0.963 & 0.986 & 40.656 \\
+\cline{2-8}
+ & \multirow[t]{6}{*}{2} & Bicubic & 10.086 & 32.358 & 0.881 & 0.909 & 34.107 \\
+ &  & Bicubic\_YCbCr & 10.086 & 32.071 & 0.879 & 0.909 & 33.909 \\
+ &  & ESPCN & 10.086 & 31.800 & 0.882 & 0.913 & 33.482 \\
+ &  & ESPCN\_P & 10.086 & 31.871 & 0.881 & 0.912 & 33.603 \\
+ &  & FSRCNN & 10.086 & 32.039 & 0.880 & 0.912 & 33.884 \\
+ &  & FSRCNN\_P & 10.086 & 31.275 & 0.880 & 0.906 & 32.770 \\
+\cline{2-8}
+ & \multirow[t]{6}{*}{4} & Bicubic & 3.506 & 26.592 & 0.732 & 0.722 & 27.639 \\
+ &  & Bicubic\_YCbCr & 3.506 & 26.531 & 0.730 & 0.722 & 27.606 \\
+ &  & ESPCN & 3.506 & 26.920 & 0.735 & 0.740 & 28.163 \\
+ &  & ESPCN\_P & 3.506 & 26.198 & 0.725 & 0.724 & 27.225 \\
+ &  & FSRCNN & 3.506 & 26.577 & 0.731 & 0.726 & 27.703 \\
+ &  & FSRCNN\_P & 3.506 & 25.436 & 0.721 & 0.664 & 26.372 \\
+\cline{1-8} \cline{2-8}
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\begin{table}[htbp]
+\caption{Lightweight ONNX Model Parameters, Anchor Configuration, and Validation PSNR Summary (Notebook 01).}
+\label{tab:onnx_models}
+\begin{tabular}{llrlrrrrrlrrrrl}
+\toprule
+ &  & params & anchor\_mode & bicubic\_val\_psnr\_db & best\_val\_psnr\_db & delta\_vs\_bicubic\_db & best\_epoch & train\_time\_s & onnx\_file & onnx\_size\_kb & opset & dynamic\_axes & max\_abs\_diff\_pt\_ort & tested\_shapes \\
+model & scale &  &  &  &  &  &  &  &  &  &  &  &  &  \\
+\midrule
+ESPCN & 2 & 6084 & bicubic & 29.2527 & 29.9396 & 0.6870 & 25 & 98.0800 & espcn\_x2.onnx & 25.5300 & 17 & True & 0.0000 & (1, 1, 128, 128);(1, 1, 256, 256);(1, 1, 180, 320);(2, 1, 64, 64) \\
+\cline{1-15}
+FSRCNN & 2 & 5233 & bicubic & 29.2527 & 29.2646 & 0.0119 & 22 & 164.2700 & fsrcnn\_x2.onnx & 23.4200 & 17 & True & 0.0000 & (1, 1, 128, 128);(1, 1, 256, 256);(1, 1, 180, 320);(2, 1, 64, 64) \\
+\cline{1-15}
+ESPCN & 4 & 7824 & bicubic & 25.5276 & 25.7718 & 0.2442 & 24 & 55.3900 & espcn\_x4.onnx & 32.3300 & 17 & True & 0.0000 & (1, 1, 64, 64);(1, 1, 128, 128);(1, 1, 90, 160);(2, 1, 32, 32) \\
+\cline{1-15}
+FSRCNN & 4 & 5233 & bicubic & 25.5276 & 25.5292 & 0.0016 & 10 & 70.7300 & fsrcnn\_x4.onnx & 23.4200 & 17 & True & 0.0000 & (1, 1, 64, 64);(1, 1, 128, 128);(1, 1, 90, 160);(2, 1, 32, 32) \\
+\cline{1-15}
+\bottomrule
+\end{tabular}
+\end{table}

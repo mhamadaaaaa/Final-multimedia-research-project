@@ -1,0 +1,1321 @@
+image,category,pipeline,scale,format,quality,bytes,kb,bpp,psnr_db,ssim
+doc_1,Document/Text,Direct_HR,1,PNG,100,196470,191.87,5.9958,inf,1.0
+doc_1,Document/Text,Direct_HR,1,JPEG,20,17806,17.39,0.5434,29.493,0.9587
+doc_1,Document/Text,Direct_HR,1,JPEG,40,24578,24.0,0.7501,32.524,0.9732
+doc_1,Document/Text,Direct_HR,1,JPEG,50,27419,26.78,0.8368,33.608,0.9775
+doc_1,Document/Text,Direct_HR,1,JPEG,60,30468,29.75,0.9298,34.728,0.981
+doc_1,Document/Text,Direct_HR,1,JPEG,80,41876,40.89,1.278,38.555,0.9898
+doc_1,Document/Text,Direct_HR,1,JPEG,90,56778,55.45,1.7327,42.748,0.9949
+doc_1,Document/Text,Direct_HR,1,WebP,20,13096,12.79,0.3997,31.627,0.9714
+doc_1,Document/Text,Direct_HR,1,WebP,40,17728,17.31,0.541,34.581,0.9801
+doc_1,Document/Text,Direct_HR,1,WebP,50,19854,19.39,0.6059,35.788,0.9826
+doc_1,Document/Text,Direct_HR,1,WebP,60,21654,21.15,0.6608,36.658,0.9844
+doc_1,Document/Text,Direct_HR,1,WebP,80,28528,27.86,0.8706,39.704,0.9899
+doc_1,Document/Text,Direct_HR,1,WebP,90,40328,39.38,1.2307,44.273,0.9957
+doc_1,Document/Text,Direct_HR,1,AVIF,20,6672,6.52,0.2036,27.066,0.9443
+doc_1,Document/Text,Direct_HR,1,AVIF,40,12209,11.92,0.3726,31.75,0.974
+doc_1,Document/Text,Direct_HR,1,AVIF,50,16853,16.46,0.5143,34.704,0.9822
+doc_1,Document/Text,Direct_HR,1,AVIF,60,22369,21.84,0.6826,37.531,0.9876
+doc_1,Document/Text,Direct_HR,1,AVIF,80,35795,34.96,1.0924,43.569,0.9951
+doc_1,Document/Text,Direct_HR,1,AVIF,90,47381,46.27,1.446,47.766,0.9978
+doc_2,Document/Text,Direct_HR,1,PNG,100,226674,221.36,6.9175,inf,1.0
+doc_2,Document/Text,Direct_HR,1,JPEG,20,23579,23.03,0.7196,29.469,0.9272
+doc_2,Document/Text,Direct_HR,1,JPEG,40,33529,32.74,1.0232,32.315,0.9562
+doc_2,Document/Text,Direct_HR,1,JPEG,50,37728,36.84,1.1514,33.332,0.963
+doc_2,Document/Text,Direct_HR,1,JPEG,60,42121,41.13,1.2854,34.291,0.9686
+doc_2,Document/Text,Direct_HR,1,JPEG,80,58907,57.53,1.7977,37.828,0.9831
+doc_2,Document/Text,Direct_HR,1,JPEG,90,80927,79.03,2.4697,41.754,0.9918
+doc_2,Document/Text,Direct_HR,1,WebP,20,18328,17.9,0.5593,30.453,0.9373
+doc_2,Document/Text,Direct_HR,1,WebP,40,25614,25.01,0.7817,33.22,0.9551
+doc_2,Document/Text,Direct_HR,1,WebP,50,28616,27.95,0.8733,34.173,0.9607
+doc_2,Document/Text,Direct_HR,1,WebP,60,32026,31.28,0.9774,35.178,0.9668
+doc_2,Document/Text,Direct_HR,1,WebP,80,44196,43.16,1.3488,38.441,0.9825
+doc_2,Document/Text,Direct_HR,1,WebP,90,61770,60.32,1.8851,42.939,0.9933
+doc_2,Document/Text,Direct_HR,1,AVIF,20,8640,8.44,0.2637,26.297,0.8884
+doc_2,Document/Text,Direct_HR,1,AVIF,40,16165,15.79,0.4933,30.638,0.9403
+doc_2,Document/Text,Direct_HR,1,AVIF,50,22582,22.05,0.6891,33.291,0.9583
+doc_2,Document/Text,Direct_HR,1,AVIF,60,30834,30.11,0.941,35.944,0.9736
+doc_2,Document/Text,Direct_HR,1,AVIF,80,51473,50.27,1.5708,41.998,0.9915
+doc_2,Document/Text,Direct_HR,1,AVIF,90,69351,67.73,2.1164,46.552,0.9965
+doc_3,Document/Text,Direct_HR,1,PNG,100,207255,202.4,6.3249,inf,1.0
+doc_3,Document/Text,Direct_HR,1,JPEG,20,16705,16.31,0.5098,31.234,0.922
+doc_3,Document/Text,Direct_HR,1,JPEG,40,23789,23.23,0.726,34.068,0.9525
+doc_3,Document/Text,Direct_HR,1,JPEG,50,26828,26.2,0.8187,35.003,0.9597
+doc_3,Document/Text,Direct_HR,1,JPEG,60,29974,29.27,0.9147,35.959,0.9659
+doc_3,Document/Text,Direct_HR,1,JPEG,80,42366,41.37,1.2929,39.225,0.9804
+doc_3,Document/Text,Direct_HR,1,JPEG,90,59215,57.83,1.8071,42.818,0.9898
+doc_3,Document/Text,Direct_HR,1,WebP,20,9546,9.32,0.2913,32.08,0.933
+doc_3,Document/Text,Direct_HR,1,WebP,40,13680,13.36,0.4175,34.559,0.9526
+doc_3,Document/Text,Direct_HR,1,WebP,50,15684,15.32,0.4786,35.438,0.9575
+doc_3,Document/Text,Direct_HR,1,WebP,60,17286,16.88,0.5275,36.465,0.9632
+doc_3,Document/Text,Direct_HR,1,WebP,80,24954,24.37,0.7615,39.35,0.9771
+doc_3,Document/Text,Direct_HR,1,WebP,90,39148,38.23,1.1947,43.547,0.9896
+doc_3,Document/Text,Direct_HR,1,AVIF,20,4855,4.74,0.1482,29.185,0.8968
+doc_3,Document/Text,Direct_HR,1,AVIF,40,9644,9.42,0.2943,33.22,0.9454
+doc_3,Document/Text,Direct_HR,1,AVIF,50,14097,13.77,0.4302,35.609,0.9623
+doc_3,Document/Text,Direct_HR,1,AVIF,60,19912,19.45,0.6077,38.111,0.9746
+doc_3,Document/Text,Direct_HR,1,AVIF,80,34814,34.0,1.0624,43.448,0.9903
+doc_3,Document/Text,Direct_HR,1,AVIF,90,47964,46.84,1.4637,46.998,0.9952
+doc_4,Document/Text,Direct_HR,1,PNG,100,165668,161.79,5.0558,inf,1.0
+doc_4,Document/Text,Direct_HR,1,JPEG,20,17644,17.23,0.5385,31.485,0.9554
+doc_4,Document/Text,Direct_HR,1,JPEG,40,24200,23.63,0.7385,34.367,0.9718
+doc_4,Document/Text,Direct_HR,1,JPEG,50,26987,26.35,0.8236,35.477,0.9762
+doc_4,Document/Text,Direct_HR,1,JPEG,60,29980,29.28,0.9149,36.413,0.9794
+doc_4,Document/Text,Direct_HR,1,JPEG,80,41117,40.15,1.2548,40.078,0.9892
+doc_4,Document/Text,Direct_HR,1,JPEG,90,55865,54.56,1.7049,44.027,0.9945
+doc_4,Document/Text,Direct_HR,1,WebP,20,11636,11.36,0.3551,31.982,0.9614
+doc_4,Document/Text,Direct_HR,1,WebP,40,15754,15.38,0.4808,34.737,0.9704
+doc_4,Document/Text,Direct_HR,1,WebP,50,17924,17.5,0.547,35.899,0.9738
+doc_4,Document/Text,Direct_HR,1,WebP,60,19794,19.33,0.6041,36.755,0.9764
+doc_4,Document/Text,Direct_HR,1,WebP,80,26562,25.94,0.8106,39.702,0.9848
+doc_4,Document/Text,Direct_HR,1,WebP,90,38266,37.37,1.1678,44.033,0.9933
+doc_4,Document/Text,Direct_HR,1,AVIF,20,6974,6.81,0.2128,28.578,0.9412
+doc_4,Document/Text,Direct_HR,1,AVIF,40,12020,11.74,0.3668,32.936,0.9671
+doc_4,Document/Text,Direct_HR,1,AVIF,50,16309,15.93,0.4977,35.617,0.9755
+doc_4,Document/Text,Direct_HR,1,AVIF,60,21519,21.01,0.6567,38.299,0.9834
+doc_4,Document/Text,Direct_HR,1,AVIF,80,34398,33.59,1.0497,44.167,0.9937
+doc_4,Document/Text,Direct_HR,1,AVIF,90,46529,45.44,1.42,48.523,0.9971
+doc_5,Document/Text,Direct_HR,1,PNG,100,268766,262.47,8.2021,inf,1.0
+doc_5,Document/Text,Direct_HR,1,JPEG,20,19957,19.49,0.609,28.469,0.8977
+doc_5,Document/Text,Direct_HR,1,JPEG,40,29809,29.11,0.9097,31.164,0.9363
+doc_5,Document/Text,Direct_HR,1,JPEG,50,34010,33.21,1.0379,32.13,0.9461
+doc_5,Document/Text,Direct_HR,1,JPEG,60,38300,37.4,1.1688,33.165,0.9549
+doc_5,Document/Text,Direct_HR,1,JPEG,80,55035,53.75,1.6795,36.735,0.9756
+doc_5,Document/Text,Direct_HR,1,JPEG,90,77296,75.48,2.3589,40.72,0.988
+doc_5,Document/Text,Direct_HR,1,WebP,20,15812,15.44,0.4825,30.585,0.9231
+doc_5,Document/Text,Direct_HR,1,WebP,40,22840,22.3,0.697,33.366,0.9491
+doc_5,Document/Text,Direct_HR,1,WebP,50,25652,25.05,0.7828,34.341,0.956
+doc_5,Document/Text,Direct_HR,1,WebP,60,28438,27.77,0.8679,35.217,0.9621
+doc_5,Document/Text,Direct_HR,1,WebP,80,40096,39.16,1.2236,38.357,0.9782
+doc_5,Document/Text,Direct_HR,1,WebP,90,58150,56.79,1.7746,42.647,0.9903
+doc_5,Document/Text,Direct_HR,1,AVIF,20,6296,6.15,0.1921,26.26,0.8524
+doc_5,Document/Text,Direct_HR,1,AVIF,40,14050,13.72,0.4288,30.435,0.9284
+doc_5,Document/Text,Direct_HR,1,AVIF,50,20894,20.4,0.6376,33.248,0.9541
+doc_5,Document/Text,Direct_HR,1,AVIF,60,29445,28.75,0.8986,36.025,0.971
+doc_5,Document/Text,Direct_HR,1,AVIF,80,50119,48.94,1.5295,41.86,0.9892
+doc_5,Document/Text,Direct_HR,1,AVIF,90,67701,66.11,2.0661,45.673,0.9949
+doc_6,Document/Text,Direct_HR,1,PNG,100,154460,150.84,4.7137,inf,1.0
+doc_6,Document/Text,Direct_HR,1,JPEG,20,19962,19.49,0.6092,26.046,0.9522
+doc_6,Document/Text,Direct_HR,1,JPEG,40,27381,26.74,0.8356,27.391,0.9642
+doc_6,Document/Text,Direct_HR,1,JPEG,50,30694,29.97,0.9367,27.923,0.968
+doc_6,Document/Text,Direct_HR,1,JPEG,60,34343,33.54,1.0481,28.476,0.9705
+doc_6,Document/Text,Direct_HR,1,JPEG,80,48226,47.1,1.4717,30.077,0.9803
+doc_6,Document/Text,Direct_HR,1,JPEG,90,67215,65.64,2.0512,31.265,0.987
+doc_6,Document/Text,Direct_HR,1,WebP,20,15606,15.24,0.4763,27.725,0.9768
+doc_6,Document/Text,Direct_HR,1,WebP,40,21122,20.63,0.6446,29.167,0.9832
+doc_6,Document/Text,Direct_HR,1,WebP,50,23698,23.14,0.7232,29.713,0.9851
+doc_6,Document/Text,Direct_HR,1,WebP,60,25898,25.29,0.7903,30.119,0.9866
+doc_6,Document/Text,Direct_HR,1,WebP,80,33646,32.86,1.0268,31.107,0.9901
+doc_6,Document/Text,Direct_HR,1,WebP,90,45990,44.91,1.4035,31.851,0.9928
+doc_6,Document/Text,Direct_HR,1,AVIF,20,7938,7.75,0.2422,24.778,0.9579
+doc_6,Document/Text,Direct_HR,1,AVIF,40,14076,13.75,0.4296,27.678,0.9798
+doc_6,Document/Text,Direct_HR,1,AVIF,50,19319,18.87,0.5896,29.117,0.9859
+doc_6,Document/Text,Direct_HR,1,AVIF,60,25005,24.42,0.7631,30.204,0.9894
+doc_6,Document/Text,Direct_HR,1,AVIF,80,39714,38.78,1.212,31.528,0.993
+doc_6,Document/Text,Direct_HR,1,AVIF,90,50298,49.12,1.535,31.822,0.9939
+doc_7,Document/Text,Direct_HR,1,PNG,100,92615,90.44,2.8264,inf,1.0
+doc_7,Document/Text,Direct_HR,1,JPEG,20,10835,10.58,0.3307,36.861,0.9651
+doc_7,Document/Text,Direct_HR,1,JPEG,40,15065,14.71,0.4597,40.987,0.9815
+doc_7,Document/Text,Direct_HR,1,JPEG,50,16809,16.42,0.513,42.254,0.9862
+doc_7,Document/Text,Direct_HR,1,JPEG,60,18577,18.14,0.5669,43.358,0.989
+doc_7,Document/Text,Direct_HR,1,JPEG,80,25063,24.48,0.7649,46.68,0.9947
+doc_7,Document/Text,Direct_HR,1,JPEG,90,33885,33.09,1.0341,50.193,0.9974
+doc_7,Document/Text,Direct_HR,1,WebP,20,4934,4.82,0.1506,35.401,0.9548
+doc_7,Document/Text,Direct_HR,1,WebP,40,6840,6.68,0.2087,37.772,0.9689
+doc_7,Document/Text,Direct_HR,1,WebP,50,7842,7.66,0.2393,38.772,0.9731
+doc_7,Document/Text,Direct_HR,1,WebP,60,8618,8.42,0.263,39.579,0.9764
+doc_7,Document/Text,Direct_HR,1,WebP,80,12014,11.73,0.3666,42.251,0.9853
+doc_7,Document/Text,Direct_HR,1,WebP,90,18364,17.93,0.5604,46.138,0.9934
+doc_7,Document/Text,Direct_HR,1,AVIF,20,3410,3.33,0.1041,35.093,0.9524
+doc_7,Document/Text,Direct_HR,1,AVIF,40,5960,5.82,0.1819,39.485,0.9762
+doc_7,Document/Text,Direct_HR,1,AVIF,50,8263,8.07,0.2522,41.905,0.9847
+doc_7,Document/Text,Direct_HR,1,AVIF,60,11208,10.95,0.342,44.638,0.9912
+doc_7,Document/Text,Direct_HR,1,AVIF,80,17526,17.12,0.5349,49.064,0.9962
+doc_7,Document/Text,Direct_HR,1,AVIF,90,24180,23.61,0.7379,52.412,0.9981
+doc_8,Document/Text,Direct_HR,1,PNG,100,157719,154.02,4.8132,inf,1.0
+doc_8,Document/Text,Direct_HR,1,JPEG,20,10921,10.67,0.3333,30.807,0.882
+doc_8,Document/Text,Direct_HR,1,JPEG,40,16026,15.65,0.4891,33.051,0.9189
+doc_8,Document/Text,Direct_HR,1,JPEG,50,18549,18.11,0.5661,33.814,0.9294
+doc_8,Document/Text,Direct_HR,1,JPEG,60,20924,20.43,0.6385,34.569,0.9393
+doc_8,Document/Text,Direct_HR,1,JPEG,80,30211,29.5,0.922,38.253,0.9678
+doc_8,Document/Text,Direct_HR,1,JPEG,90,43095,42.08,1.3152,41.854,0.9832
+doc_8,Document/Text,Direct_HR,1,WebP,20,6554,6.4,0.2,33.16,0.9061
+doc_8,Document/Text,Direct_HR,1,WebP,40,9574,9.35,0.2922,35.353,0.9338
+doc_8,Document/Text,Direct_HR,1,WebP,50,11172,10.91,0.3409,36.249,0.9423
+doc_8,Document/Text,Direct_HR,1,WebP,60,12380,12.09,0.3778,37.024,0.9504
+doc_8,Document/Text,Direct_HR,1,WebP,80,18228,17.8,0.5563,39.763,0.9715
+doc_8,Document/Text,Direct_HR,1,WebP,90,27936,27.28,0.8525,43.078,0.9858
+doc_8,Document/Text,Direct_HR,1,AVIF,20,4574,4.47,0.1396,31.496,0.9006
+doc_8,Document/Text,Direct_HR,1,AVIF,40,8280,8.09,0.2527,34.948,0.9426
+doc_8,Document/Text,Direct_HR,1,AVIF,50,12415,12.12,0.3789,37.607,0.9637
+doc_8,Document/Text,Direct_HR,1,AVIF,60,16619,16.23,0.5072,39.92,0.9759
+doc_8,Document/Text,Direct_HR,1,AVIF,80,27111,26.48,0.8274,44.104,0.9899
+doc_8,Document/Text,Direct_HR,1,AVIF,90,36581,35.72,1.1164,46.128,0.994
+logo_1,Logo/Graphics,Direct_HR,1,PNG,100,45197,44.14,1.3793,inf,1.0
+logo_1,Logo/Graphics,Direct_HR,1,JPEG,20,14288,13.95,0.436,27.826,0.9168
+logo_1,Logo/Graphics,Direct_HR,1,JPEG,40,19375,18.92,0.5913,29.607,0.9295
+logo_1,Logo/Graphics,Direct_HR,1,JPEG,50,21483,20.98,0.6556,30.273,0.9331
+logo_1,Logo/Graphics,Direct_HR,1,JPEG,60,23703,23.15,0.7234,30.942,0.9363
+logo_1,Logo/Graphics,Direct_HR,1,JPEG,80,32133,31.38,0.9806,32.958,0.9499
+logo_1,Logo/Graphics,Direct_HR,1,JPEG,90,43134,42.12,1.3163,34.48,0.9612
+logo_1,Logo/Graphics,Direct_HR,1,WebP,20,8934,8.72,0.2726,30.719,0.9548
+logo_1,Logo/Graphics,Direct_HR,1,WebP,40,11992,11.71,0.366,32.361,0.9602
+logo_1,Logo/Graphics,Direct_HR,1,WebP,50,13452,13.14,0.4105,32.944,0.9618
+logo_1,Logo/Graphics,Direct_HR,1,WebP,60,14554,14.21,0.4442,33.354,0.9636
+logo_1,Logo/Graphics,Direct_HR,1,WebP,80,18530,18.1,0.5655,34.263,0.9674
+logo_1,Logo/Graphics,Direct_HR,1,WebP,90,25302,24.71,0.7722,34.993,0.9707
+logo_1,Logo/Graphics,Direct_HR,1,AVIF,20,4043,3.95,0.1234,29.422,0.9565
+logo_1,Logo/Graphics,Direct_HR,1,AVIF,40,6706,6.55,0.2047,32.241,0.9654
+logo_1,Logo/Graphics,Direct_HR,1,AVIF,50,8586,8.38,0.262,33.607,0.9687
+logo_1,Logo/Graphics,Direct_HR,1,AVIF,60,10856,10.6,0.3313,34.512,0.9708
+logo_1,Logo/Graphics,Direct_HR,1,AVIF,80,15624,15.26,0.4768,35.157,0.9721
+logo_1,Logo/Graphics,Direct_HR,1,AVIF,90,19127,18.68,0.5837,35.277,0.9723
+logo_2,Logo/Graphics,Direct_HR,1,PNG,100,15962,15.59,0.4871,inf,1.0
+logo_2,Logo/Graphics,Direct_HR,1,JPEG,20,10006,9.77,0.3054,30.231,0.9442
+logo_2,Logo/Graphics,Direct_HR,1,JPEG,40,12700,12.4,0.3876,32.406,0.9558
+logo_2,Logo/Graphics,Direct_HR,1,JPEG,50,13907,13.58,0.4244,33.033,0.9576
+logo_2,Logo/Graphics,Direct_HR,1,JPEG,60,14963,14.61,0.4566,33.708,0.9627
+logo_2,Logo/Graphics,Direct_HR,1,JPEG,80,19420,18.96,0.5927,35.715,0.9724
+logo_2,Logo/Graphics,Direct_HR,1,JPEG,90,24885,24.3,0.7594,37.277,0.9805
+logo_2,Logo/Graphics,Direct_HR,1,WebP,20,4162,4.06,0.127,33.12,0.9669
+logo_2,Logo/Graphics,Direct_HR,1,WebP,40,5480,5.35,0.1672,35.011,0.9759
+logo_2,Logo/Graphics,Direct_HR,1,WebP,50,6056,5.91,0.1848,35.859,0.9777
+logo_2,Logo/Graphics,Direct_HR,1,WebP,60,6578,6.42,0.2007,36.362,0.9792
+logo_2,Logo/Graphics,Direct_HR,1,WebP,80,8426,8.23,0.2571,37.499,0.9832
+logo_2,Logo/Graphics,Direct_HR,1,WebP,90,11160,10.9,0.3406,38.077,0.9853
+logo_2,Logo/Graphics,Direct_HR,1,AVIF,20,1737,1.7,0.053,33.249,0.9746
+logo_2,Logo/Graphics,Direct_HR,1,AVIF,40,2610,2.55,0.0797,35.279,0.9803
+logo_2,Logo/Graphics,Direct_HR,1,AVIF,50,3286,3.21,0.1003,36.439,0.9831
+logo_2,Logo/Graphics,Direct_HR,1,AVIF,60,4267,4.17,0.1302,37.458,0.9847
+logo_2,Logo/Graphics,Direct_HR,1,AVIF,80,5833,5.7,0.178,38.014,0.9858
+logo_2,Logo/Graphics,Direct_HR,1,AVIF,90,7357,7.18,0.2245,38.119,0.9861
+logo_3,Logo/Graphics,Direct_HR,1,PNG,100,14149,13.82,0.4318,inf,1.0
+logo_3,Logo/Graphics,Direct_HR,1,JPEG,20,8859,8.65,0.2704,34.638,0.9813
+logo_3,Logo/Graphics,Direct_HR,1,JPEG,40,10754,10.5,0.3282,38.44,0.9833
+logo_3,Logo/Graphics,Direct_HR,1,JPEG,50,11514,11.24,0.3514,39.672,0.9889
+logo_3,Logo/Graphics,Direct_HR,1,JPEG,60,12262,11.97,0.3742,40.97,0.9903
+logo_3,Logo/Graphics,Direct_HR,1,JPEG,80,14889,14.54,0.4544,45.328,0.9945
+logo_3,Logo/Graphics,Direct_HR,1,JPEG,90,18182,17.76,0.5549,50.617,0.9977
+logo_3,Logo/Graphics,Direct_HR,1,WebP,20,3190,3.12,0.0974,40.148,0.991
+logo_3,Logo/Graphics,Direct_HR,1,WebP,40,3878,3.79,0.1183,43.698,0.9957
+logo_3,Logo/Graphics,Direct_HR,1,WebP,50,4206,4.11,0.1284,44.876,0.9952
+logo_3,Logo/Graphics,Direct_HR,1,WebP,60,4468,4.36,0.1364,46.121,0.9966
+logo_3,Logo/Graphics,Direct_HR,1,WebP,80,5482,5.35,0.1673,49.884,0.9983
+logo_3,Logo/Graphics,Direct_HR,1,WebP,90,6842,6.68,0.2088,54.646,0.9992
+logo_3,Logo/Graphics,Direct_HR,1,AVIF,20,1730,1.69,0.0528,34.468,0.9891
+logo_3,Logo/Graphics,Direct_HR,1,AVIF,40,2547,2.49,0.0777,39.734,0.9948
+logo_3,Logo/Graphics,Direct_HR,1,AVIF,50,3187,3.11,0.0973,44.853,0.9984
+logo_3,Logo/Graphics,Direct_HR,1,AVIF,60,3750,3.66,0.1144,49.306,0.9994
+logo_3,Logo/Graphics,Direct_HR,1,AVIF,80,4657,4.55,0.1421,54.587,0.9998
+logo_3,Logo/Graphics,Direct_HR,1,AVIF,90,5543,5.41,0.1692,60.558,0.9999
+logo_4,Logo/Graphics,Direct_HR,1,PNG,100,40690,39.74,1.2418,inf,1.0
+logo_4,Logo/Graphics,Direct_HR,1,JPEG,20,17536,17.12,0.5352,29.505,0.9546
+logo_4,Logo/Graphics,Direct_HR,1,JPEG,40,23760,23.2,0.7251,33.359,0.9669
+logo_4,Logo/Graphics,Direct_HR,1,JPEG,50,25905,25.3,0.7906,34.673,0.9751
+logo_4,Logo/Graphics,Direct_HR,1,JPEG,60,27951,27.3,0.853,36.001,0.9795
+logo_4,Logo/Graphics,Direct_HR,1,JPEG,80,35835,35.0,1.0936,40.694,0.9895
+logo_4,Logo/Graphics,Direct_HR,1,JPEG,90,45477,44.41,1.3878,45.795,0.9956
+logo_4,Logo/Graphics,Direct_HR,1,WebP,20,9528,9.3,0.2908,35.042,0.9859
+logo_4,Logo/Graphics,Direct_HR,1,WebP,40,12116,11.83,0.3698,38.398,0.9905
+logo_4,Logo/Graphics,Direct_HR,1,WebP,50,13288,12.98,0.4055,39.858,0.9923
+logo_4,Logo/Graphics,Direct_HR,1,WebP,60,14184,13.85,0.4329,41.12,0.9952
+logo_4,Logo/Graphics,Direct_HR,1,WebP,80,17218,16.81,0.5255,44.684,0.9967
+logo_4,Logo/Graphics,Direct_HR,1,WebP,90,21756,21.25,0.6639,49.779,0.9986
+logo_4,Logo/Graphics,Direct_HR,1,AVIF,20,4725,4.61,0.1442,29.629,0.9753
+logo_4,Logo/Graphics,Direct_HR,1,AVIF,40,7110,6.94,0.217,34.872,0.9891
+logo_4,Logo/Graphics,Direct_HR,1,AVIF,50,9032,8.82,0.2756,39.409,0.9962
+logo_4,Logo/Graphics,Direct_HR,1,AVIF,60,10824,10.57,0.3303,43.078,0.9988
+logo_4,Logo/Graphics,Direct_HR,1,AVIF,80,14517,14.18,0.443,49.305,0.9996
+logo_4,Logo/Graphics,Direct_HR,1,AVIF,90,17640,17.23,0.5383,54.915,0.9999
+logo_5,Logo/Graphics,Direct_HR,1,PNG,100,45362,44.3,1.3843,inf,1.0
+logo_5,Logo/Graphics,Direct_HR,1,JPEG,20,10230,9.99,0.3122,31.102,0.9736
+logo_5,Logo/Graphics,Direct_HR,1,JPEG,40,12931,12.63,0.3946,33.494,0.9815
+logo_5,Logo/Graphics,Direct_HR,1,JPEG,50,14038,13.71,0.4284,34.217,0.9843
+logo_5,Logo/Graphics,Direct_HR,1,JPEG,60,15177,14.82,0.4632,34.998,0.9863
+logo_5,Logo/Graphics,Direct_HR,1,JPEG,80,19279,18.83,0.5883,37.615,0.9919
+logo_5,Logo/Graphics,Direct_HR,1,JPEG,90,24363,23.79,0.7435,39.624,0.9953
+logo_5,Logo/Graphics,Direct_HR,1,WebP,20,4688,4.58,0.1431,33.989,0.9865
+logo_5,Logo/Graphics,Direct_HR,1,WebP,40,6276,6.13,0.1915,36.285,0.9913
+logo_5,Logo/Graphics,Direct_HR,1,WebP,50,6994,6.83,0.2134,37.104,0.9925
+logo_5,Logo/Graphics,Direct_HR,1,WebP,60,7594,7.42,0.2318,37.742,0.9934
+logo_5,Logo/Graphics,Direct_HR,1,WebP,80,9800,9.57,0.2991,39.314,0.9957
+logo_5,Logo/Graphics,Direct_HR,1,WebP,90,13132,12.82,0.4008,40.398,0.997
+logo_5,Logo/Graphics,Direct_HR,1,AVIF,20,2303,2.25,0.0703,30.322,0.9759
+logo_5,Logo/Graphics,Direct_HR,1,AVIF,40,3656,3.57,0.1116,33.939,0.986
+logo_5,Logo/Graphics,Direct_HR,1,AVIF,50,4943,4.83,0.1508,36.044,0.9907
+logo_5,Logo/Graphics,Direct_HR,1,AVIF,60,6546,6.39,0.1998,37.964,0.9942
+logo_5,Logo/Graphics,Direct_HR,1,AVIF,80,10169,9.93,0.3103,40.327,0.9971
+logo_5,Logo/Graphics,Direct_HR,1,AVIF,90,12756,12.46,0.3893,40.804,0.9975
+logo_6,Logo/Graphics,Direct_HR,1,PNG,100,25806,25.2,0.7875,inf,1.0
+logo_6,Logo/Graphics,Direct_HR,1,JPEG,20,11185,10.92,0.3413,27.672,0.9097
+logo_6,Logo/Graphics,Direct_HR,1,JPEG,40,14658,14.31,0.4473,29.426,0.9267
+logo_6,Logo/Graphics,Direct_HR,1,JPEG,50,16096,15.72,0.4912,29.99,0.9326
+logo_6,Logo/Graphics,Direct_HR,1,JPEG,60,17599,17.19,0.5371,30.559,0.9373
+logo_6,Logo/Graphics,Direct_HR,1,JPEG,80,23442,22.89,0.7154,32.134,0.9537
+logo_6,Logo/Graphics,Direct_HR,1,JPEG,90,31083,30.35,0.9486,32.954,0.966
+logo_6,Logo/Graphics,Direct_HR,1,WebP,20,5586,5.46,0.1705,30.955,0.9546
+logo_6,Logo/Graphics,Direct_HR,1,WebP,40,7502,7.33,0.2289,32.167,0.9632
+logo_6,Logo/Graphics,Direct_HR,1,WebP,50,8284,8.09,0.2528,32.433,0.9662
+logo_6,Logo/Graphics,Direct_HR,1,WebP,60,8896,8.69,0.2715,32.666,0.968
+logo_6,Logo/Graphics,Direct_HR,1,WebP,80,11376,11.11,0.3472,33.105,0.9721
+logo_6,Logo/Graphics,Direct_HR,1,WebP,90,15004,14.65,0.4579,33.463,0.9752
+logo_6,Logo/Graphics,Direct_HR,1,AVIF,20,2954,2.88,0.0901,30.078,0.9589
+logo_6,Logo/Graphics,Direct_HR,1,AVIF,40,4386,4.28,0.1339,32.011,0.9687
+logo_6,Logo/Graphics,Direct_HR,1,AVIF,50,5557,5.43,0.1696,32.716,0.9724
+logo_6,Logo/Graphics,Direct_HR,1,AVIF,60,6836,6.68,0.2086,33.183,0.9747
+logo_6,Logo/Graphics,Direct_HR,1,AVIF,80,9394,9.17,0.2867,33.417,0.9764
+logo_6,Logo/Graphics,Direct_HR,1,AVIF,90,11348,11.08,0.3463,33.441,0.9767
+logo_7,Logo/Graphics,Direct_HR,1,PNG,100,60117,58.71,1.8346,inf,1.0
+logo_7,Logo/Graphics,Direct_HR,1,JPEG,20,9739,9.51,0.2972,31.523,0.9168
+logo_7,Logo/Graphics,Direct_HR,1,JPEG,40,12429,12.14,0.3793,33.645,0.9394
+logo_7,Logo/Graphics,Direct_HR,1,JPEG,50,13745,13.42,0.4195,34.199,0.9427
+logo_7,Logo/Graphics,Direct_HR,1,JPEG,60,14987,14.64,0.4574,34.751,0.9493
+logo_7,Logo/Graphics,Direct_HR,1,JPEG,80,20051,19.58,0.6119,36.882,0.9644
+logo_7,Logo/Graphics,Direct_HR,1,JPEG,90,26696,26.07,0.8147,38.481,0.976
+logo_7,Logo/Graphics,Direct_HR,1,WebP,20,4236,4.14,0.1293,33.456,0.9578
+logo_7,Logo/Graphics,Direct_HR,1,WebP,40,5536,5.41,0.1689,36.106,0.971
+logo_7,Logo/Graphics,Direct_HR,1,WebP,50,6260,6.11,0.191,36.827,0.974
+logo_7,Logo/Graphics,Direct_HR,1,WebP,60,6814,6.65,0.2079,37.261,0.9751
+logo_7,Logo/Graphics,Direct_HR,1,WebP,80,8944,8.73,0.2729,38.452,0.9798
+logo_7,Logo/Graphics,Direct_HR,1,WebP,90,12526,12.23,0.3823,39.353,0.9836
+logo_7,Logo/Graphics,Direct_HR,1,AVIF,20,2725,2.66,0.0832,36.183,0.9766
+logo_7,Logo/Graphics,Direct_HR,1,AVIF,40,4449,4.34,0.1358,38.232,0.9824
+logo_7,Logo/Graphics,Direct_HR,1,AVIF,50,5676,5.54,0.1732,39.018,0.9843
+logo_7,Logo/Graphics,Direct_HR,1,AVIF,60,6421,6.27,0.196,39.262,0.9849
+logo_7,Logo/Graphics,Direct_HR,1,AVIF,80,8910,8.7,0.2719,39.504,0.986
+logo_7,Logo/Graphics,Direct_HR,1,AVIF,90,11175,10.91,0.341,39.572,0.9863
+logo_8,Logo/Graphics,Direct_HR,1,PNG,100,13968,13.64,0.4263,inf,1.0
+logo_8,Logo/Graphics,Direct_HR,1,JPEG,20,7956,7.77,0.2428,34.892,0.9753
+logo_8,Logo/Graphics,Direct_HR,1,JPEG,40,9593,9.37,0.2928,38.511,0.9702
+logo_8,Logo/Graphics,Direct_HR,1,JPEG,50,10226,9.99,0.3121,39.652,0.9837
+logo_8,Logo/Graphics,Direct_HR,1,JPEG,60,10943,10.69,0.334,40.911,0.9853
+logo_8,Logo/Graphics,Direct_HR,1,JPEG,80,13406,13.09,0.4091,45.49,0.992
+logo_8,Logo/Graphics,Direct_HR,1,JPEG,90,16450,16.06,0.502,50.783,0.9968
+logo_8,Logo/Graphics,Direct_HR,1,WebP,20,2914,2.85,0.0889,40.331,0.981
+logo_8,Logo/Graphics,Direct_HR,1,WebP,40,3502,3.42,0.1069,43.68,0.9917
+logo_8,Logo/Graphics,Direct_HR,1,WebP,50,3826,3.74,0.1168,45.324,0.9925
+logo_8,Logo/Graphics,Direct_HR,1,WebP,60,4074,3.98,0.1243,46.492,0.993
+logo_8,Logo/Graphics,Direct_HR,1,WebP,80,4910,4.79,0.1498,50.161,0.9971
+logo_8,Logo/Graphics,Direct_HR,1,WebP,90,6086,5.94,0.1857,54.902,0.9981
+logo_8,Logo/Graphics,Direct_HR,1,AVIF,20,2127,2.08,0.0649,37.857,0.9916
+logo_8,Logo/Graphics,Direct_HR,1,AVIF,40,2997,2.93,0.0915,43.48,0.9967
+logo_8,Logo/Graphics,Direct_HR,1,AVIF,50,3442,3.36,0.105,47.821,0.9984
+logo_8,Logo/Graphics,Direct_HR,1,AVIF,60,3786,3.7,0.1155,51.424,0.9996
+logo_8,Logo/Graphics,Direct_HR,1,AVIF,80,4607,4.5,0.1406,57.694,0.9999
+logo_8,Logo/Graphics,Direct_HR,1,AVIF,90,5270,5.15,0.1608,63.891,1.0
+photo_1,Natural Photo,Direct_HR,1,PNG,100,533442,520.94,16.2794,inf,1.0
+photo_1,Natural Photo,Direct_HR,1,JPEG,20,23603,23.05,0.7203,26.722,0.7985
+photo_1,Natural Photo,Direct_HR,1,JPEG,40,36549,35.69,1.1154,28.868,0.8695
+photo_1,Natural Photo,Direct_HR,1,JPEG,50,41921,40.94,1.2793,29.605,0.8878
+photo_1,Natural Photo,Direct_HR,1,JPEG,60,47921,46.8,1.4624,30.349,0.9041
+photo_1,Natural Photo,Direct_HR,1,JPEG,80,71927,70.24,2.195,33.159,0.9455
+photo_1,Natural Photo,Direct_HR,1,JPEG,90,105782,103.3,3.2282,36.791,0.973
+photo_1,Natural Photo,Direct_HR,1,WebP,20,21868,21.36,0.6674,28.18,0.8386
+photo_1,Natural Photo,Direct_HR,1,WebP,40,34150,33.35,1.0422,30.641,0.9059
+photo_1,Natural Photo,Direct_HR,1,WebP,50,39952,39.02,1.2192,31.65,0.9244
+photo_1,Natural Photo,Direct_HR,1,WebP,60,45436,44.37,1.3866,32.595,0.9379
+photo_1,Natural Photo,Direct_HR,1,WebP,80,64632,63.12,1.9724,35.66,0.9673
+photo_1,Natural Photo,Direct_HR,1,WebP,90,95056,92.83,2.9009,39.737,0.9857
+photo_1,Natural Photo,Direct_HR,1,AVIF,20,6885,6.72,0.2101,24.941,0.6737
+photo_1,Natural Photo,Direct_HR,1,AVIF,40,17308,16.9,0.5282,28.018,0.8308
+photo_1,Natural Photo,Direct_HR,1,AVIF,50,27914,27.26,0.8519,30.367,0.8979
+photo_1,Natural Photo,Direct_HR,1,AVIF,60,41774,40.79,1.2748,32.805,0.9391
+photo_1,Natural Photo,Direct_HR,1,AVIF,80,78281,76.45,2.3889,38.272,0.9794
+photo_1,Natural Photo,Direct_HR,1,AVIF,90,108615,106.07,3.3147,41.487,0.9897
+photo_2,Natural Photo,Direct_HR,1,PNG,100,133256,130.13,4.0667,inf,1.0
+photo_2,Natural Photo,Direct_HR,1,JPEG,20,8764,8.56,0.2675,36.145,0.9338
+photo_2,Natural Photo,Direct_HR,1,JPEG,40,11912,11.63,0.3635,39.863,0.9643
+photo_2,Natural Photo,Direct_HR,1,JPEG,50,13242,12.93,0.4041,41.048,0.9705
+photo_2,Natural Photo,Direct_HR,1,JPEG,60,14683,14.34,0.4481,42.002,0.9769
+photo_2,Natural Photo,Direct_HR,1,JPEG,80,20052,19.58,0.6119,45.536,0.987
+photo_2,Natural Photo,Direct_HR,1,JPEG,90,27815,27.16,0.8488,47.932,0.9916
+photo_2,Natural Photo,Direct_HR,1,WebP,20,3064,2.99,0.0935,36.31,0.9441
+photo_2,Natural Photo,Direct_HR,1,WebP,40,4172,4.07,0.1273,38.011,0.9554
+photo_2,Natural Photo,Direct_HR,1,WebP,50,4632,4.52,0.1414,39.047,0.96
+photo_2,Natural Photo,Direct_HR,1,WebP,60,5158,5.04,0.1574,39.845,0.9645
+photo_2,Natural Photo,Direct_HR,1,WebP,80,7572,7.39,0.2311,42.329,0.9773
+photo_2,Natural Photo,Direct_HR,1,WebP,90,12432,12.14,0.3794,45.249,0.9859
+photo_2,Natural Photo,Direct_HR,1,AVIF,20,2378,2.32,0.0726,37.538,0.9496
+photo_2,Natural Photo,Direct_HR,1,AVIF,40,4279,4.18,0.1306,41.467,0.9749
+photo_2,Natural Photo,Direct_HR,1,AVIF,50,5809,5.67,0.1773,43.489,0.982
+photo_2,Natural Photo,Direct_HR,1,AVIF,60,7267,7.1,0.2218,45.045,0.9859
+photo_2,Natural Photo,Direct_HR,1,AVIF,80,11979,11.7,0.3656,47.794,0.9914
+photo_2,Natural Photo,Direct_HR,1,AVIF,90,15898,15.53,0.4852,48.735,0.9929
+photo_3,Natural Photo,Direct_HR,1,PNG,100,149868,146.36,4.5736,inf,1.0
+photo_3,Natural Photo,Direct_HR,1,JPEG,20,9568,9.34,0.292,36.417,0.9418
+photo_3,Natural Photo,Direct_HR,1,JPEG,40,12950,12.65,0.3952,40.291,0.9701
+photo_3,Natural Photo,Direct_HR,1,JPEG,50,14400,14.06,0.4395,41.546,0.9761
+photo_3,Natural Photo,Direct_HR,1,JPEG,60,15977,15.6,0.4876,42.333,0.9807
+photo_3,Natural Photo,Direct_HR,1,JPEG,80,21748,21.24,0.6637,45.794,0.989
+photo_3,Natural Photo,Direct_HR,1,JPEG,90,30210,29.5,0.9219,48.226,0.9929
+photo_3,Natural Photo,Direct_HR,1,WebP,20,3690,3.6,0.1126,36.553,0.9467
+photo_3,Natural Photo,Direct_HR,1,WebP,40,4968,4.85,0.1516,38.729,0.9599
+photo_3,Natural Photo,Direct_HR,1,WebP,50,5576,5.45,0.1702,39.341,0.9641
+photo_3,Natural Photo,Direct_HR,1,WebP,60,6294,6.15,0.1921,40.177,0.9681
+photo_3,Natural Photo,Direct_HR,1,WebP,80,9014,8.8,0.2751,42.504,0.9793
+photo_3,Natural Photo,Direct_HR,1,WebP,90,14658,14.31,0.4473,45.287,0.9873
+photo_3,Natural Photo,Direct_HR,1,AVIF,20,2794,2.73,0.0853,37.372,0.9527
+photo_3,Natural Photo,Direct_HR,1,AVIF,40,4765,4.65,0.1454,41.098,0.9757
+photo_3,Natural Photo,Direct_HR,1,AVIF,50,6398,6.25,0.1953,42.972,0.9828
+photo_3,Natural Photo,Direct_HR,1,AVIF,60,8310,8.12,0.2536,44.518,0.9868
+photo_3,Natural Photo,Direct_HR,1,AVIF,80,13549,13.23,0.4135,47.078,0.9919
+photo_3,Natural Photo,Direct_HR,1,AVIF,90,18140,17.71,0.5536,48.175,0.9938
+photo_4,Natural Photo,Direct_HR,1,PNG,100,450075,439.53,13.7352,inf,1.0
+photo_4,Natural Photo,Direct_HR,1,JPEG,20,20956,20.46,0.6395,29.921,0.8597
+photo_4,Natural Photo,Direct_HR,1,JPEG,40,32316,31.56,0.9862,32.772,0.9232
+photo_4,Natural Photo,Direct_HR,1,JPEG,50,36940,36.07,1.1273,33.697,0.937
+photo_4,Natural Photo,Direct_HR,1,JPEG,60,41638,40.66,1.2707,34.514,0.9475
+photo_4,Natural Photo,Direct_HR,1,JPEG,80,60152,58.74,1.8357,37.243,0.9705
+photo_4,Natural Photo,Direct_HR,1,JPEG,90,86433,84.41,2.6377,40.207,0.9843
+photo_4,Natural Photo,Direct_HR,1,WebP,20,16870,16.47,0.5148,30.076,0.8543
+photo_4,Natural Photo,Direct_HR,1,WebP,40,25482,24.88,0.7776,32.218,0.9119
+photo_4,Natural Photo,Direct_HR,1,WebP,50,28994,28.31,0.8848,33.049,0.9264
+photo_4,Natural Photo,Direct_HR,1,WebP,60,33088,32.31,1.0098,33.904,0.939
+photo_4,Natural Photo,Direct_HR,1,WebP,80,48322,47.19,1.4747,36.784,0.968
+photo_4,Natural Photo,Direct_HR,1,WebP,90,77596,75.78,2.368,40.956,0.9874
+photo_4,Natural Photo,Direct_HR,1,AVIF,20,7178,7.01,0.2191,27.847,0.7559
+photo_4,Natural Photo,Direct_HR,1,AVIF,40,16216,15.84,0.4949,31.498,0.8928
+photo_4,Natural Photo,Direct_HR,1,AVIF,50,24463,23.89,0.7466,33.745,0.9362
+photo_4,Natural Photo,Direct_HR,1,AVIF,60,34968,34.15,1.0671,36.148,0.9628
+photo_4,Natural Photo,Direct_HR,1,AVIF,80,60407,58.99,1.8435,40.607,0.986
+photo_4,Natural Photo,Direct_HR,1,AVIF,90,85175,83.18,2.5993,43.366,0.9929
+photo_5,Natural Photo,Direct_HR,1,PNG,100,336363,328.48,10.265,inf,1.0
+photo_5,Natural Photo,Direct_HR,1,JPEG,20,15371,15.01,0.4691,31.623,0.8997
+photo_5,Natural Photo,Direct_HR,1,JPEG,40,22778,22.24,0.6951,34.608,0.9425
+photo_5,Natural Photo,Direct_HR,1,JPEG,50,25998,25.39,0.7934,35.522,0.9522
+photo_5,Natural Photo,Direct_HR,1,JPEG,60,29273,28.59,0.8933,36.429,0.9599
+photo_5,Natural Photo,Direct_HR,1,JPEG,80,42545,41.55,1.2984,39.177,0.9766
+photo_5,Natural Photo,Direct_HR,1,JPEG,90,61432,59.99,1.8748,41.983,0.9863
+photo_5,Natural Photo,Direct_HR,1,WebP,20,10258,10.02,0.313,31.618,0.89
+photo_5,Natural Photo,Direct_HR,1,WebP,40,15206,14.85,0.4641,33.804,0.9298
+photo_5,Natural Photo,Direct_HR,1,WebP,50,17198,16.79,0.5248,34.577,0.9393
+photo_5,Natural Photo,Direct_HR,1,WebP,60,19548,19.09,0.5966,35.353,0.9488
+photo_5,Natural Photo,Direct_HR,1,WebP,80,28994,28.31,0.8848,37.891,0.9685
+photo_5,Natural Photo,Direct_HR,1,WebP,90,46878,45.78,1.4306,41.501,0.9841
+photo_5,Natural Photo,Direct_HR,1,AVIF,20,5658,5.53,0.1727,30.353,0.8638
+photo_5,Natural Photo,Direct_HR,1,AVIF,40,11525,11.25,0.3517,34.093,0.9353
+photo_5,Natural Photo,Direct_HR,1,AVIF,50,16625,16.24,0.5074,36.168,0.958
+photo_5,Natural Photo,Direct_HR,1,AVIF,60,23271,22.73,0.7102,38.378,0.9721
+photo_5,Natural Photo,Direct_HR,1,AVIF,80,40152,39.21,1.2253,42.363,0.9867
+photo_5,Natural Photo,Direct_HR,1,AVIF,90,56801,55.47,1.7334,44.635,0.9917
+photo_6,Natural Photo,Direct_HR,1,PNG,100,158685,154.97,4.8427,inf,1.0
+photo_6,Natural Photo,Direct_HR,1,JPEG,20,15607,15.24,0.4763,35.499,0.9397
+photo_6,Natural Photo,Direct_HR,1,JPEG,40,22220,21.7,0.6781,39.449,0.974
+photo_6,Natural Photo,Direct_HR,1,JPEG,50,24918,24.33,0.7604,40.753,0.9805
+photo_6,Natural Photo,Direct_HR,1,JPEG,60,27700,27.05,0.8453,41.954,0.985
+photo_6,Natural Photo,Direct_HR,1,JPEG,80,38414,37.51,1.1723,45.532,0.9932
+photo_6,Natural Photo,Direct_HR,1,JPEG,90,52851,51.61,1.6129,48.814,0.9967
+photo_6,Natural Photo,Direct_HR,1,WebP,20,9816,9.59,0.2996,34.539,0.9229
+photo_6,Natural Photo,Direct_HR,1,WebP,40,13608,13.29,0.4153,36.632,0.9532
+photo_6,Natural Photo,Direct_HR,1,WebP,50,15022,14.67,0.4584,37.406,0.9604
+photo_6,Natural Photo,Direct_HR,1,WebP,60,16764,16.37,0.5116,38.168,0.9666
+photo_6,Natural Photo,Direct_HR,1,WebP,80,22798,22.26,0.6957,40.661,0.9805
+photo_6,Natural Photo,Direct_HR,1,WebP,90,35466,34.63,1.0823,44.518,0.9916
+photo_6,Natural Photo,Direct_HR,1,AVIF,20,4875,4.76,0.1488,32.697,0.8977
+photo_6,Natural Photo,Direct_HR,1,AVIF,40,8957,8.75,0.2733,37.246,0.9603
+photo_6,Natural Photo,Direct_HR,1,AVIF,50,12354,12.06,0.377,39.803,0.9771
+photo_6,Natural Photo,Direct_HR,1,AVIF,60,16866,16.47,0.5147,42.714,0.9874
+photo_6,Natural Photo,Direct_HR,1,AVIF,80,25627,25.03,0.7821,47.019,0.9949
+photo_6,Natural Photo,Direct_HR,1,AVIF,90,34587,33.78,1.0555,49.987,0.9973
+photo_7,Natural Photo,Direct_HR,1,PNG,100,416847,407.08,12.7212,inf,1.0
+photo_7,Natural Photo,Direct_HR,1,JPEG,20,21486,20.98,0.6557,29.178,0.8878
+photo_7,Natural Photo,Direct_HR,1,JPEG,40,31300,30.57,0.9552,31.763,0.929
+photo_7,Natural Photo,Direct_HR,1,JPEG,50,35364,34.54,1.0792,32.575,0.9383
+photo_7,Natural Photo,Direct_HR,1,JPEG,60,39592,38.66,1.2083,33.324,0.946
+photo_7,Natural Photo,Direct_HR,1,JPEG,80,56142,54.83,1.7133,35.796,0.9651
+photo_7,Natural Photo,Direct_HR,1,JPEG,90,78997,77.15,2.4108,38.232,0.9781
+photo_7,Natural Photo,Direct_HR,1,WebP,20,16726,16.33,0.5104,30.141,0.9152
+photo_7,Natural Photo,Direct_HR,1,WebP,40,22982,22.44,0.7014,32.308,0.9415
+photo_7,Natural Photo,Direct_HR,1,WebP,50,25816,25.21,0.7878,32.977,0.9464
+photo_7,Natural Photo,Direct_HR,1,WebP,60,28790,28.12,0.8786,33.745,0.954
+photo_7,Natural Photo,Direct_HR,1,WebP,80,39818,38.88,1.2151,35.936,0.9677
+photo_7,Natural Photo,Direct_HR,1,WebP,90,62578,61.11,1.9097,38.891,0.9819
+photo_7,Natural Photo,Direct_HR,1,AVIF,20,7938,7.75,0.2422,27.705,0.8646
+photo_7,Natural Photo,Direct_HR,1,AVIF,40,14243,13.91,0.4347,31.386,0.9312
+photo_7,Natural Photo,Direct_HR,1,AVIF,50,19685,19.22,0.6007,33.431,0.9528
+photo_7,Natural Photo,Direct_HR,1,AVIF,60,27036,26.4,0.8251,35.36,0.9658
+photo_7,Natural Photo,Direct_HR,1,AVIF,80,47476,46.36,1.4489,38.757,0.9818
+photo_7,Natural Photo,Direct_HR,1,AVIF,90,65400,63.87,1.9958,40.177,0.9867
+photo_8,Natural Photo,Direct_HR,1,PNG,100,277591,271.08,8.4714,inf,1.0
+photo_8,Natural Photo,Direct_HR,1,JPEG,20,12616,12.32,0.385,31.625,0.8652
+photo_8,Natural Photo,Direct_HR,1,JPEG,40,18137,17.71,0.5535,34.664,0.914
+photo_8,Natural Photo,Direct_HR,1,JPEG,50,20606,20.12,0.6288,35.519,0.9262
+photo_8,Natural Photo,Direct_HR,1,JPEG,60,23255,22.71,0.7097,36.27,0.935
+photo_8,Natural Photo,Direct_HR,1,JPEG,80,33637,32.85,1.0265,38.748,0.9575
+photo_8,Natural Photo,Direct_HR,1,JPEG,90,48233,47.1,1.472,40.962,0.9718
+photo_8,Natural Photo,Direct_HR,1,WebP,20,8302,8.11,0.2534,32.549,0.9058
+photo_8,Natural Photo,Direct_HR,1,WebP,40,11102,10.84,0.3388,34.465,0.927
+photo_8,Natural Photo,Direct_HR,1,WebP,50,12626,12.33,0.3853,35.27,0.9344
+photo_8,Natural Photo,Direct_HR,1,WebP,60,13934,13.61,0.4252,35.993,0.9402
+photo_8,Natural Photo,Direct_HR,1,WebP,80,19626,19.17,0.5989,38.015,0.955
+photo_8,Natural Photo,Direct_HR,1,WebP,90,31852,31.11,0.972,40.912,0.9722
+photo_8,Natural Photo,Direct_HR,1,AVIF,20,4949,4.83,0.151,33.107,0.9148
+photo_8,Natural Photo,Direct_HR,1,AVIF,40,8513,8.31,0.2598,36.512,0.9484
+photo_8,Natural Photo,Direct_HR,1,AVIF,50,11629,11.36,0.3549,38.22,0.9595
+photo_8,Natural Photo,Direct_HR,1,AVIF,60,15656,15.29,0.4778,39.817,0.9677
+photo_8,Natural Photo,Direct_HR,1,AVIF,80,26589,25.97,0.8114,42.464,0.9795
+photo_8,Natural Photo,Direct_HR,1,AVIF,90,36060,35.21,1.1005,43.424,0.9834
+doc_1,Document/Text,LR_x2_Bicubic,2,JPEG,20,5405,5.28,0.1649,22.457,0.8532
+doc_1,Document/Text,LR_x2_Bicubic,2,JPEG,40,7589,7.41,0.2316,23.467,0.882
+doc_1,Document/Text,LR_x2_Bicubic,2,JPEG,50,8504,8.3,0.2595,23.732,0.8899
+doc_1,Document/Text,LR_x2_Bicubic,2,JPEG,60,9463,9.24,0.2888,23.973,0.897
+doc_1,Document/Text,LR_x2_Bicubic,2,JPEG,80,13009,12.7,0.397,24.434,0.9124
+doc_1,Document/Text,LR_x2_Bicubic,2,JPEG,90,17573,17.16,0.5363,24.657,0.9207
+doc_1,Document/Text,LR_x2_Bicubic,2,WebP,20,4608,4.5,0.1406,23.63,0.8949
+doc_1,Document/Text,LR_x2_Bicubic,2,WebP,40,6280,6.13,0.1917,24.208,0.9093
+doc_1,Document/Text,LR_x2_Bicubic,2,WebP,50,6984,6.82,0.2131,24.348,0.9129
+doc_1,Document/Text,LR_x2_Bicubic,2,WebP,60,7534,7.36,0.2299,24.415,0.9144
+doc_1,Document/Text,LR_x2_Bicubic,2,WebP,80,9612,9.39,0.2933,24.575,0.9193
+doc_1,Document/Text,LR_x2_Bicubic,2,WebP,90,12768,12.47,0.3896,24.645,0.9224
+doc_1,Document/Text,LR_x2_Bicubic,2,AVIF,20,1964,1.92,0.0599,21.262,0.8233
+doc_1,Document/Text,LR_x2_Bicubic,2,AVIF,40,4033,3.94,0.1231,23.093,0.8825
+doc_1,Document/Text,LR_x2_Bicubic,2,AVIF,50,5797,5.66,0.1769,23.846,0.9028
+doc_1,Document/Text,LR_x2_Bicubic,2,AVIF,60,7804,7.62,0.2382,24.272,0.9133
+doc_1,Document/Text,LR_x2_Bicubic,2,AVIF,80,11734,11.46,0.3581,24.623,0.9219
+doc_1,Document/Text,LR_x2_Bicubic,2,AVIF,90,15017,14.67,0.4583,24.684,0.9241
+doc_1,Document/Text,LR_x4_Bicubic,4,JPEG,20,1786,1.74,0.0545,19.908,0.7338
+doc_1,Document/Text,LR_x4_Bicubic,4,JPEG,40,2345,2.29,0.0716,20.254,0.7557
+doc_1,Document/Text,LR_x4_Bicubic,4,JPEG,50,2566,2.51,0.0783,20.32,0.7592
+doc_1,Document/Text,LR_x4_Bicubic,4,JPEG,60,2848,2.78,0.0869,20.408,0.7637
+doc_1,Document/Text,LR_x4_Bicubic,4,JPEG,80,3901,3.81,0.119,20.648,0.779
+doc_1,Document/Text,LR_x4_Bicubic,4,JPEG,90,5210,5.09,0.159,20.739,0.7869
+doc_1,Document/Text,LR_x4_Bicubic,4,WebP,20,1164,1.14,0.0355,20.3,0.7686
+doc_1,Document/Text,LR_x4_Bicubic,4,WebP,40,1688,1.65,0.0515,20.555,0.7805
+doc_1,Document/Text,LR_x4_Bicubic,4,WebP,50,1900,1.86,0.058,20.616,0.7829
+doc_1,Document/Text,LR_x4_Bicubic,4,WebP,60,2076,2.03,0.0634,20.653,0.7853
+doc_1,Document/Text,LR_x4_Bicubic,4,WebP,80,2666,2.6,0.0814,20.722,0.7897
+doc_1,Document/Text,LR_x4_Bicubic,4,WebP,90,3678,3.59,0.1122,20.756,0.7918
+doc_1,Document/Text,LR_x4_Bicubic,4,AVIF,20,636,0.62,0.0194,19.464,0.7265
+doc_1,Document/Text,LR_x4_Bicubic,4,AVIF,40,1129,1.1,0.0345,20.085,0.7574
+doc_1,Document/Text,LR_x4_Bicubic,4,AVIF,50,1570,1.53,0.0479,20.374,0.7711
+doc_1,Document/Text,LR_x4_Bicubic,4,AVIF,60,2191,2.14,0.0669,20.597,0.7836
+doc_1,Document/Text,LR_x4_Bicubic,4,AVIF,80,3331,3.25,0.1017,20.739,0.7908
+doc_1,Document/Text,LR_x4_Bicubic,4,AVIF,90,4161,4.06,0.127,20.766,0.7926
+doc_2,Document/Text,LR_x2_Bicubic,2,JPEG,20,7250,7.08,0.2213,22.138,0.765
+doc_2,Document/Text,LR_x2_Bicubic,2,JPEG,40,10886,10.63,0.3322,23.621,0.8239
+doc_2,Document/Text,LR_x2_Bicubic,2,JPEG,50,12272,11.98,0.3745,23.972,0.8375
+doc_2,Document/Text,LR_x2_Bicubic,2,JPEG,60,13737,13.42,0.4192,24.276,0.8484
+doc_2,Document/Text,LR_x2_Bicubic,2,JPEG,80,19252,18.8,0.5875,25.03,0.8793
+doc_2,Document/Text,LR_x2_Bicubic,2,JPEG,90,26388,25.77,0.8053,25.397,0.8977
+doc_2,Document/Text,LR_x2_Bicubic,2,WebP,20,7526,7.35,0.2297,23.82,0.8389
+doc_2,Document/Text,LR_x2_Bicubic,2,WebP,40,10222,9.98,0.312,24.623,0.8661
+doc_2,Document/Text,LR_x2_Bicubic,2,WebP,50,11360,11.09,0.3467,24.851,0.8744
+doc_2,Document/Text,LR_x2_Bicubic,2,WebP,60,12434,12.14,0.3795,25.013,0.8801
+doc_2,Document/Text,LR_x2_Bicubic,2,WebP,80,15866,15.49,0.4842,25.243,0.8906
+doc_2,Document/Text,LR_x2_Bicubic,2,WebP,90,21258,20.76,0.6487,25.407,0.9014
+doc_2,Document/Text,LR_x2_Bicubic,2,AVIF,20,2507,2.45,0.0765,20.297,0.6764
+doc_2,Document/Text,LR_x2_Bicubic,2,AVIF,40,5779,5.64,0.1764,22.98,0.8127
+doc_2,Document/Text,LR_x2_Bicubic,2,AVIF,50,8293,8.1,0.2531,24.042,0.8523
+doc_2,Document/Text,LR_x2_Bicubic,2,AVIF,60,11279,11.01,0.3442,24.7,0.8744
+doc_2,Document/Text,LR_x2_Bicubic,2,AVIF,80,18306,17.88,0.5587,25.321,0.8973
+doc_2,Document/Text,LR_x2_Bicubic,2,AVIF,90,23718,23.16,0.7238,25.449,0.9044
+doc_2,Document/Text,LR_x4_Bicubic,4,JPEG,20,2142,2.09,0.0654,19.111,0.5734
+doc_2,Document/Text,LR_x4_Bicubic,4,JPEG,40,2954,2.88,0.0901,19.464,0.5985
+doc_2,Document/Text,LR_x4_Bicubic,4,JPEG,50,3365,3.29,0.1027,19.601,0.608
+doc_2,Document/Text,LR_x4_Bicubic,4,JPEG,60,3770,3.68,0.1151,19.717,0.6173
+doc_2,Document/Text,LR_x4_Bicubic,4,JPEG,80,5304,5.18,0.1619,19.981,0.6447
+doc_2,Document/Text,LR_x4_Bicubic,4,JPEG,90,7314,7.14,0.2232,20.135,0.664
+doc_2,Document/Text,LR_x4_Bicubic,4,WebP,20,1836,1.79,0.056,19.543,0.6194
+doc_2,Document/Text,LR_x4_Bicubic,4,WebP,40,2650,2.59,0.0809,19.866,0.6438
+doc_2,Document/Text,LR_x4_Bicubic,4,WebP,50,2972,2.9,0.0907,19.941,0.6504
+doc_2,Document/Text,LR_x4_Bicubic,4,WebP,60,3268,3.19,0.0997,19.996,0.6551
+doc_2,Document/Text,LR_x4_Bicubic,4,WebP,80,4280,4.18,0.1306,20.103,0.6648
+doc_2,Document/Text,LR_x4_Bicubic,4,WebP,90,5732,5.6,0.1749,20.152,0.6705
+doc_2,Document/Text,LR_x4_Bicubic,4,AVIF,20,619,0.6,0.0189,18.433,0.5323
+doc_2,Document/Text,LR_x4_Bicubic,4,AVIF,40,1317,1.29,0.0402,19.179,0.5859
+doc_2,Document/Text,LR_x4_Bicubic,4,AVIF,50,2049,2.0,0.0625,19.629,0.6243
+doc_2,Document/Text,LR_x4_Bicubic,4,AVIF,60,2915,2.85,0.089,19.862,0.6433
+doc_2,Document/Text,LR_x4_Bicubic,4,AVIF,80,4999,4.88,0.1526,20.119,0.6672
+doc_2,Document/Text,LR_x4_Bicubic,4,AVIF,90,6426,6.28,0.1961,20.165,0.6716
+doc_3,Document/Text,LR_x2_Bicubic,2,JPEG,20,5584,5.45,0.1704,24.832,0.7962
+doc_3,Document/Text,LR_x2_Bicubic,2,JPEG,40,7899,7.71,0.2411,25.705,0.834
+doc_3,Document/Text,LR_x2_Bicubic,2,JPEG,50,8840,8.63,0.2698,25.912,0.8459
+doc_3,Document/Text,LR_x2_Bicubic,2,JPEG,60,9882,9.65,0.3016,26.057,0.854
+doc_3,Document/Text,LR_x2_Bicubic,2,JPEG,80,13910,13.58,0.4245,26.529,0.8775
+doc_3,Document/Text,LR_x2_Bicubic,2,JPEG,90,19416,18.96,0.5925,26.8,0.8928
+doc_3,Document/Text,LR_x2_Bicubic,2,WebP,20,3444,3.36,0.1051,25.296,0.8231
+doc_3,Document/Text,LR_x2_Bicubic,2,WebP,40,5036,4.92,0.1537,25.951,0.8549
+doc_3,Document/Text,LR_x2_Bicubic,2,WebP,50,5784,5.65,0.1765,26.318,0.8685
+doc_3,Document/Text,LR_x2_Bicubic,2,WebP,60,6372,6.22,0.1945,26.434,0.8739
+doc_3,Document/Text,LR_x2_Bicubic,2,WebP,80,8786,8.58,0.2681,26.712,0.8878
+doc_3,Document/Text,LR_x2_Bicubic,2,WebP,90,13000,12.7,0.3967,26.88,0.8984
+doc_3,Document/Text,LR_x2_Bicubic,2,AVIF,20,1575,1.54,0.0481,23.976,0.7581
+doc_3,Document/Text,LR_x2_Bicubic,2,AVIF,40,3101,3.03,0.0946,25.396,0.8274
+doc_3,Document/Text,LR_x2_Bicubic,2,AVIF,50,4602,4.49,0.1404,26.057,0.8591
+doc_3,Document/Text,LR_x2_Bicubic,2,AVIF,60,6532,6.38,0.1993,26.456,0.8778
+doc_3,Document/Text,LR_x2_Bicubic,2,AVIF,80,11469,11.2,0.35,26.845,0.8964
+doc_3,Document/Text,LR_x2_Bicubic,2,AVIF,90,15563,15.2,0.4749,26.929,0.9025
+doc_3,Document/Text,LR_x4_Bicubic,4,JPEG,20,1990,1.94,0.0607,21.889,0.6156
+doc_3,Document/Text,LR_x4_Bicubic,4,JPEG,40,2736,2.67,0.0835,22.504,0.6664
+doc_3,Document/Text,LR_x4_Bicubic,4,JPEG,50,3014,2.94,0.092,22.624,0.6745
+doc_3,Document/Text,LR_x4_Bicubic,4,JPEG,60,3331,3.25,0.1017,22.715,0.684
+doc_3,Document/Text,LR_x4_Bicubic,4,JPEG,80,4508,4.4,0.1376,22.983,0.7085
+doc_3,Document/Text,LR_x4_Bicubic,4,JPEG,90,6135,5.99,0.1872,23.139,0.723
+doc_3,Document/Text,LR_x4_Bicubic,4,WebP,20,1110,1.08,0.0339,22.358,0.6712
+doc_3,Document/Text,LR_x4_Bicubic,4,WebP,40,1608,1.57,0.0491,22.743,0.6948
+doc_3,Document/Text,LR_x4_Bicubic,4,WebP,50,1850,1.81,0.0565,22.838,0.7031
+doc_3,Document/Text,LR_x4_Bicubic,4,WebP,60,2126,2.08,0.0649,22.931,0.7089
+doc_3,Document/Text,LR_x4_Bicubic,4,WebP,80,2918,2.85,0.0891,23.1,0.722
+doc_3,Document/Text,LR_x4_Bicubic,4,WebP,90,4264,4.16,0.1301,23.196,0.7309
+doc_3,Document/Text,LR_x4_Bicubic,4,AVIF,20,694,0.68,0.0212,21.314,0.5941
+doc_3,Document/Text,LR_x4_Bicubic,4,AVIF,40,1141,1.11,0.0348,22.319,0.6661
+doc_3,Document/Text,LR_x4_Bicubic,4,AVIF,50,1645,1.61,0.0502,22.743,0.6939
+doc_3,Document/Text,LR_x4_Bicubic,4,AVIF,60,2214,2.16,0.0676,22.952,0.7102
+doc_3,Document/Text,LR_x4_Bicubic,4,AVIF,80,3834,3.74,0.117,23.18,0.7296
+doc_3,Document/Text,LR_x4_Bicubic,4,AVIF,90,4990,4.87,0.1523,23.221,0.7338
+doc_4,Document/Text,LR_x2_Bicubic,2,JPEG,20,6118,5.97,0.1867,23.602,0.8684
+doc_4,Document/Text,LR_x2_Bicubic,2,JPEG,40,8681,8.48,0.2649,25.114,0.8997
+doc_4,Document/Text,LR_x2_Bicubic,2,JPEG,50,9699,9.47,0.296,25.595,0.9084
+doc_4,Document/Text,LR_x2_Bicubic,2,JPEG,60,10766,10.51,0.3286,25.873,0.9161
+doc_4,Document/Text,LR_x2_Bicubic,2,JPEG,80,14597,14.25,0.4455,26.555,0.9349
+doc_4,Document/Text,LR_x2_Bicubic,2,JPEG,90,19598,19.14,0.5981,26.864,0.9458
+doc_4,Document/Text,LR_x2_Bicubic,2,WebP,20,5350,5.22,0.1633,25.44,0.9167
+doc_4,Document/Text,LR_x2_Bicubic,2,WebP,40,7174,7.01,0.2189,26.186,0.9305
+doc_4,Document/Text,LR_x2_Bicubic,2,WebP,50,7848,7.66,0.2395,26.377,0.9341
+doc_4,Document/Text,LR_x2_Bicubic,2,WebP,60,8456,8.26,0.2581,26.473,0.9358
+doc_4,Document/Text,LR_x2_Bicubic,2,WebP,80,10782,10.53,0.329,26.746,0.9425
+doc_4,Document/Text,LR_x2_Bicubic,2,WebP,90,14524,14.18,0.4432,26.886,0.9485
+doc_4,Document/Text,LR_x2_Bicubic,2,AVIF,20,2326,2.27,0.071,21.68,0.8335
+doc_4,Document/Text,LR_x2_Bicubic,2,AVIF,40,4593,4.49,0.1402,24.567,0.9038
+doc_4,Document/Text,LR_x2_Bicubic,2,AVIF,50,6395,6.25,0.1952,25.655,0.9236
+doc_4,Document/Text,LR_x2_Bicubic,2,AVIF,60,8287,8.09,0.2529,26.284,0.9353
+doc_4,Document/Text,LR_x2_Bicubic,2,AVIF,80,12618,12.32,0.3851,26.801,0.9462
+doc_4,Document/Text,LR_x2_Bicubic,2,AVIF,90,16235,15.85,0.4955,26.909,0.9505
+doc_4,Document/Text,LR_x4_Bicubic,4,JPEG,20,2035,1.99,0.0621,19.609,0.7223
+doc_4,Document/Text,LR_x4_Bicubic,4,JPEG,40,2768,2.7,0.0845,20.145,0.7517
+doc_4,Document/Text,LR_x4_Bicubic,4,JPEG,50,3114,3.04,0.095,20.322,0.7608
+doc_4,Document/Text,LR_x4_Bicubic,4,JPEG,60,3423,3.34,0.1045,20.433,0.7691
+doc_4,Document/Text,LR_x4_Bicubic,4,JPEG,80,4638,4.53,0.1415,20.716,0.789
+doc_4,Document/Text,LR_x4_Bicubic,4,JPEG,90,6169,6.02,0.1883,20.855,0.8029
+doc_4,Document/Text,LR_x4_Bicubic,4,WebP,20,1614,1.58,0.0493,20.31,0.7793
+doc_4,Document/Text,LR_x4_Bicubic,4,WebP,40,2188,2.14,0.0668,20.604,0.7944
+doc_4,Document/Text,LR_x4_Bicubic,4,WebP,50,2408,2.35,0.0735,20.688,0.7992
+doc_4,Document/Text,LR_x4_Bicubic,4,WebP,60,2614,2.55,0.0798,20.73,0.801
+doc_4,Document/Text,LR_x4_Bicubic,4,WebP,80,3352,3.27,0.1023,20.819,0.8067
+doc_4,Document/Text,LR_x4_Bicubic,4,WebP,90,4352,4.25,0.1328,20.858,0.8099
+doc_4,Document/Text,LR_x4_Bicubic,4,AVIF,20,786,0.77,0.024,18.948,0.7135
+doc_4,Document/Text,LR_x4_Bicubic,4,AVIF,40,1355,1.32,0.0414,19.933,0.761
+doc_4,Document/Text,LR_x4_Bicubic,4,AVIF,50,1903,1.86,0.0581,20.36,0.782
+doc_4,Document/Text,LR_x4_Bicubic,4,AVIF,60,2597,2.54,0.0793,20.646,0.7988
+doc_4,Document/Text,LR_x4_Bicubic,4,AVIF,80,3910,3.82,0.1193,20.845,0.809
+doc_4,Document/Text,LR_x4_Bicubic,4,AVIF,90,4847,4.73,0.1479,20.875,0.8107
+doc_5,Document/Text,LR_x2_Bicubic,2,JPEG,20,5928,5.79,0.1809,24.003,0.7575
+doc_5,Document/Text,LR_x2_Bicubic,2,JPEG,40,8535,8.33,0.2605,24.777,0.8001
+doc_5,Document/Text,LR_x2_Bicubic,2,JPEG,50,9624,9.4,0.2937,25.027,0.8112
+doc_5,Document/Text,LR_x2_Bicubic,2,JPEG,60,10983,10.73,0.3352,25.253,0.8221
+doc_5,Document/Text,LR_x2_Bicubic,2,JPEG,80,15919,15.55,0.4858,25.871,0.8517
+doc_5,Document/Text,LR_x2_Bicubic,2,JPEG,90,22705,22.17,0.6929,26.244,0.8706
+doc_5,Document/Text,LR_x2_Bicubic,2,WebP,20,4822,4.71,0.1472,24.765,0.8003
+doc_5,Document/Text,LR_x2_Bicubic,2,WebP,40,7056,6.89,0.2153,25.504,0.8337
+doc_5,Document/Text,LR_x2_Bicubic,2,WebP,50,8000,7.81,0.2441,25.711,0.843
+doc_5,Document/Text,LR_x2_Bicubic,2,WebP,60,8908,8.7,0.2719,25.851,0.849
+doc_5,Document/Text,LR_x2_Bicubic,2,WebP,80,12186,11.9,0.3719,26.154,0.8649
+doc_5,Document/Text,LR_x2_Bicubic,2,WebP,90,17566,17.15,0.5361,26.325,0.8767
+doc_5,Document/Text,LR_x2_Bicubic,2,AVIF,20,1763,1.72,0.0538,22.928,0.7068
+doc_5,Document/Text,LR_x2_Bicubic,2,AVIF,40,3857,3.77,0.1177,24.43,0.7899
+doc_5,Document/Text,LR_x2_Bicubic,2,AVIF,50,5900,5.76,0.1801,25.209,0.8269
+doc_5,Document/Text,LR_x2_Bicubic,2,AVIF,60,8566,8.37,0.2614,25.766,0.8508
+doc_5,Document/Text,LR_x2_Bicubic,2,AVIF,80,14732,14.39,0.4496,26.265,0.8738
+doc_5,Document/Text,LR_x2_Bicubic,2,AVIF,90,19815,19.35,0.6047,26.373,0.8806
+doc_5,Document/Text,LR_x4_Bicubic,4,JPEG,20,2072,2.02,0.0632,21.208,0.5648
+doc_5,Document/Text,LR_x4_Bicubic,4,JPEG,40,2844,2.78,0.0868,21.765,0.6114
+doc_5,Document/Text,LR_x4_Bicubic,4,JPEG,50,3126,3.05,0.0954,21.886,0.6224
+doc_5,Document/Text,LR_x4_Bicubic,4,JPEG,60,3457,3.38,0.1055,22.005,0.634
+doc_5,Document/Text,LR_x4_Bicubic,4,JPEG,80,4838,4.72,0.1476,22.323,0.6598
+doc_5,Document/Text,LR_x4_Bicubic,4,JPEG,90,6697,6.54,0.2044,22.508,0.6792
+doc_5,Document/Text,LR_x4_Bicubic,4,WebP,20,1430,1.4,0.0436,21.799,0.6291
+doc_5,Document/Text,LR_x4_Bicubic,4,WebP,40,2152,2.1,0.0657,22.148,0.651
+doc_5,Document/Text,LR_x4_Bicubic,4,WebP,50,2456,2.4,0.075,22.24,0.6588
+doc_5,Document/Text,LR_x4_Bicubic,4,WebP,60,2660,2.6,0.0812,22.309,0.6629
+doc_5,Document/Text,LR_x4_Bicubic,4,WebP,80,3662,3.58,0.1118,22.482,0.6797
+doc_5,Document/Text,LR_x4_Bicubic,4,WebP,90,5160,5.04,0.1575,22.565,0.6873
+doc_5,Document/Text,LR_x4_Bicubic,4,AVIF,20,759,0.74,0.0232,20.736,0.5444
+doc_5,Document/Text,LR_x4_Bicubic,4,AVIF,40,1301,1.27,0.0397,21.644,0.6127
+doc_5,Document/Text,LR_x4_Bicubic,4,AVIF,50,1957,1.91,0.0597,22.056,0.6483
+doc_5,Document/Text,LR_x4_Bicubic,4,AVIF,60,2715,2.65,0.0829,22.321,0.6677
+doc_5,Document/Text,LR_x4_Bicubic,4,AVIF,80,4455,4.35,0.136,22.547,0.6863
+doc_5,Document/Text,LR_x4_Bicubic,4,AVIF,90,5760,5.62,0.1758,22.595,0.6915
+doc_6,Document/Text,LR_x2_Bicubic,2,JPEG,20,6408,6.26,0.1956,20.435,0.8528
+doc_6,Document/Text,LR_x2_Bicubic,2,JPEG,40,9021,8.81,0.2753,21.32,0.8826
+doc_6,Document/Text,LR_x2_Bicubic,2,JPEG,50,10088,9.85,0.3079,21.556,0.8906
+doc_6,Document/Text,LR_x2_Bicubic,2,JPEG,60,11263,11.0,0.3437,21.772,0.8978
+doc_6,Document/Text,LR_x2_Bicubic,2,JPEG,80,15632,15.27,0.4771,22.198,0.9159
+doc_6,Document/Text,LR_x2_Bicubic,2,JPEG,90,21237,20.74,0.6481,22.338,0.9244
+doc_6,Document/Text,LR_x2_Bicubic,2,WebP,20,5884,5.75,0.1796,21.666,0.9039
+doc_6,Document/Text,LR_x2_Bicubic,2,WebP,40,7828,7.64,0.2389,22.036,0.916
+doc_6,Document/Text,LR_x2_Bicubic,2,WebP,50,8608,8.41,0.2627,22.12,0.919
+doc_6,Document/Text,LR_x2_Bicubic,2,WebP,60,9336,9.12,0.2849,22.163,0.921
+doc_6,Document/Text,LR_x2_Bicubic,2,WebP,80,12084,11.8,0.3688,22.304,0.926
+doc_6,Document/Text,LR_x2_Bicubic,2,WebP,90,16612,16.22,0.507,22.376,0.9287
+doc_6,Document/Text,LR_x2_Bicubic,2,AVIF,20,2561,2.5,0.0782,19.266,0.8306
+doc_6,Document/Text,LR_x2_Bicubic,2,AVIF,40,5015,4.9,0.153,21.08,0.8948
+doc_6,Document/Text,LR_x2_Bicubic,2,AVIF,50,6965,6.8,0.2126,21.753,0.914
+doc_6,Document/Text,LR_x2_Bicubic,2,AVIF,60,9241,9.02,0.282,22.097,0.923
+doc_6,Document/Text,LR_x2_Bicubic,2,AVIF,80,13838,13.51,0.4223,22.354,0.9287
+doc_6,Document/Text,LR_x2_Bicubic,2,AVIF,90,17055,16.66,0.5205,22.392,0.9296
+doc_6,Document/Text,LR_x4_Bicubic,4,JPEG,20,1922,1.88,0.0587,17.206,0.7009
+doc_6,Document/Text,LR_x4_Bicubic,4,JPEG,40,2594,2.53,0.0792,17.544,0.7238
+doc_6,Document/Text,LR_x4_Bicubic,4,JPEG,50,2890,2.82,0.0882,17.626,0.7309
+doc_6,Document/Text,LR_x4_Bicubic,4,JPEG,60,3193,3.12,0.0974,17.713,0.7379
+doc_6,Document/Text,LR_x4_Bicubic,4,JPEG,80,4300,4.2,0.1312,17.872,0.7531
+doc_6,Document/Text,LR_x4_Bicubic,4,JPEG,90,5646,5.51,0.1723,17.943,0.763
+doc_6,Document/Text,LR_x4_Bicubic,4,WebP,20,1402,1.37,0.0428,17.634,0.7433
+doc_6,Document/Text,LR_x4_Bicubic,4,WebP,40,2016,1.97,0.0615,17.811,0.7538
+doc_6,Document/Text,LR_x4_Bicubic,4,WebP,50,2230,2.18,0.0681,17.851,0.7573
+doc_6,Document/Text,LR_x4_Bicubic,4,WebP,60,2416,2.36,0.0737,17.87,0.7583
+doc_6,Document/Text,LR_x4_Bicubic,4,WebP,80,3110,3.04,0.0949,17.921,0.7633
+doc_6,Document/Text,LR_x4_Bicubic,4,WebP,90,4320,4.22,0.1318,17.948,0.7661
+doc_6,Document/Text,LR_x4_Bicubic,4,AVIF,20,727,0.71,0.0222,16.849,0.6969
+doc_6,Document/Text,LR_x4_Bicubic,4,AVIF,40,1313,1.28,0.0401,17.421,0.7304
+doc_6,Document/Text,LR_x4_Bicubic,4,AVIF,50,1867,1.82,0.057,17.692,0.749
+doc_6,Document/Text,LR_x4_Bicubic,4,AVIF,60,2494,2.44,0.0761,17.842,0.7596
+doc_6,Document/Text,LR_x4_Bicubic,4,AVIF,80,3736,3.65,0.114,17.941,0.7662
+doc_6,Document/Text,LR_x4_Bicubic,4,AVIF,90,4597,4.49,0.1403,17.959,0.7675
+doc_7,Document/Text,LR_x2_Bicubic,2,JPEG,20,3850,3.76,0.1175,31.029,0.9058
+doc_7,Document/Text,LR_x2_Bicubic,2,JPEG,40,5485,5.36,0.1674,33.122,0.9336
+doc_7,Document/Text,LR_x2_Bicubic,2,JPEG,50,6067,5.92,0.1852,33.774,0.9406
+doc_7,Document/Text,LR_x2_Bicubic,2,JPEG,60,6757,6.6,0.2062,34.319,0.9472
+doc_7,Document/Text,LR_x2_Bicubic,2,JPEG,80,9481,9.26,0.2893,36.232,0.966
+doc_7,Document/Text,LR_x2_Bicubic,2,JPEG,90,13197,12.89,0.4027,37.472,0.9764
+doc_7,Document/Text,LR_x2_Bicubic,2,WebP,20,2066,2.02,0.063,31.733,0.9154
+doc_7,Document/Text,LR_x2_Bicubic,2,WebP,40,3074,3.0,0.0938,33.804,0.9409
+doc_7,Document/Text,LR_x2_Bicubic,2,WebP,50,3448,3.37,0.1052,34.385,0.9468
+doc_7,Document/Text,LR_x2_Bicubic,2,WebP,60,3772,3.68,0.1151,34.901,0.9519
+doc_7,Document/Text,LR_x2_Bicubic,2,WebP,80,5432,5.3,0.1658,36.399,0.9642
+doc_7,Document/Text,LR_x2_Bicubic,2,WebP,90,8218,8.03,0.2508,37.449,0.9744
+doc_7,Document/Text,LR_x2_Bicubic,2,AVIF,20,1382,1.35,0.0422,29.468,0.8765
+doc_7,Document/Text,LR_x2_Bicubic,2,AVIF,40,2714,2.65,0.0828,32.927,0.934
+doc_7,Document/Text,LR_x2_Bicubic,2,AVIF,50,3794,3.71,0.1158,34.586,0.9518
+doc_7,Document/Text,LR_x2_Bicubic,2,AVIF,60,5086,4.97,0.1552,35.894,0.9633
+doc_7,Document/Text,LR_x2_Bicubic,2,AVIF,80,8210,8.02,0.2505,37.471,0.9768
+doc_7,Document/Text,LR_x2_Bicubic,2,AVIF,90,11179,10.92,0.3412,38.061,0.9821
+doc_7,Document/Text,LR_x4_Bicubic,4,JPEG,20,1521,1.49,0.0464,27.315,0.8048
+doc_7,Document/Text,LR_x4_Bicubic,4,JPEG,40,1947,1.9,0.0594,28.044,0.8263
+doc_7,Document/Text,LR_x4_Bicubic,4,JPEG,50,2124,2.07,0.0648,28.215,0.831
+doc_7,Document/Text,LR_x4_Bicubic,4,JPEG,60,2320,2.27,0.0708,28.438,0.8376
+doc_7,Document/Text,LR_x4_Bicubic,4,JPEG,80,3197,3.12,0.0976,29.155,0.8604
+doc_7,Document/Text,LR_x4_Bicubic,4,JPEG,90,4312,4.21,0.1316,29.569,0.8755
+doc_7,Document/Text,LR_x4_Bicubic,4,WebP,20,624,0.61,0.019,27.602,0.8247
+doc_7,Document/Text,LR_x4_Bicubic,4,WebP,40,1018,0.99,0.0311,28.58,0.8519
+doc_7,Document/Text,LR_x4_Bicubic,4,WebP,50,1144,1.12,0.0349,28.742,0.8552
+doc_7,Document/Text,LR_x4_Bicubic,4,WebP,60,1288,1.26,0.0393,28.963,0.8607
+doc_7,Document/Text,LR_x4_Bicubic,4,WebP,80,1896,1.85,0.0579,29.433,0.874
+doc_7,Document/Text,LR_x4_Bicubic,4,WebP,90,2796,2.73,0.0853,29.687,0.8819
+doc_7,Document/Text,LR_x4_Bicubic,4,AVIF,20,502,0.49,0.0153,26.504,0.7851
+doc_7,Document/Text,LR_x4_Bicubic,4,AVIF,40,840,0.82,0.0256,27.695,0.822
+doc_7,Document/Text,LR_x4_Bicubic,4,AVIF,50,1195,1.17,0.0365,28.527,0.847
+doc_7,Document/Text,LR_x4_Bicubic,4,AVIF,60,1725,1.68,0.0526,29.193,0.8658
+doc_7,Document/Text,LR_x4_Bicubic,4,AVIF,80,2733,2.67,0.0834,29.726,0.883
+doc_7,Document/Text,LR_x4_Bicubic,4,AVIF,90,3581,3.5,0.1093,29.818,0.8866
+doc_8,Document/Text,LR_x2_Bicubic,2,JPEG,20,3542,3.46,0.1081,26.398,0.7998
+doc_8,Document/Text,LR_x2_Bicubic,2,JPEG,40,5074,4.96,0.1548,27.171,0.8294
+doc_8,Document/Text,LR_x2_Bicubic,2,JPEG,50,5693,5.56,0.1737,27.403,0.8384
+doc_8,Document/Text,LR_x2_Bicubic,2,JPEG,60,6353,6.2,0.1939,27.603,0.8449
+doc_8,Document/Text,LR_x2_Bicubic,2,JPEG,80,9094,8.88,0.2775,28.204,0.8678
+doc_8,Document/Text,LR_x2_Bicubic,2,JPEG,90,13128,12.82,0.4006,28.524,0.8839
+doc_8,Document/Text,LR_x2_Bicubic,2,WebP,20,2042,1.99,0.0623,27.311,0.8321
+doc_8,Document/Text,LR_x2_Bicubic,2,WebP,40,2902,2.83,0.0886,27.875,0.8493
+doc_8,Document/Text,LR_x2_Bicubic,2,WebP,50,3238,3.16,0.0988,28.036,0.8566
+doc_8,Document/Text,LR_x2_Bicubic,2,WebP,60,3624,3.54,0.1106,28.152,0.8625
+doc_8,Document/Text,LR_x2_Bicubic,2,WebP,80,5142,5.02,0.1569,28.445,0.8792
+doc_8,Document/Text,LR_x2_Bicubic,2,WebP,90,7840,7.66,0.2393,28.62,0.8913
+doc_8,Document/Text,LR_x2_Bicubic,2,AVIF,20,1702,1.66,0.0519,26.962,0.829
+doc_8,Document/Text,LR_x2_Bicubic,2,AVIF,40,2872,2.8,0.0876,27.982,0.8614
+doc_8,Document/Text,LR_x2_Bicubic,2,AVIF,50,3969,3.88,0.1211,28.332,0.8752
+doc_8,Document/Text,LR_x2_Bicubic,2,AVIF,60,4959,4.84,0.1513,28.493,0.8838
+doc_8,Document/Text,LR_x2_Bicubic,2,AVIF,80,7728,7.55,0.2358,28.65,0.8937
+doc_8,Document/Text,LR_x2_Bicubic,2,AVIF,90,10357,10.11,0.3161,28.707,0.8978
+doc_8,Document/Text,LR_x4_Bicubic,4,JPEG,20,1435,1.4,0.0438,24.228,0.723
+doc_8,Document/Text,LR_x4_Bicubic,4,JPEG,40,1894,1.85,0.0578,24.717,0.7391
+doc_8,Document/Text,LR_x4_Bicubic,4,JPEG,50,2076,2.03,0.0634,24.856,0.7491
+doc_8,Document/Text,LR_x4_Bicubic,4,JPEG,60,2291,2.24,0.0699,24.956,0.7544
+doc_8,Document/Text,LR_x4_Bicubic,4,JPEG,80,3158,3.08,0.0964,25.248,0.7745
+doc_8,Document/Text,LR_x4_Bicubic,4,JPEG,90,4433,4.33,0.1353,25.443,0.7907
+doc_8,Document/Text,LR_x4_Bicubic,4,WebP,20,678,0.66,0.0207,24.558,0.7556
+doc_8,Document/Text,LR_x4_Bicubic,4,WebP,40,982,0.96,0.03,24.996,0.7712
+doc_8,Document/Text,LR_x4_Bicubic,4,WebP,50,1098,1.07,0.0335,25.107,0.7752
+doc_8,Document/Text,LR_x4_Bicubic,4,WebP,60,1250,1.22,0.0381,25.189,0.7795
+doc_8,Document/Text,LR_x4_Bicubic,4,WebP,80,1772,1.73,0.0541,25.391,0.7905
+doc_8,Document/Text,LR_x4_Bicubic,4,WebP,90,2764,2.7,0.0844,25.513,0.8007
+doc_8,Document/Text,LR_x4_Bicubic,4,AVIF,20,649,0.63,0.0198,24.143,0.7411
+doc_8,Document/Text,LR_x4_Bicubic,4,AVIF,40,1076,1.05,0.0328,24.956,0.7746
+doc_8,Document/Text,LR_x4_Bicubic,4,AVIF,50,1432,1.4,0.0437,25.266,0.7885
+doc_8,Document/Text,LR_x4_Bicubic,4,AVIF,60,1882,1.84,0.0574,25.412,0.7951
+doc_8,Document/Text,LR_x4_Bicubic,4,AVIF,80,2799,2.73,0.0854,25.539,0.8033
+doc_8,Document/Text,LR_x4_Bicubic,4,AVIF,90,3697,3.61,0.1128,25.572,0.8067
+logo_1,Logo/Graphics,LR_x2_Bicubic,2,JPEG,20,5437,5.31,0.1659,23.182,0.8606
+logo_1,Logo/Graphics,LR_x2_Bicubic,2,JPEG,40,7357,7.18,0.2245,24.027,0.8768
+logo_1,Logo/Graphics,LR_x2_Bicubic,2,JPEG,50,8238,8.04,0.2514,24.37,0.882
+logo_1,Logo/Graphics,LR_x2_Bicubic,2,JPEG,60,9136,8.92,0.2788,24.671,0.886
+logo_1,Logo/Graphics,LR_x2_Bicubic,2,JPEG,80,12567,12.27,0.3835,25.459,0.905
+logo_1,Logo/Graphics,LR_x2_Bicubic,2,JPEG,90,17029,16.63,0.5197,25.883,0.9224
+logo_1,Logo/Graphics,LR_x2_Bicubic,2,WebP,20,3724,3.64,0.1136,24.664,0.9107
+logo_1,Logo/Graphics,LR_x2_Bicubic,2,WebP,40,5028,4.91,0.1534,25.319,0.9184
+logo_1,Logo/Graphics,LR_x2_Bicubic,2,WebP,50,5626,5.49,0.1717,25.501,0.9221
+logo_1,Logo/Graphics,LR_x2_Bicubic,2,WebP,60,6118,5.97,0.1867,25.587,0.924
+logo_1,Logo/Graphics,LR_x2_Bicubic,2,WebP,80,7926,7.74,0.2419,25.839,0.9306
+logo_1,Logo/Graphics,LR_x2_Bicubic,2,WebP,90,10650,10.4,0.325,25.982,0.9356
+logo_1,Logo/Graphics,LR_x2_Bicubic,2,AVIF,20,1947,1.9,0.0594,23.614,0.9078
+logo_1,Logo/Graphics,LR_x2_Bicubic,2,AVIF,40,2971,2.9,0.0907,24.857,0.9241
+logo_1,Logo/Graphics,LR_x2_Bicubic,2,AVIF,50,3891,3.8,0.1187,25.312,0.9298
+logo_1,Logo/Graphics,LR_x2_Bicubic,2,AVIF,60,4943,4.83,0.1508,25.668,0.9339
+logo_1,Logo/Graphics,LR_x2_Bicubic,2,AVIF,80,7351,7.18,0.2243,25.968,0.938
+logo_1,Logo/Graphics,LR_x2_Bicubic,2,AVIF,90,9237,9.02,0.2819,26.027,0.9385
+logo_1,Logo/Graphics,LR_x4_Bicubic,4,JPEG,20,2466,2.41,0.0753,19.093,0.7591
+logo_1,Logo/Graphics,LR_x4_Bicubic,4,JPEG,40,3299,3.22,0.1007,20.135,0.7908
+logo_1,Logo/Graphics,LR_x4_Bicubic,4,JPEG,50,3600,3.52,0.1099,20.39,0.802
+logo_1,Logo/Graphics,LR_x4_Bicubic,4,JPEG,60,3958,3.87,0.1208,20.646,0.8128
+logo_1,Logo/Graphics,LR_x4_Bicubic,4,JPEG,80,5374,5.25,0.164,21.309,0.8393
+logo_1,Logo/Graphics,LR_x4_Bicubic,4,JPEG,90,7177,7.01,0.219,21.612,0.8639
+logo_1,Logo/Graphics,LR_x4_Bicubic,4,WebP,20,1742,1.7,0.0532,20.668,0.8424
+logo_1,Logo/Graphics,LR_x4_Bicubic,4,WebP,40,2264,2.21,0.0691,21.104,0.8514
+logo_1,Logo/Graphics,LR_x4_Bicubic,4,WebP,50,2542,2.48,0.0776,21.277,0.8564
+logo_1,Logo/Graphics,LR_x4_Bicubic,4,WebP,60,2756,2.69,0.0841,21.364,0.8601
+logo_1,Logo/Graphics,LR_x4_Bicubic,4,WebP,80,3470,3.39,0.1059,21.534,0.8688
+logo_1,Logo/Graphics,LR_x4_Bicubic,4,WebP,90,4540,4.43,0.1385,21.623,0.8753
+logo_1,Logo/Graphics,LR_x4_Bicubic,4,AVIF,20,1138,1.11,0.0347,19.053,0.8141
+logo_1,Logo/Graphics,LR_x4_Bicubic,4,AVIF,40,1709,1.67,0.0522,20.593,0.8504
+logo_1,Logo/Graphics,LR_x4_Bicubic,4,AVIF,50,2212,2.16,0.0675,21.092,0.8605
+logo_1,Logo/Graphics,LR_x4_Bicubic,4,AVIF,60,2701,2.64,0.0824,21.385,0.8695
+logo_1,Logo/Graphics,LR_x4_Bicubic,4,AVIF,80,3804,3.71,0.1161,21.632,0.8782
+logo_1,Logo/Graphics,LR_x4_Bicubic,4,AVIF,90,4575,4.47,0.1396,21.671,0.8791
+logo_2,Logo/Graphics,LR_x2_Bicubic,2,JPEG,20,3608,3.52,0.1101,25.998,0.9283
+logo_2,Logo/Graphics,LR_x2_Bicubic,2,JPEG,40,4617,4.51,0.1409,27.153,0.9369
+logo_2,Logo/Graphics,LR_x2_Bicubic,2,JPEG,50,4999,4.88,0.1526,27.468,0.9395
+logo_2,Logo/Graphics,LR_x2_Bicubic,2,JPEG,60,5404,5.28,0.1649,27.834,0.9428
+logo_2,Logo/Graphics,LR_x2_Bicubic,2,JPEG,80,7061,6.9,0.2155,28.534,0.952
+logo_2,Logo/Graphics,LR_x2_Bicubic,2,JPEG,90,9108,8.89,0.278,28.928,0.9588
+logo_2,Logo/Graphics,LR_x2_Bicubic,2,WebP,20,1726,1.69,0.0527,27.406,0.9449
+logo_2,Logo/Graphics,LR_x2_Bicubic,2,WebP,40,2394,2.34,0.0731,28.31,0.9536
+logo_2,Logo/Graphics,LR_x2_Bicubic,2,WebP,50,2702,2.64,0.0825,28.526,0.9555
+logo_2,Logo/Graphics,LR_x2_Bicubic,2,WebP,60,2944,2.88,0.0898,28.672,0.957
+logo_2,Logo/Graphics,LR_x2_Bicubic,2,WebP,80,3860,3.77,0.1178,28.97,0.9603
+logo_2,Logo/Graphics,LR_x2_Bicubic,2,WebP,90,5286,5.16,0.1613,29.127,0.963
+logo_2,Logo/Graphics,LR_x2_Bicubic,2,AVIF,20,1083,1.06,0.0331,26.856,0.9475
+logo_2,Logo/Graphics,LR_x2_Bicubic,2,AVIF,40,1543,1.51,0.0471,28.147,0.9564
+logo_2,Logo/Graphics,LR_x2_Bicubic,2,AVIF,50,1913,1.87,0.0584,28.658,0.9593
+logo_2,Logo/Graphics,LR_x2_Bicubic,2,AVIF,60,2377,2.32,0.0725,28.877,0.9618
+logo_2,Logo/Graphics,LR_x2_Bicubic,2,AVIF,80,3445,3.36,0.1051,29.078,0.9635
+logo_2,Logo/Graphics,LR_x2_Bicubic,2,AVIF,90,4216,4.12,0.1287,29.113,0.9635
+logo_2,Logo/Graphics,LR_x4_Bicubic,4,JPEG,20,1473,1.44,0.045,22.143,0.9027
+logo_2,Logo/Graphics,LR_x4_Bicubic,4,JPEG,40,1806,1.76,0.0551,22.907,0.9089
+logo_2,Logo/Graphics,LR_x4_Bicubic,4,JPEG,50,1961,1.92,0.0598,23.212,0.9111
+logo_2,Logo/Graphics,LR_x4_Bicubic,4,JPEG,60,2118,2.07,0.0646,23.494,0.9134
+logo_2,Logo/Graphics,LR_x4_Bicubic,4,JPEG,80,2724,2.66,0.0831,24.174,0.9224
+logo_2,Logo/Graphics,LR_x4_Bicubic,4,JPEG,90,3483,3.4,0.1063,24.46,0.9293
+logo_2,Logo/Graphics,LR_x4_Bicubic,4,WebP,20,820,0.8,0.025,23.543,0.9166
+logo_2,Logo/Graphics,LR_x4_Bicubic,4,WebP,40,1076,1.05,0.0328,24.041,0.9229
+logo_2,Logo/Graphics,LR_x4_Bicubic,4,WebP,50,1212,1.18,0.037,24.177,0.9258
+logo_2,Logo/Graphics,LR_x4_Bicubic,4,WebP,60,1356,1.32,0.0414,24.234,0.9258
+logo_2,Logo/Graphics,LR_x4_Bicubic,4,WebP,80,1748,1.71,0.0533,24.462,0.9298
+logo_2,Logo/Graphics,LR_x4_Bicubic,4,WebP,90,2304,2.25,0.0703,24.56,0.9318
+logo_2,Logo/Graphics,LR_x4_Bicubic,4,AVIF,20,888,0.87,0.0271,23.642,0.9212
+logo_2,Logo/Graphics,LR_x4_Bicubic,4,AVIF,40,1187,1.16,0.0362,24.32,0.9294
+logo_2,Logo/Graphics,LR_x4_Bicubic,4,AVIF,50,1415,1.38,0.0432,24.52,0.9317
+logo_2,Logo/Graphics,LR_x4_Bicubic,4,AVIF,60,1519,1.48,0.0464,24.544,0.9322
+logo_2,Logo/Graphics,LR_x4_Bicubic,4,AVIF,80,1984,1.94,0.0605,24.54,0.9324
+logo_2,Logo/Graphics,LR_x4_Bicubic,4,AVIF,90,2274,2.22,0.0694,24.548,0.9326
+logo_3,Logo/Graphics,LR_x2_Bicubic,2,JPEG,20,3226,3.15,0.0984,27.237,0.9517
+logo_3,Logo/Graphics,LR_x2_Bicubic,2,JPEG,40,3968,3.88,0.1211,28.117,0.9582
+logo_3,Logo/Graphics,LR_x2_Bicubic,2,JPEG,50,4254,4.15,0.1298,28.324,0.9626
+logo_3,Logo/Graphics,LR_x2_Bicubic,2,JPEG,60,4554,4.45,0.139,28.511,0.9647
+logo_3,Logo/Graphics,LR_x2_Bicubic,2,JPEG,80,5653,5.52,0.1725,28.884,0.9705
+logo_3,Logo/Graphics,LR_x2_Bicubic,2,JPEG,90,6967,6.8,0.2126,29.039,0.9749
+logo_3,Logo/Graphics,LR_x2_Bicubic,2,WebP,20,1458,1.42,0.0445,28.44,0.968
+logo_3,Logo/Graphics,LR_x2_Bicubic,2,WebP,40,1804,1.76,0.0551,28.715,0.9677
+logo_3,Logo/Graphics,LR_x2_Bicubic,2,WebP,50,1954,1.91,0.0596,28.8,0.9722
+logo_3,Logo/Graphics,LR_x2_Bicubic,2,WebP,60,2098,2.05,0.064,28.867,0.9737
+logo_3,Logo/Graphics,LR_x2_Bicubic,2,WebP,80,2606,2.54,0.0795,29.001,0.9752
+logo_3,Logo/Graphics,LR_x2_Bicubic,2,WebP,90,3296,3.22,0.1006,29.055,0.9775
+logo_3,Logo/Graphics,LR_x2_Bicubic,2,AVIF,20,1290,1.26,0.0394,27.13,0.9602
+logo_3,Logo/Graphics,LR_x2_Bicubic,2,AVIF,40,1774,1.73,0.0541,28.298,0.9705
+logo_3,Logo/Graphics,LR_x2_Bicubic,2,AVIF,50,2204,2.15,0.0673,28.752,0.9731
+logo_3,Logo/Graphics,LR_x2_Bicubic,2,AVIF,60,2503,2.44,0.0764,28.917,0.9759
+logo_3,Logo/Graphics,LR_x2_Bicubic,2,AVIF,80,3165,3.09,0.0966,29.055,0.9777
+logo_3,Logo/Graphics,LR_x2_Bicubic,2,AVIF,90,3697,3.61,0.1128,29.082,0.9781
+logo_3,Logo/Graphics,LR_x4_Bicubic,4,JPEG,20,1474,1.44,0.045,22.77,0.9164
+logo_3,Logo/Graphics,LR_x4_Bicubic,4,JPEG,40,1750,1.71,0.0534,23.44,0.9237
+logo_3,Logo/Graphics,LR_x4_Bicubic,4,JPEG,50,1870,1.83,0.0571,23.636,0.926
+logo_3,Logo/Graphics,LR_x4_Bicubic,4,JPEG,60,1991,1.94,0.0608,23.789,0.9285
+logo_3,Logo/Graphics,LR_x4_Bicubic,4,JPEG,80,2411,2.35,0.0736,24.041,0.9361
+logo_3,Logo/Graphics,LR_x4_Bicubic,4,JPEG,90,2889,2.82,0.0882,24.122,0.9434
+logo_3,Logo/Graphics,LR_x4_Bicubic,4,WebP,20,720,0.7,0.022,23.764,0.9365
+logo_3,Logo/Graphics,LR_x4_Bicubic,4,WebP,40,914,0.89,0.0279,23.965,0.9403
+logo_3,Logo/Graphics,LR_x4_Bicubic,4,WebP,50,988,0.96,0.0302,24.009,0.9419
+logo_3,Logo/Graphics,LR_x4_Bicubic,4,WebP,60,1048,1.02,0.032,24.038,0.9435
+logo_3,Logo/Graphics,LR_x4_Bicubic,4,WebP,80,1266,1.24,0.0386,24.114,0.9453
+logo_3,Logo/Graphics,LR_x4_Bicubic,4,WebP,90,1546,1.51,0.0472,24.15,0.9477
+logo_3,Logo/Graphics,LR_x4_Bicubic,4,AVIF,20,834,0.81,0.0255,23.369,0.9342
+logo_3,Logo/Graphics,LR_x4_Bicubic,4,AVIF,40,1043,1.02,0.0318,24.068,0.9458
+logo_3,Logo/Graphics,LR_x4_Bicubic,4,AVIF,50,1159,1.13,0.0354,24.132,0.9465
+logo_3,Logo/Graphics,LR_x4_Bicubic,4,AVIF,60,1267,1.24,0.0387,24.152,0.9484
+logo_3,Logo/Graphics,LR_x4_Bicubic,4,AVIF,80,1525,1.49,0.0465,24.165,0.9487
+logo_3,Logo/Graphics,LR_x4_Bicubic,4,AVIF,90,1723,1.68,0.0526,24.177,0.9491
+logo_4,Logo/Graphics,LR_x2_Bicubic,2,JPEG,20,5866,5.73,0.179,21.443,0.8762
+logo_4,Logo/Graphics,LR_x2_Bicubic,2,JPEG,40,7910,7.72,0.2414,22.244,0.8971
+logo_4,Logo/Graphics,LR_x2_Bicubic,2,JPEG,50,8627,8.42,0.2633,22.424,0.9049
+logo_4,Logo/Graphics,LR_x2_Bicubic,2,JPEG,60,9398,9.18,0.2868,22.551,0.9116
+logo_4,Logo/Graphics,LR_x2_Bicubic,2,JPEG,80,12167,11.88,0.3713,22.784,0.9262
+logo_4,Logo/Graphics,LR_x2_Bicubic,2,JPEG,90,15618,15.25,0.4766,22.907,0.9351
+logo_4,Logo/Graphics,LR_x2_Bicubic,2,WebP,20,3750,3.66,0.1144,22.413,0.9183
+logo_4,Logo/Graphics,LR_x2_Bicubic,2,WebP,40,4846,4.73,0.1479,22.656,0.9249
+logo_4,Logo/Graphics,LR_x2_Bicubic,2,WebP,50,5288,5.16,0.1614,22.736,0.9284
+logo_4,Logo/Graphics,LR_x2_Bicubic,2,WebP,60,5722,5.59,0.1746,22.78,0.9302
+logo_4,Logo/Graphics,LR_x2_Bicubic,2,WebP,80,6986,6.82,0.2132,22.86,0.9357
+logo_4,Logo/Graphics,LR_x2_Bicubic,2,WebP,90,8810,8.6,0.2689,22.911,0.9399
+logo_4,Logo/Graphics,LR_x2_Bicubic,2,AVIF,20,2228,2.18,0.068,21.265,0.9011
+logo_4,Logo/Graphics,LR_x2_Bicubic,2,AVIF,40,3417,3.34,0.1043,22.284,0.9223
+logo_4,Logo/Graphics,LR_x2_Bicubic,2,AVIF,50,4247,4.15,0.1296,22.62,0.9323
+logo_4,Logo/Graphics,LR_x2_Bicubic,2,AVIF,60,5199,5.08,0.1587,22.792,0.937
+logo_4,Logo/Graphics,LR_x2_Bicubic,2,AVIF,80,7194,7.03,0.2195,22.92,0.9405
+logo_4,Logo/Graphics,LR_x2_Bicubic,2,AVIF,90,8701,8.5,0.2655,22.943,0.9412
+logo_4,Logo/Graphics,LR_x4_Bicubic,4,JPEG,20,2346,2.29,0.0716,17.471,0.7606
+logo_4,Logo/Graphics,LR_x4_Bicubic,4,JPEG,40,3116,3.04,0.0951,18.013,0.7918
+logo_4,Logo/Graphics,LR_x4_Bicubic,4,JPEG,50,3379,3.3,0.1031,18.123,0.799
+logo_4,Logo/Graphics,LR_x4_Bicubic,4,JPEG,60,3635,3.55,0.1109,18.208,0.8064
+logo_4,Logo/Graphics,LR_x4_Bicubic,4,JPEG,80,4641,4.53,0.1416,18.366,0.8268
+logo_4,Logo/Graphics,LR_x4_Bicubic,4,JPEG,90,5831,5.69,0.1779,18.423,0.8408
+logo_4,Logo/Graphics,LR_x4_Bicubic,4,WebP,20,1544,1.51,0.0471,18.183,0.8234
+logo_4,Logo/Graphics,LR_x4_Bicubic,4,WebP,40,1936,1.89,0.0591,18.3,0.8292
+logo_4,Logo/Graphics,LR_x4_Bicubic,4,WebP,50,2112,2.06,0.0645,18.338,0.8368
+logo_4,Logo/Graphics,LR_x4_Bicubic,4,WebP,60,2230,2.18,0.0681,18.344,0.838
+logo_4,Logo/Graphics,LR_x4_Bicubic,4,WebP,80,2738,2.67,0.0836,18.401,0.8441
+logo_4,Logo/Graphics,LR_x4_Bicubic,4,WebP,90,3392,3.31,0.1035,18.422,0.8478
+logo_4,Logo/Graphics,LR_x4_Bicubic,4,AVIF,20,964,0.94,0.0294,17.074,0.7844
+logo_4,Logo/Graphics,LR_x4_Bicubic,4,AVIF,40,1447,1.41,0.0442,17.894,0.8171
+logo_4,Logo/Graphics,LR_x4_Bicubic,4,AVIF,50,1796,1.75,0.0548,18.193,0.8293
+logo_4,Logo/Graphics,LR_x4_Bicubic,4,AVIF,60,2220,2.17,0.0677,18.324,0.8396
+logo_4,Logo/Graphics,LR_x4_Bicubic,4,AVIF,80,2987,2.92,0.0912,18.422,0.8486
+logo_4,Logo/Graphics,LR_x4_Bicubic,4,AVIF,90,3585,3.5,0.1094,18.436,0.8499
+logo_5,Logo/Graphics,LR_x2_Bicubic,2,JPEG,20,3449,3.37,0.1053,24.922,0.9441
+logo_5,Logo/Graphics,LR_x2_Bicubic,2,JPEG,40,4291,4.19,0.131,25.591,0.9505
+logo_5,Logo/Graphics,LR_x2_Bicubic,2,JPEG,50,4624,4.52,0.1411,25.744,0.9528
+logo_5,Logo/Graphics,LR_x2_Bicubic,2,JPEG,60,4978,4.86,0.1519,25.89,0.9543
+logo_5,Logo/Graphics,LR_x2_Bicubic,2,JPEG,80,6248,6.1,0.1907,26.183,0.9587
+logo_5,Logo/Graphics,LR_x2_Bicubic,2,JPEG,90,7944,7.76,0.2424,26.336,0.961
+logo_5,Logo/Graphics,LR_x2_Bicubic,2,WebP,20,1742,1.7,0.0532,25.691,0.9558
+logo_5,Logo/Graphics,LR_x2_Bicubic,2,WebP,40,2244,2.19,0.0685,26.05,0.9589
+logo_5,Logo/Graphics,LR_x2_Bicubic,2,WebP,50,2462,2.4,0.0751,26.127,0.9595
+logo_5,Logo/Graphics,LR_x2_Bicubic,2,WebP,60,2668,2.61,0.0814,26.193,0.9601
+logo_5,Logo/Graphics,LR_x2_Bicubic,2,WebP,80,3410,3.33,0.1041,26.313,0.9619
+logo_5,Logo/Graphics,LR_x2_Bicubic,2,WebP,90,4578,4.47,0.1397,26.377,0.9629
+logo_5,Logo/Graphics,LR_x2_Bicubic,2,AVIF,20,1115,1.09,0.034,24.284,0.9437
+logo_5,Logo/Graphics,LR_x2_Bicubic,2,AVIF,40,1639,1.6,0.05,25.568,0.9549
+logo_5,Logo/Graphics,LR_x2_Bicubic,2,AVIF,50,2049,2.0,0.0625,25.995,0.9587
+logo_5,Logo/Graphics,LR_x2_Bicubic,2,AVIF,60,2565,2.5,0.0783,26.185,0.9607
+logo_5,Logo/Graphics,LR_x2_Bicubic,2,AVIF,80,3637,3.55,0.111,26.354,0.9627
+logo_5,Logo/Graphics,LR_x2_Bicubic,2,AVIF,90,4451,4.35,0.1358,26.391,0.9632
+logo_5,Logo/Graphics,LR_x4_Bicubic,4,JPEG,20,1529,1.49,0.0467,21.413,0.8914
+logo_5,Logo/Graphics,LR_x4_Bicubic,4,JPEG,40,1879,1.83,0.0573,21.984,0.902
+logo_5,Logo/Graphics,LR_x4_Bicubic,4,JPEG,50,2011,1.96,0.0614,22.107,0.9071
+logo_5,Logo/Graphics,LR_x4_Bicubic,4,JPEG,60,2159,2.11,0.0659,22.212,0.9102
+logo_5,Logo/Graphics,LR_x4_Bicubic,4,JPEG,80,2685,2.62,0.0819,22.457,0.9169
+logo_5,Logo/Graphics,LR_x4_Bicubic,4,JPEG,90,3356,3.28,0.1024,22.556,0.9217
+logo_5,Logo/Graphics,LR_x4_Bicubic,4,WebP,20,672,0.66,0.0205,22.141,0.9158
+logo_5,Logo/Graphics,LR_x4_Bicubic,4,WebP,40,876,0.86,0.0267,22.394,0.9203
+logo_5,Logo/Graphics,LR_x4_Bicubic,4,WebP,50,976,0.95,0.0298,22.445,0.9208
+logo_5,Logo/Graphics,LR_x4_Bicubic,4,WebP,60,1052,1.03,0.0321,22.484,0.9218
+logo_5,Logo/Graphics,LR_x4_Bicubic,4,WebP,80,1344,1.31,0.041,22.545,0.9232
+logo_5,Logo/Graphics,LR_x4_Bicubic,4,WebP,90,1760,1.72,0.0537,22.593,0.9244
+logo_5,Logo/Graphics,LR_x4_Bicubic,4,AVIF,20,769,0.75,0.0235,21.412,0.9051
+logo_5,Logo/Graphics,LR_x4_Bicubic,4,AVIF,40,1066,1.04,0.0325,22.222,0.9191
+logo_5,Logo/Graphics,LR_x4_Bicubic,4,AVIF,50,1303,1.27,0.0398,22.403,0.9216
+logo_5,Logo/Graphics,LR_x4_Bicubic,4,AVIF,60,1437,1.4,0.0439,22.512,0.9233
+logo_5,Logo/Graphics,LR_x4_Bicubic,4,AVIF,80,1819,1.78,0.0555,22.587,0.9244
+logo_5,Logo/Graphics,LR_x4_Bicubic,4,AVIF,90,2078,2.03,0.0634,22.602,0.9248
+logo_6,Logo/Graphics,LR_x2_Bicubic,2,JPEG,20,4311,4.21,0.1316,24.417,0.8762
+logo_6,Logo/Graphics,LR_x2_Bicubic,2,JPEG,40,5761,5.63,0.1758,25.3,0.8914
+logo_6,Logo/Graphics,LR_x2_Bicubic,2,JPEG,50,6359,6.21,0.1941,25.605,0.8957
+logo_6,Logo/Graphics,LR_x2_Bicubic,2,JPEG,60,7013,6.85,0.214,25.933,0.9015
+logo_6,Logo/Graphics,LR_x2_Bicubic,2,JPEG,80,9554,9.33,0.2916,26.699,0.9179
+logo_6,Logo/Graphics,LR_x2_Bicubic,2,JPEG,90,12834,12.53,0.3917,27.066,0.9322
+logo_6,Logo/Graphics,LR_x2_Bicubic,2,WebP,20,2518,2.46,0.0768,25.999,0.916
+logo_6,Logo/Graphics,LR_x2_Bicubic,2,WebP,40,3416,3.34,0.1042,26.678,0.9266
+logo_6,Logo/Graphics,LR_x2_Bicubic,2,WebP,50,3794,3.71,0.1158,26.82,0.9304
+logo_6,Logo/Graphics,LR_x2_Bicubic,2,WebP,60,4120,4.02,0.1257,26.912,0.9324
+logo_6,Logo/Graphics,LR_x2_Bicubic,2,WebP,80,5354,5.23,0.1634,27.116,0.9378
+logo_6,Logo/Graphics,LR_x2_Bicubic,2,WebP,90,7180,7.01,0.2191,27.24,0.9421
+logo_6,Logo/Graphics,LR_x2_Bicubic,2,AVIF,20,1624,1.59,0.0496,25.477,0.9242
+logo_6,Logo/Graphics,LR_x2_Bicubic,2,AVIF,40,2277,2.22,0.0695,26.458,0.9307
+logo_6,Logo/Graphics,LR_x2_Bicubic,2,AVIF,50,2860,2.79,0.0873,26.921,0.9403
+logo_6,Logo/Graphics,LR_x2_Bicubic,2,AVIF,60,3500,3.42,0.1068,27.117,0.9425
+logo_6,Logo/Graphics,LR_x2_Bicubic,2,AVIF,80,4871,4.76,0.1487,27.233,0.9435
+logo_6,Logo/Graphics,LR_x2_Bicubic,2,AVIF,90,5872,5.73,0.1792,27.236,0.9439
+logo_6,Logo/Graphics,LR_x4_Bicubic,4,JPEG,20,1793,1.75,0.0547,21.309,0.8354
+logo_6,Logo/Graphics,LR_x4_Bicubic,4,JPEG,40,2325,2.27,0.071,22.068,0.8495
+logo_6,Logo/Graphics,LR_x4_Bicubic,4,JPEG,50,2559,2.5,0.0781,22.326,0.8542
+logo_6,Logo/Graphics,LR_x4_Bicubic,4,JPEG,60,2800,2.73,0.0854,22.529,0.8575
+logo_6,Logo/Graphics,LR_x4_Bicubic,4,JPEG,80,3758,3.67,0.1147,23.107,0.8738
+logo_6,Logo/Graphics,LR_x4_Bicubic,4,JPEG,90,5053,4.93,0.1542,23.387,0.8862
+logo_6,Logo/Graphics,LR_x4_Bicubic,4,WebP,20,1116,1.09,0.0341,22.567,0.8698
+logo_6,Logo/Graphics,LR_x4_Bicubic,4,WebP,40,1514,1.48,0.0462,23.002,0.8766
+logo_6,Logo/Graphics,LR_x4_Bicubic,4,WebP,50,1700,1.66,0.0519,23.123,0.8811
+logo_6,Logo/Graphics,LR_x4_Bicubic,4,WebP,60,1864,1.82,0.0569,23.23,0.8836
+logo_6,Logo/Graphics,LR_x4_Bicubic,4,WebP,80,2418,2.36,0.0738,23.376,0.8884
+logo_6,Logo/Graphics,LR_x4_Bicubic,4,WebP,90,3226,3.15,0.0984,23.458,0.893
+logo_6,Logo/Graphics,LR_x4_Bicubic,4,AVIF,20,957,0.93,0.0292,22.193,0.8724
+logo_6,Logo/Graphics,LR_x4_Bicubic,4,AVIF,40,1356,1.32,0.0414,23.137,0.8875
+logo_6,Logo/Graphics,LR_x4_Bicubic,4,AVIF,50,1626,1.59,0.0496,23.379,0.893
+logo_6,Logo/Graphics,LR_x4_Bicubic,4,AVIF,60,1862,1.82,0.0568,23.455,0.8943
+logo_6,Logo/Graphics,LR_x4_Bicubic,4,AVIF,80,2447,2.39,0.0747,23.496,0.8947
+logo_6,Logo/Graphics,LR_x4_Bicubic,4,AVIF,90,2938,2.87,0.0897,23.499,0.8951
+logo_7,Logo/Graphics,LR_x2_Bicubic,2,JPEG,20,3990,3.9,0.1218,27.44,0.8745
+logo_7,Logo/Graphics,LR_x2_Bicubic,2,JPEG,40,5400,5.27,0.1648,28.691,0.8982
+logo_7,Logo/Graphics,LR_x2_Bicubic,2,JPEG,50,5972,5.83,0.1823,28.952,0.9038
+logo_7,Logo/Graphics,LR_x2_Bicubic,2,JPEG,60,6570,6.42,0.2005,29.239,0.9069
+logo_7,Logo/Graphics,LR_x2_Bicubic,2,JPEG,80,8843,8.64,0.2699,30.261,0.9278
+logo_7,Logo/Graphics,LR_x2_Bicubic,2,JPEG,90,11932,11.65,0.3641,30.869,0.9445
+logo_7,Logo/Graphics,LR_x2_Bicubic,2,WebP,20,1940,1.89,0.0592,29.017,0.9296
+logo_7,Logo/Graphics,LR_x2_Bicubic,2,WebP,40,2714,2.65,0.0828,29.966,0.9394
+logo_7,Logo/Graphics,LR_x2_Bicubic,2,WebP,50,3000,2.93,0.0916,30.26,0.9419
+logo_7,Logo/Graphics,LR_x2_Bicubic,2,WebP,60,3258,3.18,0.0994,30.461,0.9451
+logo_7,Logo/Graphics,LR_x2_Bicubic,2,WebP,80,4348,4.25,0.1327,30.894,0.9518
+logo_7,Logo/Graphics,LR_x2_Bicubic,2,WebP,90,6156,6.01,0.1879,31.109,0.9574
+logo_7,Logo/Graphics,LR_x2_Bicubic,2,AVIF,20,1350,1.32,0.0412,29.492,0.9431
+logo_7,Logo/Graphics,LR_x2_Bicubic,2,AVIF,40,2023,1.98,0.0617,30.503,0.9563
+logo_7,Logo/Graphics,LR_x2_Bicubic,2,AVIF,50,2591,2.53,0.0791,30.836,0.9557
+logo_7,Logo/Graphics,LR_x2_Bicubic,2,AVIF,60,3184,3.11,0.0972,31.083,0.9605
+logo_7,Logo/Graphics,LR_x2_Bicubic,2,AVIF,80,4496,4.39,0.1372,31.176,0.9607
+logo_7,Logo/Graphics,LR_x2_Bicubic,2,AVIF,90,5705,5.57,0.1741,31.203,0.9612
+logo_7,Logo/Graphics,LR_x4_Bicubic,4,JPEG,20,2043,2.0,0.0623,23.857,0.806
+logo_7,Logo/Graphics,LR_x4_Bicubic,4,JPEG,40,2681,2.62,0.0818,24.921,0.8349
+logo_7,Logo/Graphics,LR_x4_Bicubic,4,JPEG,50,2968,2.9,0.0906,25.326,0.8415
+logo_7,Logo/Graphics,LR_x4_Bicubic,4,JPEG,60,3240,3.16,0.0989,25.64,0.8526
+logo_7,Logo/Graphics,LR_x4_Bicubic,4,JPEG,80,4326,4.22,0.132,26.405,0.8793
+logo_7,Logo/Graphics,LR_x4_Bicubic,4,JPEG,90,5796,5.66,0.1769,27.025,0.9007
+logo_7,Logo/Graphics,LR_x4_Bicubic,4,WebP,20,1010,0.99,0.0308,25.623,0.8836
+logo_7,Logo/Graphics,LR_x4_Bicubic,4,WebP,40,1368,1.34,0.0417,26.26,0.894
+logo_7,Logo/Graphics,LR_x4_Bicubic,4,WebP,50,1512,1.48,0.0461,26.436,0.8973
+logo_7,Logo/Graphics,LR_x4_Bicubic,4,WebP,60,1706,1.67,0.0521,26.767,0.9028
+logo_7,Logo/Graphics,LR_x4_Bicubic,4,WebP,80,2248,2.2,0.0686,27.037,0.9093
+logo_7,Logo/Graphics,LR_x4_Bicubic,4,WebP,90,3030,2.96,0.0925,27.186,0.9145
+logo_7,Logo/Graphics,LR_x4_Bicubic,4,AVIF,20,714,0.7,0.0218,24.616,0.8742
+logo_7,Logo/Graphics,LR_x4_Bicubic,4,AVIF,40,934,0.91,0.0285,26.172,0.9016
+logo_7,Logo/Graphics,LR_x4_Bicubic,4,AVIF,50,1177,1.15,0.0359,26.636,0.9056
+logo_7,Logo/Graphics,LR_x4_Bicubic,4,AVIF,60,1473,1.44,0.045,26.986,0.9126
+logo_7,Logo/Graphics,LR_x4_Bicubic,4,AVIF,80,2242,2.19,0.0684,27.207,0.9185
+logo_7,Logo/Graphics,LR_x4_Bicubic,4,AVIF,90,2716,2.65,0.0829,27.247,0.9186
+logo_8,Logo/Graphics,LR_x2_Bicubic,2,JPEG,20,3165,3.09,0.0966,28.506,0.9346
+logo_8,Logo/Graphics,LR_x2_Bicubic,2,JPEG,40,3929,3.84,0.1199,29.708,0.9378
+logo_8,Logo/Graphics,LR_x2_Bicubic,2,JPEG,50,4242,4.14,0.1295,29.989,0.9502
+logo_8,Logo/Graphics,LR_x2_Bicubic,2,JPEG,60,4554,4.45,0.139,30.252,0.953
+logo_8,Logo/Graphics,LR_x2_Bicubic,2,JPEG,80,5737,5.6,0.1751,30.871,0.9638
+logo_8,Logo/Graphics,LR_x2_Bicubic,2,JPEG,90,7220,7.05,0.2203,31.135,0.9743
+logo_8,Logo/Graphics,LR_x2_Bicubic,2,WebP,20,1294,1.26,0.0395,30.157,0.9646
+logo_8,Logo/Graphics,LR_x2_Bicubic,2,WebP,40,1630,1.59,0.0497,30.653,0.9687
+logo_8,Logo/Graphics,LR_x2_Bicubic,2,WebP,50,1806,1.76,0.0551,30.8,0.9677
+logo_8,Logo/Graphics,LR_x2_Bicubic,2,WebP,60,1932,1.89,0.059,30.888,0.9695
+logo_8,Logo/Graphics,LR_x2_Bicubic,2,WebP,80,2386,2.33,0.0728,31.06,0.9769
+logo_8,Logo/Graphics,LR_x2_Bicubic,2,WebP,90,3064,2.99,0.0935,31.131,0.9791
+logo_8,Logo/Graphics,LR_x2_Bicubic,2,AVIF,20,1151,1.12,0.0351,29.113,0.9596
+logo_8,Logo/Graphics,LR_x2_Bicubic,2,AVIF,40,1625,1.59,0.0496,30.407,0.9755
+logo_8,Logo/Graphics,LR_x2_Bicubic,2,AVIF,50,1936,1.89,0.0591,30.988,0.9796
+logo_8,Logo/Graphics,LR_x2_Bicubic,2,AVIF,60,2125,2.08,0.0648,31.174,0.9814
+logo_8,Logo/Graphics,LR_x2_Bicubic,2,AVIF,80,2661,2.6,0.0812,31.218,0.9834
+logo_8,Logo/Graphics,LR_x2_Bicubic,2,AVIF,90,3158,3.08,0.0964,31.228,0.9839
+logo_8,Logo/Graphics,LR_x4_Bicubic,4,JPEG,20,1555,1.52,0.0475,24.325,0.8791
+logo_8,Logo/Graphics,LR_x4_Bicubic,4,JPEG,40,1910,1.87,0.0583,25.1,0.8902
+logo_8,Logo/Graphics,LR_x4_Bicubic,4,JPEG,50,2043,2.0,0.0623,25.361,0.8985
+logo_8,Logo/Graphics,LR_x4_Bicubic,4,JPEG,60,2185,2.13,0.0667,25.537,0.9044
+logo_8,Logo/Graphics,LR_x4_Bicubic,4,JPEG,80,2729,2.67,0.0833,25.995,0.9215
+logo_8,Logo/Graphics,LR_x4_Bicubic,4,JPEG,90,3392,3.31,0.1035,26.133,0.939
+logo_8,Logo/Graphics,LR_x4_Bicubic,4,WebP,20,670,0.65,0.0204,25.534,0.9125
+logo_8,Logo/Graphics,LR_x4_Bicubic,4,WebP,40,854,0.83,0.0261,25.852,0.9247
+logo_8,Logo/Graphics,LR_x4_Bicubic,4,WebP,50,918,0.9,0.028,25.974,0.9323
+logo_8,Logo/Graphics,LR_x4_Bicubic,4,WebP,60,988,0.96,0.0302,26.012,0.9362
+logo_8,Logo/Graphics,LR_x4_Bicubic,4,WebP,80,1232,1.2,0.0376,26.119,0.9448
+logo_8,Logo/Graphics,LR_x4_Bicubic,4,WebP,90,1532,1.5,0.0468,26.161,0.9501
+logo_8,Logo/Graphics,LR_x4_Bicubic,4,AVIF,20,721,0.7,0.022,24.572,0.9201
+logo_8,Logo/Graphics,LR_x4_Bicubic,4,AVIF,40,930,0.91,0.0284,25.651,0.935
+logo_8,Logo/Graphics,LR_x4_Bicubic,4,AVIF,50,1084,1.06,0.0331,26.065,0.9472
+logo_8,Logo/Graphics,LR_x4_Bicubic,4,AVIF,60,1199,1.17,0.0366,26.202,0.9492
+logo_8,Logo/Graphics,LR_x4_Bicubic,4,AVIF,80,1467,1.43,0.0448,26.197,0.9541
+logo_8,Logo/Graphics,LR_x4_Bicubic,4,AVIF,90,1670,1.63,0.051,26.21,0.9552
+photo_1,Natural Photo,LR_x2_Bicubic,2,JPEG,20,6386,6.24,0.1949,22.847,0.5379
+photo_1,Natural Photo,LR_x2_Bicubic,2,JPEG,40,9545,9.32,0.2913,23.683,0.6051
+photo_1,Natural Photo,LR_x2_Bicubic,2,JPEG,50,10911,10.66,0.333,23.927,0.6255
+photo_1,Natural Photo,LR_x2_Bicubic,2,JPEG,60,12399,12.11,0.3784,24.13,0.6435
+photo_1,Natural Photo,LR_x2_Bicubic,2,JPEG,80,18406,17.97,0.5617,24.699,0.6907
+photo_1,Natural Photo,LR_x2_Bicubic,2,JPEG,90,26962,26.33,0.8228,25.115,0.7249
+photo_1,Natural Photo,LR_x2_Bicubic,2,WebP,20,5512,5.38,0.1682,23.613,0.5864
+photo_1,Natural Photo,LR_x2_Bicubic,2,WebP,40,8400,8.2,0.2563,24.26,0.6478
+photo_1,Natural Photo,LR_x2_Bicubic,2,WebP,50,9696,9.47,0.2959,24.485,0.6686
+photo_1,Natural Photo,LR_x2_Bicubic,2,WebP,60,10970,10.71,0.3348,24.63,0.6819
+photo_1,Natural Photo,LR_x2_Bicubic,2,WebP,80,15932,15.56,0.4862,25.002,0.7155
+photo_1,Natural Photo,LR_x2_Bicubic,2,WebP,90,23818,23.26,0.7269,25.207,0.7334
+photo_1,Natural Photo,LR_x2_Bicubic,2,AVIF,20,1963,1.92,0.0599,21.966,0.4419
+photo_1,Natural Photo,LR_x2_Bicubic,2,AVIF,40,4508,4.4,0.1376,23.334,0.5636
+photo_1,Natural Photo,LR_x2_Bicubic,2,AVIF,50,7138,6.97,0.2178,24.068,0.6297
+photo_1,Natural Photo,LR_x2_Bicubic,2,AVIF,60,10740,10.49,0.3278,24.571,0.6762
+photo_1,Natural Photo,LR_x2_Bicubic,2,AVIF,80,19973,19.5,0.6095,25.114,0.7241
+photo_1,Natural Photo,LR_x2_Bicubic,2,AVIF,90,27643,27.0,0.8436,25.251,0.7372
+photo_1,Natural Photo,LR_x4_Bicubic,4,JPEG,20,2036,1.99,0.0621,20.951,0.3506
+photo_1,Natural Photo,LR_x4_Bicubic,4,JPEG,40,2839,2.77,0.0866,21.417,0.3877
+photo_1,Natural Photo,LR_x4_Bicubic,4,JPEG,50,3169,3.09,0.0967,21.524,0.3983
+photo_1,Natural Photo,LR_x4_Bicubic,4,JPEG,60,3530,3.45,0.1077,21.639,0.4104
+photo_1,Natural Photo,LR_x4_Bicubic,4,JPEG,80,5017,4.9,0.1531,21.894,0.4391
+photo_1,Natural Photo,LR_x4_Bicubic,4,JPEG,90,7198,7.03,0.2197,22.086,0.4623
+photo_1,Natural Photo,LR_x4_Bicubic,4,WebP,20,1466,1.43,0.0447,21.29,0.3848
+photo_1,Natural Photo,LR_x4_Bicubic,4,WebP,40,2224,2.17,0.0679,21.66,0.419
+photo_1,Natural Photo,LR_x4_Bicubic,4,WebP,50,2554,2.49,0.0779,21.77,0.4287
+photo_1,Natural Photo,LR_x4_Bicubic,4,WebP,60,2886,2.82,0.0881,21.855,0.4395
+photo_1,Natural Photo,LR_x4_Bicubic,4,WebP,80,4082,3.99,0.1246,22.041,0.4581
+photo_1,Natural Photo,LR_x4_Bicubic,4,WebP,90,6166,6.02,0.1882,22.148,0.4705
+photo_1,Natural Photo,LR_x4_Bicubic,4,AVIF,20,718,0.7,0.0219,20.434,0.3122
+photo_1,Natural Photo,LR_x4_Bicubic,4,AVIF,40,1350,1.32,0.0412,21.2,0.3684
+photo_1,Natural Photo,LR_x4_Bicubic,4,AVIF,50,2085,2.04,0.0636,21.61,0.406
+photo_1,Natural Photo,LR_x4_Bicubic,4,AVIF,60,2963,2.89,0.0904,21.854,0.4321
+photo_1,Natural Photo,LR_x4_Bicubic,4,AVIF,80,5342,5.22,0.163,22.109,0.4634
+photo_1,Natural Photo,LR_x4_Bicubic,4,AVIF,90,7324,7.15,0.2235,22.174,0.4725
+photo_2,Natural Photo,LR_x2_Bicubic,2,JPEG,20,3725,3.64,0.1137,32.34,0.9006
+photo_2,Natural Photo,LR_x2_Bicubic,2,JPEG,40,4956,4.84,0.1512,35.227,0.9365
+photo_2,Natural Photo,LR_x2_Bicubic,2,JPEG,50,5603,5.47,0.171,36.333,0.949
+photo_2,Natural Photo,LR_x2_Bicubic,2,JPEG,60,6204,6.06,0.1893,36.802,0.9566
+photo_2,Natural Photo,LR_x2_Bicubic,2,JPEG,80,8319,8.12,0.2539,38.623,0.9694
+photo_2,Natural Photo,LR_x2_Bicubic,2,JPEG,90,11458,11.19,0.3497,40.039,0.9792
+photo_2,Natural Photo,LR_x2_Bicubic,2,WebP,20,1190,1.16,0.0363,33.101,0.9141
+photo_2,Natural Photo,LR_x2_Bicubic,2,WebP,40,1696,1.66,0.0518,35.098,0.9339
+photo_2,Natural Photo,LR_x2_Bicubic,2,WebP,50,1942,1.9,0.0593,35.762,0.9408
+photo_2,Natural Photo,LR_x2_Bicubic,2,WebP,60,2220,2.17,0.0677,36.434,0.9478
+photo_2,Natural Photo,LR_x2_Bicubic,2,WebP,80,3278,3.2,0.1,37.955,0.9627
+photo_2,Natural Photo,LR_x2_Bicubic,2,WebP,90,5642,5.51,0.1722,39.68,0.9771
+photo_2,Natural Photo,LR_x2_Bicubic,2,AVIF,20,1118,1.09,0.0341,32.557,0.9074
+photo_2,Natural Photo,LR_x2_Bicubic,2,AVIF,40,1860,1.82,0.0568,35.627,0.9417
+photo_2,Natural Photo,LR_x2_Bicubic,2,AVIF,50,2555,2.5,0.078,37.478,0.9598
+photo_2,Natural Photo,LR_x2_Bicubic,2,AVIF,60,3496,3.41,0.1067,38.518,0.9685
+photo_2,Natural Photo,LR_x2_Bicubic,2,AVIF,80,5946,5.81,0.1815,40.202,0.9805
+photo_2,Natural Photo,LR_x2_Bicubic,2,AVIF,90,8048,7.86,0.2456,40.721,0.9846
+photo_2,Natural Photo,LR_x4_Bicubic,4,JPEG,20,1840,1.8,0.0562,26.862,0.7884
+photo_2,Natural Photo,LR_x4_Bicubic,4,JPEG,40,2359,2.3,0.072,27.785,0.8368
+photo_2,Natural Photo,LR_x4_Bicubic,4,JPEG,50,2584,2.52,0.0789,28.395,0.8549
+photo_2,Natural Photo,LR_x4_Bicubic,4,JPEG,60,2835,2.77,0.0865,28.892,0.8692
+photo_2,Natural Photo,LR_x4_Bicubic,4,JPEG,80,3680,3.59,0.1123,29.953,0.9042
+photo_2,Natural Photo,LR_x4_Bicubic,4,JPEG,90,4842,4.73,0.1478,30.415,0.925
+photo_2,Natural Photo,LR_x4_Bicubic,4,WebP,20,582,0.57,0.0178,28.253,0.8636
+photo_2,Natural Photo,LR_x4_Bicubic,4,WebP,40,776,0.76,0.0237,29.016,0.8842
+photo_2,Natural Photo,LR_x4_Bicubic,4,WebP,50,856,0.84,0.0261,29.51,0.8956
+photo_2,Natural Photo,LR_x4_Bicubic,4,WebP,60,972,0.95,0.0297,29.648,0.8992
+photo_2,Natural Photo,LR_x4_Bicubic,4,WebP,80,1392,1.36,0.0425,30.148,0.9164
+photo_2,Natural Photo,LR_x4_Bicubic,4,WebP,90,2324,2.27,0.0709,30.515,0.9319
+photo_2,Natural Photo,LR_x4_Bicubic,4,AVIF,20,590,0.58,0.018,28.221,0.865
+photo_2,Natural Photo,LR_x4_Bicubic,4,AVIF,40,802,0.78,0.0245,29.133,0.8839
+photo_2,Natural Photo,LR_x4_Bicubic,4,AVIF,50,1036,1.01,0.0316,29.695,0.8989
+photo_2,Natural Photo,LR_x4_Bicubic,4,AVIF,60,1352,1.32,0.0413,30.105,0.911
+photo_2,Natural Photo,LR_x4_Bicubic,4,AVIF,80,2332,2.28,0.0712,30.539,0.9307
+photo_2,Natural Photo,LR_x4_Bicubic,4,AVIF,90,3223,3.15,0.0984,30.739,0.9399
+photo_3,Natural Photo,LR_x2_Bicubic,2,JPEG,20,4111,4.01,0.1255,32.664,0.9091
+photo_3,Natural Photo,LR_x2_Bicubic,2,JPEG,40,5491,5.36,0.1676,35.477,0.941
+photo_3,Natural Photo,LR_x2_Bicubic,2,JPEG,50,6208,6.06,0.1895,36.568,0.9519
+photo_3,Natural Photo,LR_x2_Bicubic,2,JPEG,60,6842,6.68,0.2088,37.138,0.9585
+photo_3,Natural Photo,LR_x2_Bicubic,2,JPEG,80,9228,9.01,0.2816,39.116,0.9734
+photo_3,Natural Photo,LR_x2_Bicubic,2,JPEG,90,12578,12.28,0.3839,40.399,0.982
+photo_3,Natural Photo,LR_x2_Bicubic,2,WebP,20,1590,1.55,0.0485,33.488,0.9201
+photo_3,Natural Photo,LR_x2_Bicubic,2,WebP,40,2106,2.06,0.0643,34.839,0.934
+photo_3,Natural Photo,LR_x2_Bicubic,2,WebP,50,2476,2.42,0.0756,35.947,0.9444
+photo_3,Natural Photo,LR_x2_Bicubic,2,WebP,60,2752,2.69,0.084,36.33,0.9482
+photo_3,Natural Photo,LR_x2_Bicubic,2,WebP,80,3974,3.88,0.1213,38.077,0.964
+photo_3,Natural Photo,LR_x2_Bicubic,2,WebP,90,6894,6.73,0.2104,39.929,0.979
+photo_3,Natural Photo,LR_x2_Bicubic,2,AVIF,20,1282,1.25,0.0391,31.904,0.8984
+photo_3,Natural Photo,LR_x2_Bicubic,2,AVIF,40,2041,1.99,0.0623,35.194,0.9407
+photo_3,Natural Photo,LR_x2_Bicubic,2,AVIF,50,2759,2.69,0.0842,37.008,0.9575
+photo_3,Natural Photo,LR_x2_Bicubic,2,AVIF,60,3820,3.73,0.1166,38.347,0.968
+photo_3,Natural Photo,LR_x2_Bicubic,2,AVIF,80,6430,6.28,0.1962,40.375,0.9817
+photo_3,Natural Photo,LR_x2_Bicubic,2,AVIF,90,8916,8.71,0.2721,40.954,0.9861
+photo_3,Natural Photo,LR_x4_Bicubic,4,JPEG,20,2009,1.96,0.0613,27.214,0.7785
+photo_3,Natural Photo,LR_x4_Bicubic,4,JPEG,40,2571,2.51,0.0785,28.235,0.8426
+photo_3,Natural Photo,LR_x4_Bicubic,4,JPEG,50,2830,2.76,0.0864,28.785,0.8555
+photo_3,Natural Photo,LR_x4_Bicubic,4,JPEG,60,3089,3.02,0.0943,29.346,0.8748
+photo_3,Natural Photo,LR_x4_Bicubic,4,JPEG,80,4022,3.93,0.1227,29.99,0.9035
+photo_3,Natural Photo,LR_x4_Bicubic,4,JPEG,90,5296,5.17,0.1616,30.563,0.924
+photo_3,Natural Photo,LR_x4_Bicubic,4,WebP,20,744,0.73,0.0227,28.02,0.858
+photo_3,Natural Photo,LR_x4_Bicubic,4,WebP,40,1032,1.01,0.0315,29.09,0.8854
+photo_3,Natural Photo,LR_x4_Bicubic,4,WebP,50,1158,1.13,0.0353,29.516,0.8932
+photo_3,Natural Photo,LR_x4_Bicubic,4,WebP,60,1308,1.28,0.0399,29.591,0.8978
+photo_3,Natural Photo,LR_x4_Bicubic,4,WebP,80,1856,1.81,0.0566,30.252,0.9164
+photo_3,Natural Photo,LR_x4_Bicubic,4,WebP,90,2970,2.9,0.0906,30.711,0.9312
+photo_3,Natural Photo,LR_x4_Bicubic,4,AVIF,20,691,0.67,0.0211,26.593,0.8351
+photo_3,Natural Photo,LR_x4_Bicubic,4,AVIF,40,937,0.92,0.0286,28.692,0.8718
+photo_3,Natural Photo,LR_x4_Bicubic,4,AVIF,50,1195,1.17,0.0365,29.527,0.8937
+photo_3,Natural Photo,LR_x4_Bicubic,4,AVIF,60,1572,1.54,0.048,30.156,0.9086
+photo_3,Natural Photo,LR_x4_Bicubic,4,AVIF,80,2561,2.5,0.0782,30.631,0.9286
+photo_3,Natural Photo,LR_x4_Bicubic,4,AVIF,90,3575,3.49,0.1091,30.835,0.9378
+photo_4,Natural Photo,LR_x2_Bicubic,2,JPEG,20,6242,6.1,0.1905,25.731,0.6545
+photo_4,Natural Photo,LR_x2_Bicubic,2,JPEG,40,9575,9.35,0.2922,27.148,0.7345
+photo_4,Natural Photo,LR_x2_Bicubic,2,JPEG,50,10976,10.72,0.335,27.621,0.7573
+photo_4,Natural Photo,LR_x2_Bicubic,2,JPEG,60,12485,12.19,0.381,28.061,0.778
+photo_4,Natural Photo,LR_x2_Bicubic,2,JPEG,80,18683,18.25,0.5702,29.436,0.8362
+photo_4,Natural Photo,LR_x2_Bicubic,2,JPEG,90,27417,26.77,0.8367,30.555,0.8779
+photo_4,Natural Photo,LR_x2_Bicubic,2,WebP,20,5576,5.45,0.1702,26.536,0.6855
+photo_4,Natural Photo,LR_x2_Bicubic,2,WebP,40,8596,8.39,0.2623,28.005,0.7714
+photo_4,Natural Photo,LR_x2_Bicubic,2,WebP,50,10098,9.86,0.3082,28.557,0.7979
+photo_4,Natural Photo,LR_x2_Bicubic,2,WebP,60,11476,11.21,0.3502,28.947,0.8177
+photo_4,Natural Photo,LR_x2_Bicubic,2,WebP,80,16966,16.57,0.5178,30.156,0.8674
+photo_4,Natural Photo,LR_x2_Bicubic,2,WebP,90,25508,24.91,0.7784,30.972,0.8934
+photo_4,Natural Photo,LR_x2_Bicubic,2,AVIF,20,2199,2.15,0.0671,24.217,0.5307
+photo_4,Natural Photo,LR_x2_Bicubic,2,AVIF,40,4766,4.65,0.1454,26.39,0.6682
+photo_4,Natural Photo,LR_x2_Bicubic,2,AVIF,50,7582,7.4,0.2314,27.801,0.7538
+photo_4,Natural Photo,LR_x2_Bicubic,2,AVIF,60,11078,10.82,0.3381,28.961,0.8133
+photo_4,Natural Photo,LR_x2_Bicubic,2,AVIF,80,20760,20.27,0.6335,30.615,0.8793
+photo_4,Natural Photo,LR_x2_Bicubic,2,AVIF,90,29024,28.34,0.8857,31.132,0.8977
+photo_4,Natural Photo,LR_x4_Bicubic,4,JPEG,20,2207,2.16,0.0674,22.767,0.448
+photo_4,Natural Photo,LR_x4_Bicubic,4,JPEG,40,3110,3.04,0.0949,23.626,0.4981
+photo_4,Natural Photo,LR_x4_Bicubic,4,JPEG,50,3505,3.42,0.107,23.892,0.5154
+photo_4,Natural Photo,LR_x4_Bicubic,4,JPEG,60,3902,3.81,0.1191,24.117,0.531
+photo_4,Natural Photo,LR_x4_Bicubic,4,JPEG,80,5526,5.4,0.1686,24.711,0.5771
+photo_4,Natural Photo,LR_x4_Bicubic,4,JPEG,90,7916,7.73,0.2416,25.173,0.6152
+photo_4,Natural Photo,LR_x4_Bicubic,4,WebP,20,1792,1.75,0.0547,23.483,0.495
+photo_4,Natural Photo,LR_x4_Bicubic,4,WebP,40,2550,2.49,0.0778,24.188,0.5415
+photo_4,Natural Photo,LR_x4_Bicubic,4,WebP,50,2970,2.9,0.0906,24.459,0.5617
+photo_4,Natural Photo,LR_x4_Bicubic,4,WebP,60,3346,3.27,0.1021,24.642,0.5771
+photo_4,Natural Photo,LR_x4_Bicubic,4,WebP,80,4722,4.61,0.1441,25.057,0.6095
+photo_4,Natural Photo,LR_x4_Bicubic,4,WebP,90,6986,6.82,0.2132,25.334,0.6312
+photo_4,Natural Photo,LR_x4_Bicubic,4,AVIF,20,844,0.82,0.0258,21.719,0.3782
+photo_4,Natural Photo,LR_x4_Bicubic,4,AVIF,40,1555,1.52,0.0475,23.183,0.4592
+photo_4,Natural Photo,LR_x4_Bicubic,4,AVIF,50,2306,2.25,0.0704,24.006,0.5139
+photo_4,Natural Photo,LR_x4_Bicubic,4,AVIF,60,3199,3.12,0.0976,24.526,0.5542
+photo_4,Natural Photo,LR_x4_Bicubic,4,AVIF,80,5809,5.67,0.1773,25.199,0.6141
+photo_4,Natural Photo,LR_x4_Bicubic,4,AVIF,90,8049,7.86,0.2456,25.389,0.6333
+photo_5,Natural Photo,LR_x2_Bicubic,2,JPEG,20,5097,4.98,0.1555,27.23,0.7747
+photo_5,Natural Photo,LR_x2_Bicubic,2,JPEG,40,7535,7.36,0.2299,28.936,0.83
+photo_5,Natural Photo,LR_x2_Bicubic,2,JPEG,50,8616,8.41,0.2629,29.507,0.8476
+photo_5,Natural Photo,LR_x2_Bicubic,2,JPEG,60,9756,9.53,0.2977,30.069,0.8629
+photo_5,Natural Photo,LR_x2_Bicubic,2,JPEG,80,14275,13.94,0.4356,31.572,0.8996
+photo_5,Natural Photo,LR_x2_Bicubic,2,JPEG,90,20663,20.18,0.6306,32.764,0.9243
+photo_5,Natural Photo,LR_x2_Bicubic,2,WebP,20,3944,3.85,0.1204,28.143,0.79
+photo_5,Natural Photo,LR_x2_Bicubic,2,WebP,40,5924,5.79,0.1808,29.715,0.8481
+photo_5,Natural Photo,LR_x2_Bicubic,2,WebP,50,6788,6.63,0.2072,30.244,0.8637
+photo_5,Natural Photo,LR_x2_Bicubic,2,WebP,60,7700,7.52,0.235,30.704,0.8752
+photo_5,Natural Photo,LR_x2_Bicubic,2,WebP,80,11400,11.13,0.3479,32.092,0.9101
+photo_5,Natural Photo,LR_x2_Bicubic,2,WebP,90,17678,17.26,0.5395,33.109,0.9315
+photo_5,Natural Photo,LR_x2_Bicubic,2,AVIF,20,2066,2.02,0.063,26.233,0.714
+photo_5,Natural Photo,LR_x2_Bicubic,2,AVIF,40,4199,4.1,0.1281,28.675,0.8143
+photo_5,Natural Photo,LR_x2_Bicubic,2,AVIF,50,6158,6.01,0.1879,30.206,0.863
+photo_5,Natural Photo,LR_x2_Bicubic,2,AVIF,60,8806,8.6,0.2687,31.412,0.8949
+photo_5,Natural Photo,LR_x2_Bicubic,2,AVIF,80,15323,14.96,0.4676,32.968,0.9281
+photo_5,Natural Photo,LR_x2_Bicubic,2,AVIF,90,21183,20.69,0.6465,33.479,0.9392
+photo_5,Natural Photo,LR_x4_Bicubic,4,JPEG,20,1936,1.89,0.0591,23.889,0.6148
+photo_5,Natural Photo,LR_x4_Bicubic,4,JPEG,40,2676,2.61,0.0817,24.931,0.6564
+photo_5,Natural Photo,LR_x4_Bicubic,4,JPEG,50,3001,2.93,0.0916,25.24,0.6712
+photo_5,Natural Photo,LR_x4_Bicubic,4,JPEG,60,3359,3.28,0.1025,25.546,0.6856
+photo_5,Natural Photo,LR_x4_Bicubic,4,JPEG,80,4752,4.64,0.145,26.35,0.7244
+photo_5,Natural Photo,LR_x4_Bicubic,4,JPEG,90,6692,6.54,0.2042,26.906,0.7541
+photo_5,Natural Photo,LR_x4_Bicubic,4,WebP,20,1322,1.29,0.0403,24.743,0.6498
+photo_5,Natural Photo,LR_x4_Bicubic,4,WebP,40,1958,1.91,0.0598,25.619,0.6902
+photo_5,Natural Photo,LR_x4_Bicubic,4,WebP,50,2282,2.23,0.0696,25.986,0.7077
+photo_5,Natural Photo,LR_x4_Bicubic,4,WebP,60,2576,2.52,0.0786,26.198,0.7192
+photo_5,Natural Photo,LR_x4_Bicubic,4,WebP,80,3648,3.56,0.1113,26.707,0.746
+photo_5,Natural Photo,LR_x4_Bicubic,4,WebP,90,5570,5.44,0.17,27.106,0.765
+photo_5,Natural Photo,LR_x4_Bicubic,4,AVIF,20,843,0.82,0.0257,23.232,0.586
+photo_5,Natural Photo,LR_x4_Bicubic,4,AVIF,40,1425,1.39,0.0435,24.87,0.6465
+photo_5,Natural Photo,LR_x4_Bicubic,4,AVIF,50,2078,2.03,0.0634,25.696,0.6908
+photo_5,Natural Photo,LR_x4_Bicubic,4,AVIF,60,2835,2.77,0.0865,26.327,0.7216
+photo_5,Natural Photo,LR_x4_Bicubic,4,AVIF,80,4892,4.78,0.1493,27.023,0.7583
+photo_5,Natural Photo,LR_x4_Bicubic,4,AVIF,90,6570,6.42,0.2005,27.201,0.7702
+photo_6,Natural Photo,LR_x2_Bicubic,2,JPEG,20,6019,5.88,0.1837,31.229,0.8556
+photo_6,Natural Photo,LR_x2_Bicubic,2,JPEG,40,8627,8.42,0.2633,34.017,0.9171
+photo_6,Natural Photo,LR_x2_Bicubic,2,JPEG,50,9687,9.46,0.2956,34.925,0.9312
+photo_6,Natural Photo,LR_x2_Bicubic,2,JPEG,60,10769,10.52,0.3286,35.768,0.9427
+photo_6,Natural Photo,LR_x2_Bicubic,2,JPEG,80,14858,14.51,0.4534,38.102,0.9664
+photo_6,Natural Photo,LR_x2_Bicubic,2,JPEG,90,20557,20.08,0.6273,40.226,0.9798
+photo_6,Natural Photo,LR_x2_Bicubic,2,WebP,20,4238,4.14,0.1293,30.856,0.8409
+photo_6,Natural Photo,LR_x2_Bicubic,2,WebP,40,6086,5.94,0.1857,33.243,0.9016
+photo_6,Natural Photo,LR_x2_Bicubic,2,WebP,50,6918,6.76,0.2111,34.163,0.9188
+photo_6,Natural Photo,LR_x2_Bicubic,2,WebP,60,7746,7.56,0.2364,34.946,0.9318
+photo_6,Natural Photo,LR_x2_Bicubic,2,WebP,80,10888,10.63,0.3323,37.398,0.9607
+photo_6,Natural Photo,LR_x2_Bicubic,2,WebP,90,16920,16.52,0.5164,40.309,0.9807
+photo_6,Natural Photo,LR_x2_Bicubic,2,AVIF,20,1953,1.91,0.0596,27.735,0.7382
+photo_6,Natural Photo,LR_x2_Bicubic,2,AVIF,40,3919,3.83,0.1196,31.536,0.8687
+photo_6,Natural Photo,LR_x2_Bicubic,2,AVIF,50,5616,5.48,0.1714,34.015,0.9202
+photo_6,Natural Photo,LR_x2_Bicubic,2,AVIF,60,7785,7.6,0.2376,36.257,0.9507
+photo_6,Natural Photo,LR_x2_Bicubic,2,AVIF,80,12844,12.54,0.392,39.696,0.9777
+photo_6,Natural Photo,LR_x2_Bicubic,2,AVIF,90,18005,17.58,0.5495,41.508,0.986
+photo_6,Natural Photo,LR_x4_Bicubic,4,JPEG,20,2249,2.2,0.0686,26.178,0.652
+photo_6,Natural Photo,LR_x4_Bicubic,4,JPEG,40,3064,2.99,0.0935,27.584,0.7145
+photo_6,Natural Photo,LR_x4_Bicubic,4,JPEG,50,3428,3.35,0.1046,28.135,0.7375
+photo_6,Natural Photo,LR_x4_Bicubic,4,JPEG,60,3791,3.7,0.1157,28.615,0.7593
+photo_6,Natural Photo,LR_x4_Bicubic,4,JPEG,80,5234,5.11,0.1597,29.918,0.8129
+photo_6,Natural Photo,LR_x4_Bicubic,4,JPEG,90,7268,7.1,0.2218,31.095,0.8596
+photo_6,Natural Photo,LR_x4_Bicubic,4,WebP,20,1702,1.66,0.0519,26.924,0.6939
+photo_6,Natural Photo,LR_x4_Bicubic,4,WebP,40,2446,2.39,0.0746,28.494,0.7668
+photo_6,Natural Photo,LR_x4_Bicubic,4,WebP,50,2854,2.79,0.0871,29.137,0.7943
+photo_6,Natural Photo,LR_x4_Bicubic,4,WebP,60,3140,3.07,0.0958,29.535,0.81
+photo_6,Natural Photo,LR_x4_Bicubic,4,WebP,80,4390,4.29,0.134,30.736,0.8528
+photo_6,Natural Photo,LR_x4_Bicubic,4,WebP,90,6298,6.15,0.1922,31.426,0.8765
+photo_6,Natural Photo,LR_x4_Bicubic,4,AVIF,20,779,0.76,0.0238,23.729,0.549
+photo_6,Natural Photo,LR_x4_Bicubic,4,AVIF,40,1455,1.42,0.0444,26.3,0.6633
+photo_6,Natural Photo,LR_x4_Bicubic,4,AVIF,50,2141,2.09,0.0653,27.941,0.7379
+photo_6,Natural Photo,LR_x4_Bicubic,4,AVIF,60,2956,2.89,0.0902,29.178,0.7898
+photo_6,Natural Photo,LR_x4_Bicubic,4,AVIF,80,5102,4.98,0.1557,31.013,0.8601
+photo_6,Natural Photo,LR_x4_Bicubic,4,AVIF,90,6947,6.78,0.212,31.569,0.8799
+photo_7,Natural Photo,LR_x2_Bicubic,2,JPEG,20,7976,7.79,0.2434,24.733,0.7735
+photo_7,Natural Photo,LR_x2_Bicubic,2,JPEG,40,11607,11.33,0.3542,26.506,0.8344
+photo_7,Natural Photo,LR_x2_Bicubic,2,JPEG,50,13094,12.79,0.3996,27.047,0.8508
+photo_7,Natural Photo,LR_x2_Bicubic,2,JPEG,60,14691,14.35,0.4483,27.619,0.8648
+photo_7,Natural Photo,LR_x2_Bicubic,2,JPEG,80,21055,20.56,0.6425,29.435,0.9013
+photo_7,Natural Photo,LR_x2_Bicubic,2,JPEG,90,29841,29.14,0.9107,30.949,0.9277
+photo_7,Natural Photo,LR_x2_Bicubic,2,WebP,20,7478,7.3,0.2282,26.226,0.8312
+photo_7,Natural Photo,LR_x2_Bicubic,2,WebP,40,10406,10.16,0.3176,27.984,0.875
+photo_7,Natural Photo,LR_x2_Bicubic,2,WebP,50,11822,11.54,0.3608,28.628,0.8878
+photo_7,Natural Photo,LR_x2_Bicubic,2,WebP,60,13226,12.92,0.4036,29.182,0.899
+photo_7,Natural Photo,LR_x2_Bicubic,2,WebP,80,18144,17.72,0.5537,30.454,0.9228
+photo_7,Natural Photo,LR_x2_Bicubic,2,WebP,90,26100,25.49,0.7965,31.515,0.9408
+photo_7,Natural Photo,LR_x2_Bicubic,2,AVIF,20,3102,3.03,0.0947,23.033,0.6878
+photo_7,Natural Photo,LR_x2_Bicubic,2,AVIF,40,5917,5.78,0.1806,26.164,0.8149
+photo_7,Natural Photo,LR_x2_Bicubic,2,AVIF,50,8344,8.15,0.2546,27.836,0.8646
+photo_7,Natural Photo,LR_x2_Bicubic,2,AVIF,60,11494,11.22,0.3508,29.249,0.8988
+photo_7,Natural Photo,LR_x2_Bicubic,2,AVIF,80,19994,19.53,0.6102,31.195,0.9349
+photo_7,Natural Photo,LR_x2_Bicubic,2,AVIF,90,27144,26.51,0.8284,31.779,0.945
+photo_7,Natural Photo,LR_x4_Bicubic,4,JPEG,20,2838,2.77,0.0866,20.407,0.5418
+photo_7,Natural Photo,LR_x4_Bicubic,4,JPEG,40,4019,3.92,0.1227,21.565,0.61
+photo_7,Natural Photo,LR_x4_Bicubic,4,JPEG,50,4527,4.42,0.1382,21.971,0.6315
+photo_7,Natural Photo,LR_x4_Bicubic,4,JPEG,60,5089,4.97,0.1553,22.357,0.6526
+photo_7,Natural Photo,LR_x4_Bicubic,4,JPEG,80,7264,7.09,0.2217,23.398,0.7114
+photo_7,Natural Photo,LR_x4_Bicubic,4,JPEG,90,10112,9.88,0.3086,24.061,0.751
+photo_7,Natural Photo,LR_x4_Bicubic,4,WebP,20,2850,2.78,0.087,22.061,0.6516
+photo_7,Natural Photo,LR_x4_Bicubic,4,WebP,40,3982,3.89,0.1215,23.044,0.7007
+photo_7,Natural Photo,LR_x4_Bicubic,4,WebP,50,4442,4.34,0.1356,23.292,0.7151
+photo_7,Natural Photo,LR_x4_Bicubic,4,WebP,60,4854,4.74,0.1481,23.446,0.724
+photo_7,Natural Photo,LR_x4_Bicubic,4,WebP,80,6510,6.36,0.1987,23.941,0.7489
+photo_7,Natural Photo,LR_x4_Bicubic,4,WebP,90,8928,8.72,0.2725,24.232,0.7652
+photo_7,Natural Photo,LR_x4_Bicubic,4,AVIF,20,1174,1.15,0.0358,19.238,0.4631
+photo_7,Natural Photo,LR_x4_Bicubic,4,AVIF,40,2233,2.18,0.0681,21.319,0.5872
+photo_7,Natural Photo,LR_x4_Bicubic,4,AVIF,50,3116,3.04,0.0951,22.43,0.6513
+photo_7,Natural Photo,LR_x4_Bicubic,4,AVIF,60,4305,4.2,0.1314,23.206,0.698
+photo_7,Natural Photo,LR_x4_Bicubic,4,AVIF,80,7304,7.13,0.2229,24.083,0.7527
+photo_7,Natural Photo,LR_x4_Bicubic,4,AVIF,90,9595,9.37,0.2928,24.284,0.7675
+photo_8,Natural Photo,LR_x2_Bicubic,2,JPEG,20,5244,5.12,0.16,27.971,0.8141
+photo_8,Natural Photo,LR_x2_Bicubic,2,JPEG,40,7454,7.28,0.2275,30.04,0.8592
+photo_8,Natural Photo,LR_x2_Bicubic,2,JPEG,50,8471,8.27,0.2585,30.567,0.8701
+photo_8,Natural Photo,LR_x2_Bicubic,2,JPEG,60,9482,9.26,0.2894,31.121,0.8815
+photo_8,Natural Photo,LR_x2_Bicubic,2,JPEG,80,13566,13.25,0.414,33.13,0.9107
+photo_8,Natural Photo,LR_x2_Bicubic,2,JPEG,90,19416,18.96,0.5925,35.207,0.9364
+photo_8,Natural Photo,LR_x2_Bicubic,2,WebP,20,3650,3.56,0.1114,28.991,0.8565
+photo_8,Natural Photo,LR_x2_Bicubic,2,WebP,40,5052,4.93,0.1542,30.943,0.8851
+photo_8,Natural Photo,LR_x2_Bicubic,2,WebP,50,5686,5.55,0.1735,31.705,0.8959
+photo_8,Natural Photo,LR_x2_Bicubic,2,WebP,60,6348,6.2,0.1937,32.29,0.9034
+photo_8,Natural Photo,LR_x2_Bicubic,2,WebP,80,9026,8.81,0.2755,33.99,0.9241
+photo_8,Natural Photo,LR_x2_Bicubic,2,WebP,90,13772,13.45,0.4203,35.753,0.945
+photo_8,Natural Photo,LR_x2_Bicubic,2,AVIF,20,2219,2.17,0.0677,28.123,0.8373
+photo_8,Natural Photo,LR_x2_Bicubic,2,AVIF,40,3798,3.71,0.1159,31.268,0.8937
+photo_8,Natural Photo,LR_x2_Bicubic,2,AVIF,50,5192,5.07,0.1584,32.953,0.9165
+photo_8,Natural Photo,LR_x2_Bicubic,2,AVIF,60,7060,6.89,0.2155,34.332,0.9322
+photo_8,Natural Photo,LR_x2_Bicubic,2,AVIF,80,12194,11.91,0.3721,36.426,0.952
+photo_8,Natural Photo,LR_x2_Bicubic,2,AVIF,90,16557,16.17,0.5053,37.043,0.9596
+photo_8,Natural Photo,LR_x4_Bicubic,4,JPEG,20,2272,2.22,0.0693,24.038,0.7235
+photo_8,Natural Photo,LR_x4_Bicubic,4,JPEG,40,3145,3.07,0.096,25.522,0.7705
+photo_8,Natural Photo,LR_x4_Bicubic,4,JPEG,50,3492,3.41,0.1066,25.971,0.7833
+photo_8,Natural Photo,LR_x4_Bicubic,4,JPEG,60,3888,3.8,0.1187,26.47,0.7966
+photo_8,Natural Photo,LR_x4_Bicubic,4,JPEG,80,5413,5.29,0.1652,28.064,0.8378
+photo_8,Natural Photo,LR_x4_Bicubic,4,JPEG,90,7661,7.48,0.2338,29.633,0.8733
+photo_8,Natural Photo,LR_x4_Bicubic,4,WebP,20,1682,1.64,0.0513,25.532,0.7884
+photo_8,Natural Photo,LR_x4_Bicubic,4,WebP,40,2356,2.3,0.0719,27.117,0.8194
+photo_8,Natural Photo,LR_x4_Bicubic,4,WebP,50,2682,2.62,0.0818,27.586,0.8313
+photo_8,Natural Photo,LR_x4_Bicubic,4,WebP,60,2980,2.91,0.0909,28.081,0.8418
+photo_8,Natural Photo,LR_x4_Bicubic,4,WebP,80,4020,3.93,0.1227,29.071,0.8661
+photo_8,Natural Photo,LR_x4_Bicubic,4,WebP,90,5974,5.83,0.1823,29.989,0.8903
+photo_8,Natural Photo,LR_x4_Bicubic,4,AVIF,20,999,0.98,0.0305,23.575,0.725
+photo_8,Natural Photo,LR_x4_Bicubic,4,AVIF,40,1656,1.62,0.0505,26.179,0.7935
+photo_8,Natural Photo,LR_x4_Bicubic,4,AVIF,50,2194,2.14,0.067,27.439,0.826
+photo_8,Natural Photo,LR_x4_Bicubic,4,AVIF,60,2920,2.85,0.0891,28.604,0.853
+photo_8,Natural Photo,LR_x4_Bicubic,4,AVIF,80,4998,4.88,0.1525,30.088,0.8889
+photo_8,Natural Photo,LR_x4_Bicubic,4,AVIF,90,6679,6.52,0.2038,30.482,0.9009

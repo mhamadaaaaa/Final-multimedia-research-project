@@ -1,0 +1,4 @@
+browser_engine,status,records,espcn_x2_infer_ms,fsrcnn_x2_infer_ms,espcn_x4_infer_ms,fsrcnn_x4_infer_ms,direct_hr_decode_ms,avif_supported
+Blink/Chrome,Measured (NB04),3024,109.35,107.02,60.5,56.85,4.38,True
+Gecko/Firefox,Pending Cross-Browser Run,0,,,,,,
+WebKit/Safari,Pending Cross-Browser Run,0,,,,,,

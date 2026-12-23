@@ -1,0 +1,7 @@
+saved_filename,comp_filename,image,category,scale,format,quality,method,execution_mode,device_label,browser_name,phase,png_bytes
+doc_1_x1_avif_q50_Direct_HR_main_thread_A_N1.png,doc_1_x1_avif_q50.avif,doc_1,Document/Text,1,AVIF,50,Direct_HR,main_thread,Windows_8c_16GB,Chrome,A_N1,168446
+doc_1_x1_webp_q50_Direct_HR_main_thread_A_N1.png,doc_1_x1_webp_q50.webp,doc_1,Document/Text,1,WebP,50,Direct_HR,main_thread,Windows_8c_16GB,Chrome,A_N1,173993
+doc_1_x2_avif_q50_Bicubic_main_thread_A_N1.png,doc_1_x2_avif_q50.avif,doc_1,Document/Text,2,AVIF,50,Bicubic,main_thread,Windows_8c_16GB,Chrome,A_N1,149443
+doc_1_x2_avif_q50_ESPCN_main_thread_A_N1.png,doc_1_x2_avif_q50.avif,doc_1,Document/Text,2,AVIF,50,ESPCN,main_thread,Windows_8c_16GB,Chrome,A_N1,161331
+doc_1_x2_avif_q50_FSRCNN_main_thread_A_N1.png,doc_1_x2_avif_q50.avif,doc_1,Document/Text,2,AVIF,50,FSRCNN,main_thread,Windows_8c_16GB,Chrome,A_N1,158984
+doc_1_x4_avif_q50_Bicubic_main_thread_A_N1.png,doc_1_x4_avif_q50.avif,doc_1,Document/Text,4,AVIF,50,Bicubic,main_thread,Windows_8c_16GB,Chrome,A_N1,109911

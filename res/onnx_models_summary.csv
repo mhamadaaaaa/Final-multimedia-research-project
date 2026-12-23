@@ -1,0 +1,5 @@
+model,scale,params,anchor_mode,bicubic_val_psnr_db,best_val_psnr_db,delta_vs_bicubic_db,best_epoch,train_time_s,onnx_file,onnx_size_kb,opset,dynamic_axes,max_abs_diff_pt_ort,tested_shapes
+ESPCN,2,6084,bicubic,29.2527,29.9396,0.687,25,98.08,espcn_x2.onnx,25.53,17,True,1.1920928955078125e-07,"(1, 1, 128, 128);(1, 1, 256, 256);(1, 1, 180, 320);(2, 1, 64, 64)"
+FSRCNN,2,5233,bicubic,29.2527,29.2646,0.0119,22,164.27,fsrcnn_x2.onnx,23.42,17,True,5.960464477539063e-08,"(1, 1, 128, 128);(1, 1, 256, 256);(1, 1, 180, 320);(2, 1, 64, 64)"
+ESPCN,4,7824,bicubic,25.5276,25.7718,0.2442,24,55.39,espcn_x4.onnx,32.33,17,True,1.1920928955078125e-07,"(1, 1, 64, 64);(1, 1, 128, 128);(1, 1, 90, 160);(2, 1, 32, 32)"
+FSRCNN,4,5233,bicubic,25.5276,25.5292,0.0016,10,70.73,fsrcnn_x4.onnx,23.42,17,True,5.960464477539063e-08,"(1, 1, 64, 64);(1, 1, 128, 128);(1, 1, 90, 160);(2, 1, 32, 32)"
